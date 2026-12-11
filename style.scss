@@ -249,12 +249,29 @@ html {
 .ui {
     &__start,
     &__error {
-        @include button-text;
         position: absolute;
         top: 50vh;
         left: 50vw;
         z-index: $z-ui;
         translate: -50% -50%;
+    }
+
+    &__start {
+        display: flex;
+        flex-direction: column;
+        gap: $w-pad;
+
+        &-start--desktop,
+        &-start--mobile,
+        &-install {
+            @include button-text;
+            width: 100%;
+        }
+
+        &-start--mobile,
+        &-install {
+            display: none;
+        }
     }
 
     &__error {
@@ -347,6 +364,17 @@ html {
 
 
 @media (max-width: 720px) {
+    .ui__start {
+        &-start--desktop {
+            display: none;
+        }
+
+        &-start--mobile,
+        &-install--active {
+            display: inline-block;
+        }
+    }
+
     .mode {
         inset: $w-pad $w-pad auto auto;
     }

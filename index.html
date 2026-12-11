@@ -47,12 +47,26 @@
     </div>
 
     <!-- UI controls -->
-    <button
-        class="ui__start"
-        onclick="startCamera()"
-    >
-        Start Camera
-    </button>
+    <div class="ui__start">
+        <button
+            id="ui_startInstall"
+            class="ui__start-install"
+        >
+            Install as App
+        </button>
+        <button
+            class="ui__start-start--mobile"
+            onclick="startCamera()"
+        >
+            Start in Browser
+        </button>
+        <button
+            class="ui__start-start--desktop"
+            onclick="startCamera()"
+        >
+            Start Camera
+        </button>
+    </div>
     <div class="ui__error">
         Can't access camera - my bad
     </div>

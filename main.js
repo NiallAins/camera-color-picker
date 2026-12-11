@@ -7,6 +7,7 @@ import { PALETTE_SIZE, SAMPLE_REFRESH } from './consts.js';
 
 const
     EL_PAGE = document.getElementById('page'),
+    EL_INSTALL = document.getElementById('ui_startInstall'),
     EL_OUTPUT = document.getElementById('output_colorsContent'),
     EL_SAVE = document.getElementById('output_controlsSave'),
     EL_TOAST = document.getElementById('toast'),
@@ -233,6 +234,15 @@ function _generateSave(COLORS) {
 }
 
 function _init() {
+    // Web app download button
+    let installEvent = null;
+    EL_INSTALL.onclick = () => installEvent?.prompt();
+    window.addEventListener('beforeinstallprompt', e => {
+        e.preventDefault();
+        installEvent = e;
+        EL_INSTALL.class.add('ui__start-install--active');
+    });
+
     EL_PAGE.style.setProperty('--h-color', H_COLOR + 'px');
     EL_PAGE.style.setProperty('--w-page-sm', W_PAGE_SM + 'px');
     EL_PAGE.style.setProperty('--dur-toast', DUR_TOAST_FADE + 'ms');

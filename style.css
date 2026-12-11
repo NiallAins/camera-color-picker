@@ -95,18 +95,30 @@ html {
 }
 
 .ui__start, .ui__error {
+  position: absolute;
+  top: 50vh;
+  left: 50vw;
+  z-index: 40;
+  translate: -50% -50%;
+}
+.ui__start {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.ui__start-start--desktop, .ui__start-start--mobile, .ui__start-install {
   display: inline-block;
   cursor: pointer;
   border: none;
 }
-.ui__start:focus, .ui__error:focus {
+.ui__start-start--desktop:focus, .ui__start-start--mobile:focus, .ui__start-install:focus {
   outline: none;
 }
-.ui__start:focus-visible, .ui__error:focus-visible {
+.ui__start-start--desktop:focus-visible, .ui__start-start--mobile:focus-visible, .ui__start-install:focus-visible {
   z-index: 45;
   box-shadow: 0 0 0 2px dodgerblue, inset 0 0 0 2px dodgerblue;
 }
-.ui__start, .ui__error {
+.ui__start-start--desktop, .ui__start-start--mobile, .ui__start-install {
   width: -moz-max-content;
   width: max-content;
   min-width: 6rem;
@@ -119,17 +131,16 @@ html {
   background: #fff;
   color: inherit;
 }
-.ui__start:hover, .ui__error:hover {
+.ui__start-start--desktop:hover, .ui__start-start--mobile:hover, .ui__start-install:hover {
   background-color: #eee;
 }
-.ui__start, .ui__error {
+.ui__start-start--desktop, .ui__start-start--mobile, .ui__start-install {
   padding-left: 1.5rem;
   padding-right: 1.5rem;
-  position: absolute;
-  top: 50vh;
-  left: 50vw;
-  z-index: 40;
-  translate: -50% -50%;
+  width: 100%;
+}
+.ui__start-start--mobile, .ui__start-install {
+  display: none;
 }
 .ui__error {
   cursor: default;
@@ -288,6 +299,12 @@ html {
 }
 
 @media (max-width: 720px) {
+  .ui__start-start--desktop {
+    display: none;
+  }
+  .ui__start-start--mobile, .ui__start-install--active {
+    display: inline-block;
+  }
   .mode {
     inset: 1rem 1rem auto auto;
   }
