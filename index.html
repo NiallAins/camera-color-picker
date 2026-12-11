@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Meta -->
+    <title>
+        Camera Colour Capture
+    </title>
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1"
+    />
+
+    <!-- Styles -->
+    <link
+        rel="stylesheet"
+        href="./style.css"
+    />
+    <script src="https://kit.fontawesome.com/c7e78e1d67.js" crossorigin="anonymous"></script>
+</head>
+
+<body
+    id="page"
+    class="page"
+>
+
+    <!-- Video player -->
+    <div class="video">
+        <video
+            id="video_player"
+            class="video__player"
+            height="100%"
+            width="100%"
+            autoplay
+        ></video>
+        <canvas
+            id="video_canvas"
+            class="video__canvas"
+        ></canvas>
+    </div>
+
+    <!-- UI controls -->
+    <button
+        class="ui__start"
+        onclick="startCamera()"
+    >
+        Start Camera
+    </button>
+    <div class="ui__error">
+        Can't access camera - my bad
+    </div>
+
+    <!-- Mode -->
+    <div class="mode ui__button-container">
+        <button
+            class="mode__target ui__button-container-button"
+            onclick="togglePaletteMode(false)"
+            aria-label="target mode"
+        >
+            <i class="fa-solid fa-bullseye"></i>
+        </button>
+        <button
+            class="mode__palette ui__button-container-button"
+            onclick="togglePaletteMode(true)"
+            aria-label="palette mode"
+        >
+            <i class="fa-solid fa-palette"></i>
+        </button>
+    </div>
+    
+    <!-- Output -->
+    <div class="output">
+        <canvas
+            id="output_canvas"
+            class="output__canvas"
+        ></canvas>
+
+        <div class="output__colors">
+            <div class="output__controls output__controls--capture ui__button-container">
+                <button
+                    class="ui__button-container-button"
+                    onclick="toggleSaveMode(true)"
+                    aria-label="capture"
+                >
+                    <i class="fa-solid fa-camera"></i>
+                </button>
+            </div>
+            <div class="output__controls output__controls--save ui__button-container">
+                <a
+                    id="output_controlsSave"
+                    class="ui__button-container-button"
+                    href="#"
+                    aria-label="save"
+                >
+                    <i class="fa-solid fa-download"></i>
+                </a>
+                <button
+                    class="ui__button-container-button"
+                    onclick="toggleSaveMode(false)"
+                    aria-label="resume"
+                >
+                    <i class="fa-solid fa-circle-xmark"></i>
+                </button>
+            </div>
+            <span
+                id="output_colorsContent"
+                class="output__colors-content"
+            ></span>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <span
+        id="toast"
+        class="toast"
+    ></span>
+
+    <script
+        type="module"
+        src="./main.js"
+    ></script>
+</body>
+
+</html>

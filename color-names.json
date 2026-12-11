@@ -1,0 +1,7497 @@
+[
+    {
+        "name": "Absolute Zero",
+        "hex": "0048ba",
+        "rgb": [ 0, 72, 186 ]
+    },
+    {
+        "name": "Acid Green",
+        "hex": "B0bf1a",
+        "rgb": [ 176, 191, 26 ]
+    },
+    {
+        "name": "Aero",
+        "hex": "7cb9e8",
+        "rgb": [ 124, 185, 232 ]
+    },
+    {
+        "name": "Aero Blue",
+        "hex": "C9ffe5",
+        "rgb": [ 201, 255, 229 ]
+    },
+    {
+        "name": "African Violet",
+        "hex": "B284be",
+        "rgb": [ 178, 132, 190 ]
+    },
+    {
+        "name": "Air Force Blue",
+        "hex": "00308f",
+        "rgb": [ 0, 48, 143 ]
+    },
+    {
+        "name": "Air Superiority Blue",
+        "hex": "72a0c1",
+        "rgb": [ 114, 160, 193 ]
+    },
+    {
+        "name": "Alabama Crimson",
+        "hex": "Af002a",
+        "rgb": [ 175, 0, 42 ]
+    },
+    {
+        "name": "Alabaster",
+        "hex": "F2f0e6",
+        "rgb": [ 242, 240, 230 ]
+    },
+    {
+        "name": "Alice Blue",
+        "hex": "F0f8ff",
+        "rgb": [ 240, 248, 255 ]
+    },
+    {
+        "name": "Alien Armpit",
+        "hex": "84de02",
+        "rgb": [ 132, 222, 2 ]
+    },
+    {
+        "name": "Alizarin Crimson",
+        "hex": "E32636",
+        "rgb": [ 227, 38, 54 ]
+    },
+    {
+        "name": "Alloy Orange",
+        "hex": "C46210",
+        "rgb": [ 196, 98, 16 ]
+    },
+    {
+        "name": "Almond",
+        "hex": "Efdecd",
+        "rgb": [ 239, 222, 205 ]
+    },
+    {
+        "name": "Amaranth",
+        "hex": "E52b50",
+        "rgb": [ 229, 43, 80 ]
+    },
+    {
+        "name": "Amaranth Deep Purple",
+        "hex": "9f2b68",
+        "rgb": [ 159, 43, 104 ]
+    },
+    {
+        "name": "Amaranth Pink",
+        "hex": "F19cbb",
+        "rgb": [ 241, 156, 187 ]
+    },
+    {
+        "name": "Amaranth Purple",
+        "hex": "Ab274f",
+        "rgb": [ 171, 39, 79 ]
+    },
+    {
+        "name": "Amaranth Red",
+        "hex": "D3212d",
+        "rgb": [ 211, 33, 45 ]
+    },
+    {
+        "name": "Amazon",
+        "hex": "3b7a57",
+        "rgb": [ 59, 122, 87 ]
+    },
+    {
+        "name": "Amber",
+        "hex": "Ffbf00",
+        "rgb": [ 255, 191, 0 ]
+    },
+    {
+        "name": "American Blue",
+        "hex": "3b3b6d",
+        "rgb": [ 59, 59, 109 ]
+    },
+    {
+        "name": "American Bronze",
+        "hex": "391802",
+        "rgb": [ 57, 24, 2 ]
+    },
+    {
+        "name": "American Brown",
+        "hex": "804040",
+        "rgb": [ 128, 64, 64 ]
+    },
+    {
+        "name": "American Gold",
+        "hex": "D3af37",
+        "rgb": [ 211, 175, 55 ]
+    },
+    {
+        "name": "American Green",
+        "hex": "34b334",
+        "rgb": [ 52, 179, 52 ]
+    },
+    {
+        "name": "American Orange",
+        "hex": "Ff8b00",
+        "rgb": [ 255, 139, 0 ]
+    },
+    {
+        "name": "American Pink",
+        "hex": "Ff9899",
+        "rgb": [ 255, 152, 153 ]
+    },
+    {
+        "name": "American Purple",
+        "hex": "431c53",
+        "rgb": [ 67, 28, 83 ]
+    },
+    {
+        "name": "American Red",
+        "hex": "B32134",
+        "rgb": [ 179, 33, 52 ]
+    },
+    {
+        "name": "American Rose",
+        "hex": "Ff033e",
+        "rgb": [ 255, 3, 62 ]
+    },
+    {
+        "name": "American Silver",
+        "hex": "Cfcfcf",
+        "rgb": [ 207, 207, 207 ]
+    },
+    {
+        "name": "American Violet",
+        "hex": "551b8c",
+        "rgb": [ 85, 27, 140 ]
+    },
+    {
+        "name": "American Yellow",
+        "hex": "F2b400",
+        "rgb": [ 242, 180, 0 ]
+    },
+    {
+        "name": "Amethyst",
+        "hex": "9966cc",
+        "rgb": [ 153, 102, 204 ]
+    },
+    {
+        "name": "Android Green",
+        "hex": "A4c639",
+        "rgb": [ 164, 198, 57 ]
+    },
+    {
+        "name": "Animal Blood",
+        "hex": "A41313",
+        "rgb": [ 164, 19, 19 ]
+    },
+    {
+        "name": "Anti-flash White",
+        "hex": "F2f3f4",
+        "rgb": [ 242, 243, 244 ]
+    },
+    {
+        "name": "Antique Brass",
+        "hex": "Cd9575",
+        "rgb": [ 205, 149, 117 ]
+    },
+    {
+        "name": "Antique Bronze",
+        "hex": "665d1e",
+        "rgb": [ 102, 93, 30 ]
+    },
+    {
+        "name": "Antique Fuchsia",
+        "hex": "915c83",
+        "rgb": [ 145, 92, 131 ]
+    },
+    {
+        "name": "Antique Ruby",
+        "hex": "841b2d",
+        "rgb": [ 132, 27, 45 ]
+    },
+    {
+        "name": "Antique White",
+        "hex": "Faebd7",
+        "rgb": [ 250, 235, 215 ]
+    },
+    {
+        "name": "Ao",
+        "hex": "008000",
+        "rgb": [ 0, 128, 0 ]
+    },
+    {
+        "name": "Apple",
+        "hex": "66b447",
+        "rgb": [ 102, 180, 71 ]
+    },
+    {
+        "name": "Apple Green",
+        "hex": "8db600",
+        "rgb": [ 141, 182, 0 ]
+    },
+    {
+        "name": "Apricot",
+        "hex": "Fbceb1",
+        "rgb": [ 251, 206, 177 ]
+    },
+    {
+        "name": "Aqua",
+        "hex": "00ffff",
+        "rgb": [ 0, 255, 255 ]
+    },
+    {
+        "name": "Aquamarine",
+        "hex": "7fffd4",
+        "rgb": [ 127, 255, 212 ]
+    },
+    {
+        "name": "Arctic Lime",
+        "hex": "D0ff14",
+        "rgb": [ 208, 255, 20 ]
+    },
+    {
+        "name": "Argent",
+        "hex": "C0c0c0",
+        "rgb": [ 192, 192, 192 ]
+    },
+    {
+        "name": "Army Green",
+        "hex": "4b5320",
+        "rgb": [ 75, 83, 32 ]
+    },
+    {
+        "name": "Arsenic",
+        "hex": "3b444b",
+        "rgb": [ 59, 68, 75 ]
+    },
+    {
+        "name": "Artichoke",
+        "hex": "8f9779",
+        "rgb": [ 143, 151, 121 ]
+    },
+    {
+        "name": "Arylide Yellow",
+        "hex": "E9d66b",
+        "rgb": [ 233, 214, 107 ]
+    },
+    {
+        "name": "Ash Gray",
+        "hex": "B2beb5",
+        "rgb": [ 178, 190, 181 ]
+    },
+    {
+        "name": "Asparagus",
+        "hex": "87a96b",
+        "rgb": [ 135, 169, 107 ]
+    },
+    {
+        "name": "Ateneo Blue",
+        "hex": "003a6c",
+        "rgb": [ 0, 58, 108 ]
+    },
+    {
+        "name": "Atomic Tangerine",
+        "hex": "Ff9966",
+        "rgb": [ 255, 153, 102 ]
+    },
+    {
+        "name": "Auburn",
+        "hex": "A52a2a",
+        "rgb": [ 165, 42, 42 ]
+    },
+    {
+        "name": "Aureolin",
+        "hex": "Fdee00",
+        "rgb": [ 253, 238, 0 ]
+    },
+    {
+        "name": "Aurometalsaurus",
+        "hex": "6e7f80",
+        "rgb": [ 110, 127, 128 ]
+    },
+    {
+        "name": "Automotive Amber",
+        "hex": "Ff7e00",
+        "rgb": [ 255, 126, 0 ]
+    },
+    {
+        "name": "Avocado",
+        "hex": "568203",
+        "rgb": [ 86, 130, 3 ]
+    },
+    {
+        "name": "Awesome",
+        "hex": "Ff2052",
+        "rgb": [ 255, 32, 82 ]
+    },
+    {
+        "name": "Axolotl",
+        "hex": "63775b",
+        "rgb": [ 99, 119, 91 ]
+    },
+    {
+        "name": "Aztec Gold",
+        "hex": "C39953",
+        "rgb": [ 195, 153, 83 ]
+    },
+    {
+        "name": "Azure",
+        "hex": "007fff",
+        "rgb": [ 0, 127, 255 ]
+    },
+    {
+        "name": "Azure Mist",
+        "hex": "F0ffff",
+        "rgb": [ 240, 255, 255 ]
+    },
+    {
+        "name": "Azureish White",
+        "hex": "Dbe9f4",
+        "rgb": [ 219, 233, 244 ]
+    },
+    {
+        "name": "B'dazzled Blue",
+        "hex": "2e5894",
+        "rgb": [ 46, 88, 148 ]
+    },
+    {
+        "name": "Baby Blue",
+        "hex": "89cff0",
+        "rgb": [ 137, 207, 240 ]
+    },
+    {
+        "name": "Baby Blue Eyes",
+        "hex": "A1caf1",
+        "rgb": [ 161, 202, 241 ]
+    },
+    {
+        "name": "Baby Pink",
+        "hex": "F4c2c2",
+        "rgb": [ 244, 194, 194 ]
+    },
+    {
+        "name": "Baby Powder",
+        "hex": "Fefefa",
+        "rgb": [ 254, 254, 250 ]
+    },
+    {
+        "name": "Baker-miller Pink",
+        "hex": "Ff91af",
+        "rgb": [ 255, 145, 175 ]
+    },
+    {
+        "name": "Ball Blue",
+        "hex": "21abcd",
+        "rgb": [ 33, 171, 205 ]
+    },
+    {
+        "name": "Banana Mania",
+        "hex": "Fae7b5",
+        "rgb": [ 250, 231, 181 ]
+    },
+    {
+        "name": "Banana Yellow",
+        "hex": "Ffe135",
+        "rgb": [ 255, 225, 53 ]
+    },
+    {
+        "name": "Bangladesh Green",
+        "hex": "006a4e",
+        "rgb": [ 0, 106, 78 ]
+    },
+    {
+        "name": "Barbie Pink",
+        "hex": "E0218a",
+        "rgb": [ 224, 33, 138 ]
+    },
+    {
+        "name": "Barn Red",
+        "hex": "7c0a02",
+        "rgb": [ 124, 10, 2 ]
+    },
+    {
+        "name": "Battery Charged Blue",
+        "hex": "1dacd6",
+        "rgb": [ 29, 172, 214 ]
+    },
+    {
+        "name": "Battleship Grey",
+        "hex": "848482",
+        "rgb": [ 132, 132, 130 ]
+    },
+    {
+        "name": "Bazaar",
+        "hex": "98777b",
+        "rgb": [ 152, 119, 123 ]
+    },
+    {
+        "name": "Beau Blue",
+        "hex": "Bcd4e6",
+        "rgb": [ 188, 212, 230 ]
+    },
+    {
+        "name": "Beaver",
+        "hex": "9f8170",
+        "rgb": [ 159, 129, 112 ]
+    },
+    {
+        "name": "Beer",
+        "hex": "F28e1c",
+        "rgb": [ 242, 142, 28 ]
+    },
+    {
+        "name": "Begonia",
+        "hex": "Fa6e79",
+        "rgb": [ 250, 110, 121 ]
+    },
+    {
+        "name": "Beige",
+        "hex": "F5f5dc",
+        "rgb": [ 245, 245, 220 ]
+    },
+    {
+        "name": "Big Dip O’ruby",
+        "hex": "9c2542",
+        "rgb": [ 156, 37, 66 ]
+    },
+    {
+        "name": "Big Foot Feet",
+        "hex": "E88e5a",
+        "rgb": [ 232, 142, 90 ]
+    },
+    {
+        "name": "Bisque",
+        "hex": "Ffe4c4",
+        "rgb": [ 255, 228, 196 ]
+    },
+    {
+        "name": "Bistre",
+        "hex": "3d2b1f",
+        "rgb": [ 61, 43, 31 ]
+    },
+    {
+        "name": "Bistre Brown",
+        "hex": "967117",
+        "rgb": [ 150, 113, 23 ]
+    },
+    {
+        "name": "Bitter Lemon",
+        "hex": "Cae00d",
+        "rgb": [ 202, 224, 13 ]
+    },
+    {
+        "name": "Bitter Lime",
+        "hex": "Bfff00",
+        "rgb": [ 191, 255, 0 ]
+    },
+    {
+        "name": "Bittersweet",
+        "hex": "Fe6f5e",
+        "rgb": [ 254, 111, 94 ]
+    },
+    {
+        "name": "Bittersweet Shimmer",
+        "hex": "Bf4f51",
+        "rgb": [ 191, 79, 81 ]
+    },
+    {
+        "name": "Black",
+        "hex": "000000",
+        "rgb": [ 0, 0, 0 ]
+    },
+    {
+        "name": "Black Bean",
+        "hex": "3d0c02",
+        "rgb": [ 61, 12, 2 ]
+    },
+    {
+        "name": "Black Chocolate",
+        "hex": "1b1811",
+        "rgb": [ 27, 24, 17 ]
+    },
+    {
+        "name": "Black Coffee",
+        "hex": "3b2f2f",
+        "rgb": [ 59, 47, 47 ]
+    },
+    {
+        "name": "Black Coral",
+        "hex": "54626f",
+        "rgb": [ 84, 98, 111 ]
+    },
+    {
+        "name": "Black Leather Jacket",
+        "hex": "253529",
+        "rgb": [ 37, 53, 41 ]
+    },
+    {
+        "name": "Black Olive",
+        "hex": "3b3c36",
+        "rgb": [ 59, 60, 54 ]
+    },
+    {
+        "name": "Black Shadows",
+        "hex": "Bfafb2",
+        "rgb": [ 191, 175, 178 ]
+    },
+    {
+        "name": "Blackberry",
+        "hex": "8f5973",
+        "rgb": [ 143, 89, 115 ]
+    },
+    {
+        "name": "Blanched Almond",
+        "hex": "Ffebcd",
+        "rgb": [ 255, 235, 205 ]
+    },
+    {
+        "name": "Blast-off Bronze",
+        "hex": "A57164",
+        "rgb": [ 165, 113, 100 ]
+    },
+    {
+        "name": "Blaze Orange",
+        "hex": "Ff6700",
+        "rgb": [ 255, 103, 0 ]
+    },
+    {
+        "name": "Bleu De France",
+        "hex": "318ce7",
+        "rgb": [ 49, 140, 231 ]
+    },
+    {
+        "name": "Blizzard Blue",
+        "hex": "Ace5ee",
+        "rgb": [ 172, 229, 238 ]
+    },
+    {
+        "name": "Blond",
+        "hex": "Faf0be",
+        "rgb": [ 250, 240, 190 ]
+    },
+    {
+        "name": "Blood",
+        "hex": "8a0303",
+        "rgb": [ 138, 3, 3 ]
+    },
+    {
+        "name": "Blood Orange",
+        "hex": "D1001c",
+        "rgb": [ 209, 0, 28 ]
+    },
+    {
+        "name": "Blood Red",
+        "hex": "660000",
+        "rgb": [ 102, 0, 0 ]
+    },
+    {
+        "name": "Blue",
+        "hex": "0000ff",
+        "rgb": [ 0, 0, 255 ]
+    },
+    {
+        "name": "Blue Bell",
+        "hex": "A2a2d0",
+        "rgb": [ 162, 162, 208 ]
+    },
+    {
+        "name": "Blue Bolt",
+        "hex": "00b9fb",
+        "rgb": [ 0, 185, 251 ]
+    },
+    {
+        "name": "Blue Cola",
+        "hex": "0088dc",
+        "rgb": [ 0, 136, 220 ]
+    },
+    {
+        "name": "Blue Jeans",
+        "hex": "5dadec",
+        "rgb": [ 93, 173, 236 ]
+    },
+    {
+        "name": "Blue Lagoon",
+        "hex": "Ace5ee",
+        "rgb": [ 172, 229, 238 ]
+    },
+    {
+        "name": "Blue Sapphire",
+        "hex": "126180",
+        "rgb": [ 18, 97, 128 ]
+    },
+    {
+        "name": "Blue Yonder",
+        "hex": "5072a7",
+        "rgb": [ 80, 114, 167 ]
+    },
+    {
+        "name": "Blue-gray",
+        "hex": "6699cc",
+        "rgb": [ 102, 153, 204 ]
+    },
+    {
+        "name": "Blue-green",
+        "hex": "0d98ba",
+        "rgb": [ 13, 152, 186 ]
+    },
+    {
+        "name": "Blue-magenta Violet",
+        "hex": "553592",
+        "rgb": [ 85, 53, 146 ]
+    },
+    {
+        "name": "Blue-violet",
+        "hex": "8a2be2",
+        "rgb": [ 138, 43, 226 ]
+    },
+    {
+        "name": "Blueberry",
+        "hex": "4f86f7",
+        "rgb": [ 79, 134, 247 ]
+    },
+    {
+        "name": "Bluebonnet",
+        "hex": "1c1cf0",
+        "rgb": [ 28, 28, 240 ]
+    },
+    {
+        "name": "Blush",
+        "hex": "De5d83",
+        "rgb": [ 222, 93, 131 ]
+    },
+    {
+        "name": "Bole",
+        "hex": "79443b",
+        "rgb": [ 121, 68, 59 ]
+    },
+    {
+        "name": "Bondi Blue",
+        "hex": "0095b6",
+        "rgb": [ 0, 149, 182 ]
+    },
+    {
+        "name": "Bone",
+        "hex": "E3dac9",
+        "rgb": [ 227, 218, 201 ]
+    },
+    {
+        "name": "Booger Buster",
+        "hex": "Dde26a",
+        "rgb": [ 221, 226, 106 ]
+    },
+    {
+        "name": "Boston University Red",
+        "hex": "Cc0000",
+        "rgb": [ 204, 0, 0 ]
+    },
+    {
+        "name": "Bottle Green",
+        "hex": "006a4e",
+        "rgb": [ 0, 106, 78 ]
+    },
+    {
+        "name": "Boysenberry",
+        "hex": "873260",
+        "rgb": [ 135, 50, 96 ]
+    },
+    {
+        "name": "Brandeis Blue",
+        "hex": "0070ff",
+        "rgb": [ 0, 112, 255 ]
+    },
+    {
+        "name": "Brandy",
+        "hex": "87413f",
+        "rgb": [ 135, 65, 63 ]
+    },
+    {
+        "name": "Brass",
+        "hex": "B5a642",
+        "rgb": [ 181, 166, 66 ]
+    },
+    {
+        "name": "Brick Red",
+        "hex": "Cb4154",
+        "rgb": [ 203, 65, 84 ]
+    },
+    {
+        "name": "Bright Cerulean",
+        "hex": "1dacd6",
+        "rgb": [ 29, 172, 214 ]
+    },
+    {
+        "name": "Bright Gray",
+        "hex": "Ebecf0",
+        "rgb": [ 235, 236, 240 ]
+    },
+    {
+        "name": "Bright Green",
+        "hex": "66ff00",
+        "rgb": [ 102, 255, 0 ]
+    },
+    {
+        "name": "Bright Lavender",
+        "hex": "Bf94e4",
+        "rgb": [ 191, 148, 228 ]
+    },
+    {
+        "name": "Bright Lilac",
+        "hex": "D891ef",
+        "rgb": [ 216, 145, 239 ]
+    },
+    {
+        "name": "Bright Maroon",
+        "hex": "C32148",
+        "rgb": [ 195, 33, 72 ]
+    },
+    {
+        "name": "Bright Navy Blue",
+        "hex": "1974d2",
+        "rgb": [ 25, 116, 210 ]
+    },
+    {
+        "name": "Bright Pink",
+        "hex": "Ff007f",
+        "rgb": [ 255, 0, 127 ]
+    },
+    {
+        "name": "Bright Turquoise",
+        "hex": "08e8de",
+        "rgb": [ 8, 232, 222 ]
+    },
+    {
+        "name": "Bright Ube",
+        "hex": "D19fe8",
+        "rgb": [ 209, 159, 232 ]
+    },
+    {
+        "name": "Brilliant Azure",
+        "hex": "3399ff",
+        "rgb": [ 51, 153, 255 ]
+    },
+    {
+        "name": "Brilliant Lavender",
+        "hex": "F4bbff",
+        "rgb": [ 244, 187, 255 ]
+    },
+    {
+        "name": "Brilliant Rose",
+        "hex": "Ff55a3",
+        "rgb": [ 255, 85, 163 ]
+    },
+    {
+        "name": "Brink Pink",
+        "hex": "Fb607f",
+        "rgb": [ 251, 96, 127 ]
+    },
+    {
+        "name": "British Racing Green",
+        "hex": "004225",
+        "rgb": [ 0, 66, 37 ]
+    },
+    {
+        "name": "Bronze",
+        "hex": "88540b",
+        "rgb": [ 136, 84, 11 ]
+    },
+    {
+        "name": "Bronze",
+        "hex": "Cd7f32",
+        "rgb": [ 205, 127, 50 ]
+    },
+    {
+        "name": "Bronze Yellow",
+        "hex": "737000",
+        "rgb": [ 115, 112, 0 ]
+    },
+    {
+        "name": "Brown",
+        "hex": "A52a2a",
+        "rgb": [ 165, 42, 42 ]
+    },
+    {
+        "name": "Brown Chocolate",
+        "hex": "5f1933",
+        "rgb": [ 95, 25, 51 ]
+    },
+    {
+        "name": "Brown Coffee",
+        "hex": "4a2c2a",
+        "rgb": [ 74, 44, 42 ]
+    },
+    {
+        "name": "Brown Sugar",
+        "hex": "Af6e4d",
+        "rgb": [ 175, 110, 77 ]
+    },
+    {
+        "name": "Brown Yellow",
+        "hex": "Cc9966",
+        "rgb": [ 204, 153, 102 ]
+    },
+    {
+        "name": "Brown-nose",
+        "hex": "6b4423",
+        "rgb": [ 107, 68, 35 ]
+    },
+    {
+        "name": "Brunswick Green",
+        "hex": "1b4d3e",
+        "rgb": [ 27, 77, 62 ]
+    },
+    {
+        "name": "Bubble Gum",
+        "hex": "Ffc1cc",
+        "rgb": [ 255, 193, 204 ]
+    },
+    {
+        "name": "Bubbles",
+        "hex": "E7feff",
+        "rgb": [ 231, 254, 255 ]
+    },
+    {
+        "name": "Bud Green",
+        "hex": "7bb661",
+        "rgb": [ 123, 182, 97 ]
+    },
+    {
+        "name": "Buff",
+        "hex": "F0dc82",
+        "rgb": [ 240, 220, 130 ]
+    },
+    {
+        "name": "Bulgarian Rose",
+        "hex": "480607",
+        "rgb": [ 72, 6, 7 ]
+    },
+    {
+        "name": "Burgundy",
+        "hex": "800020",
+        "rgb": [ 128, 0, 32 ]
+    },
+    {
+        "name": "Burlywood",
+        "hex": "Deb887",
+        "rgb": [ 222, 184, 135 ]
+    },
+    {
+        "name": "Burnished Brown",
+        "hex": "A17a74",
+        "rgb": [ 161, 122, 116 ]
+    },
+    {
+        "name": "Burnt Orange",
+        "hex": "Cc5500",
+        "rgb": [ 204, 85, 0 ]
+    },
+    {
+        "name": "Burnt Sienna",
+        "hex": "E97451",
+        "rgb": [ 233, 116, 81 ]
+    },
+    {
+        "name": "Burnt Umber",
+        "hex": "8a3324",
+        "rgb": [ 138, 51, 36 ]
+    },
+    {
+        "name": "Button Blue",
+        "hex": "24a0ed",
+        "rgb": [ 36, 160, 237 ]
+    },
+    {
+        "name": "Byzantine",
+        "hex": "Bd33a4",
+        "rgb": [ 189, 51, 164 ]
+    },
+    {
+        "name": "Byzantium",
+        "hex": "702963",
+        "rgb": [ 112, 41, 99 ]
+    },
+    {
+        "name": "Cadet",
+        "hex": "536872",
+        "rgb": [ 83, 104, 114 ]
+    },
+    {
+        "name": "Cadet Blue",
+        "hex": "5f9ea0",
+        "rgb": [ 95, 158, 160 ]
+    },
+    {
+        "name": "Cadet Grey",
+        "hex": "91a3b0",
+        "rgb": [ 145, 163, 176 ]
+    },
+    {
+        "name": "Cadmium Blue",
+        "hex": "0a1195",
+        "rgb": [ 10, 17, 149 ]
+    },
+    {
+        "name": "Cadmium Green",
+        "hex": "006b3c",
+        "rgb": [ 0, 107, 60 ]
+    },
+    {
+        "name": "Cadmium Orange",
+        "hex": "Ed872d",
+        "rgb": [ 237, 135, 45 ]
+    },
+    {
+        "name": "Cadmium Purple",
+        "hex": "B60c26",
+        "rgb": [ 182, 12, 38 ]
+    },
+    {
+        "name": "Cadmium Red",
+        "hex": "E30022",
+        "rgb": [ 227, 0, 34 ]
+    },
+    {
+        "name": "Cadmium Violet",
+        "hex": "7f3e98",
+        "rgb": [ 127, 62, 152 ]
+    },
+    {
+        "name": "Cadmium Yellow",
+        "hex": "Fff600",
+        "rgb": [ 255, 246, 0 ]
+    },
+    {
+        "name": "Café Au Lait",
+        "hex": "A67b5b",
+        "rgb": [ 166, 123, 91 ]
+    },
+    {
+        "name": "Café Noir",
+        "hex": "4b3621",
+        "rgb": [ 75, 54, 33 ]
+    },
+    {
+        "name": "Cal Poly Pomona Green",
+        "hex": "1e4d2b",
+        "rgb": [ 30, 77, 43 ]
+    },
+    {
+        "name": "Calamansi",
+        "hex": "Fcffa4",
+        "rgb": [ 252, 255, 164 ]
+    },
+    {
+        "name": "Cambridge Blue",
+        "hex": "A3c1ad",
+        "rgb": [ 163, 193, 173 ]
+    },
+    {
+        "name": "Camel",
+        "hex": "C19a6b",
+        "rgb": [ 193, 154, 107 ]
+    },
+    {
+        "name": "Cameo Pink",
+        "hex": "Efbbcc",
+        "rgb": [ 239, 187, 204 ]
+    },
+    {
+        "name": "Camouflage Green",
+        "hex": "78866b",
+        "rgb": [ 120, 134, 107 ]
+    },
+    {
+        "name": "Canary",
+        "hex": "Ffff99",
+        "rgb": [ 255, 255, 153 ]
+    },
+    {
+        "name": "Canary Yellow",
+        "hex": "Ffef00",
+        "rgb": [ 255, 239, 0 ]
+    },
+    {
+        "name": "Candy Apple Red",
+        "hex": "Ff0800",
+        "rgb": [ 255, 8, 0 ]
+    },
+    {
+        "name": "Candy Pink",
+        "hex": "E4717a",
+        "rgb": [ 228, 113, 122 ]
+    },
+    {
+        "name": "Capri",
+        "hex": "00bfff",
+        "rgb": [ 0, 191, 255 ]
+    },
+    {
+        "name": "Caput Mortuum",
+        "hex": "592720",
+        "rgb": [ 89, 39, 32 ]
+    },
+    {
+        "name": "Caramel",
+        "hex": "Ffd59a",
+        "rgb": [ 255, 213, 154 ]
+    },
+    {
+        "name": "Cardinal",
+        "hex": "C41e3a",
+        "rgb": [ 196, 30, 58 ]
+    },
+    {
+        "name": "Caribbean Green",
+        "hex": "00cc99",
+        "rgb": [ 0, 204, 153 ]
+    },
+    {
+        "name": "Carmine",
+        "hex": "960018",
+        "rgb": [ 150, 0, 24 ]
+    },
+    {
+        "name": "Carmine Pink",
+        "hex": "Eb4c42",
+        "rgb": [ 235, 76, 66 ]
+    },
+    {
+        "name": "Carmine Red",
+        "hex": "Ff0038",
+        "rgb": [ 255, 0, 56 ]
+    },
+    {
+        "name": "Carnation Pink",
+        "hex": "Ffa6c9",
+        "rgb": [ 255, 166, 201 ]
+    },
+    {
+        "name": "Carnelian",
+        "hex": "B31b1b",
+        "rgb": [ 179, 27, 27 ]
+    },
+    {
+        "name": "Carolina Blue",
+        "hex": "56a0d3",
+        "rgb": [ 86, 160, 211 ]
+    },
+    {
+        "name": "Carrot Orange",
+        "hex": "Ed9121",
+        "rgb": [ 237, 145, 33 ]
+    },
+    {
+        "name": "Castleton Green",
+        "hex": "00563f",
+        "rgb": [ 0, 86, 63 ]
+    },
+    {
+        "name": "Catalina Blue",
+        "hex": "062a78",
+        "rgb": [ 6, 42, 120 ]
+    },
+    {
+        "name": "Catawba",
+        "hex": "703642",
+        "rgb": [ 112, 54, 66 ]
+    },
+    {
+        "name": "Cedar Chest",
+        "hex": "C95a49",
+        "rgb": [ 201, 90, 73 ]
+    },
+    {
+        "name": "Ceil",
+        "hex": "92a1cf",
+        "rgb": [ 146, 161, 207 ]
+    },
+    {
+        "name": "Celadon",
+        "hex": "Ace1af",
+        "rgb": [ 172, 225, 175 ]
+    },
+    {
+        "name": "Celadon Blue",
+        "hex": "007ba7",
+        "rgb": [ 0, 123, 167 ]
+    },
+    {
+        "name": "Celadon Green",
+        "hex": "2f847c",
+        "rgb": [ 47, 132, 124 ]
+    },
+    {
+        "name": "Celeste",
+        "hex": "B2ffff",
+        "rgb": [ 178, 255, 255 ]
+    },
+    {
+        "name": "Celestial Blue",
+        "hex": "4997d0",
+        "rgb": [ 73, 151, 208 ]
+    },
+    {
+        "name": "Celtic Blue",
+        "hex": "246bce",
+        "rgb": [ 36, 107, 206 ]
+    },
+    {
+        "name": "Cerise",
+        "hex": "De3163",
+        "rgb": [ 222, 49, 99 ]
+    },
+    {
+        "name": "Cerise Pink",
+        "hex": "Ec3b83",
+        "rgb": [ 236, 59, 131 ]
+    },
+    {
+        "name": "Cerulean",
+        "hex": "007ba7",
+        "rgb": [ 0, 123, 167 ]
+    },
+    {
+        "name": "Cerulean Blue",
+        "hex": "2a52be",
+        "rgb": [ 42, 82, 190 ]
+    },
+    {
+        "name": "Cerulean Frost",
+        "hex": "6d9bc3",
+        "rgb": [ 109, 155, 195 ]
+    },
+    {
+        "name": "Cetacean Blue",
+        "hex": "001440",
+        "rgb": [ 0, 20, 64 ]
+    },
+    {
+        "name": "Cg Blue",
+        "hex": "007aa5",
+        "rgb": [ 0, 122, 165 ]
+    },
+    {
+        "name": "Cg Red",
+        "hex": "E03c31",
+        "rgb": [ 224, 60, 49 ]
+    },
+    {
+        "name": "Chamoisee",
+        "hex": "A0785a",
+        "rgb": [ 160, 120, 90 ]
+    },
+    {
+        "name": "Champagne",
+        "hex": "F7e7ce",
+        "rgb": [ 247, 231, 206 ]
+    },
+    {
+        "name": "Champagne Pink",
+        "hex": "F1ddcf",
+        "rgb": [ 241, 221, 207 ]
+    },
+    {
+        "name": "Charcoal",
+        "hex": "36454f",
+        "rgb": [ 54, 69, 79 ]
+    },
+    {
+        "name": "Charleston Green",
+        "hex": "232b2b",
+        "rgb": [ 35, 43, 43 ]
+    },
+    {
+        "name": "Charm",
+        "hex": "D0748b",
+        "rgb": [ 208, 116, 139 ]
+    },
+    {
+        "name": "Charm Pink",
+        "hex": "E68fac",
+        "rgb": [ 230, 143, 172 ]
+    },
+    {
+        "name": "Chartreuse",
+        "hex": "7fff00",
+        "rgb": [ 127, 255, 0 ]
+    },
+    {
+        "name": "Cheese",
+        "hex": "Ffa600",
+        "rgb": [ 255, 166, 0 ]
+    },
+    {
+        "name": "Cherry",
+        "hex": "De3163",
+        "rgb": [ 222, 49, 99 ]
+    },
+    {
+        "name": "Cherry Blossom Pink",
+        "hex": "Ffb7c5",
+        "rgb": [ 255, 183, 197 ]
+    },
+    {
+        "name": "Chestnut",
+        "hex": "954535",
+        "rgb": [ 149, 69, 53 ]
+    },
+    {
+        "name": "China Pink",
+        "hex": "De6fa1",
+        "rgb": [ 222, 111, 161 ]
+    },
+    {
+        "name": "China Rose",
+        "hex": "A8516e",
+        "rgb": [ 168, 81, 110 ]
+    },
+    {
+        "name": "Chinese Black",
+        "hex": "141414",
+        "rgb": [ 20, 20, 20 ]
+    },
+    {
+        "name": "Chinese Blue",
+        "hex": "365194",
+        "rgb": [ 54, 81, 148 ]
+    },
+    {
+        "name": "Chinese Bronze",
+        "hex": "Cd8032",
+        "rgb": [ 205, 128, 50 ]
+    },
+    {
+        "name": "Chinese Brown",
+        "hex": "Ab381f",
+        "rgb": [ 171, 56, 31 ]
+    },
+    {
+        "name": "Chinese Gold",
+        "hex": "Cc9900",
+        "rgb": [ 204, 153, 0 ]
+    },
+    {
+        "name": "Chinese Green",
+        "hex": "D0db61",
+        "rgb": [ 208, 219, 97 ]
+    },
+    {
+        "name": "Chinese Orange",
+        "hex": "F37042",
+        "rgb": [ 243, 112, 66 ]
+    },
+    {
+        "name": "Chinese Pink",
+        "hex": "De70a1",
+        "rgb": [ 222, 112, 161 ]
+    },
+    {
+        "name": "Chinese Purple",
+        "hex": "720b98",
+        "rgb": [ 114, 11, 152 ]
+    },
+    {
+        "name": "Chinese Red",
+        "hex": "Cd071e",
+        "rgb": [ 205, 7, 30 ]
+    },
+    {
+        "name": "Chinese Red",
+        "hex": "Aa381e",
+        "rgb": [ 170, 56, 30 ]
+    },
+    {
+        "name": "Chinese Silver",
+        "hex": "Cccccc",
+        "rgb": [ 204, 204, 204 ]
+    },
+    {
+        "name": "Chinese Violet",
+        "hex": "856088",
+        "rgb": [ 133, 96, 136 ]
+    },
+    {
+        "name": "Chinese White",
+        "hex": "E2e5de",
+        "rgb": [ 226, 229, 222 ]
+    },
+    {
+        "name": "Chinese Yellow",
+        "hex": "Ffb200",
+        "rgb": [ 255, 178, 0 ]
+    },
+    {
+        "name": "Chlorophyll Green",
+        "hex": "4aff00",
+        "rgb": [ 74, 255, 0 ]
+    },
+    {
+        "name": "Chocolate",
+        "hex": "D2691e",
+        "rgb": [ 210, 105, 30 ]
+    },
+    {
+        "name": "Chocolate Brown",
+        "hex": "3f000f",
+        "rgb": [ 63, 0, 15 ]
+    },
+    {
+        "name": "Chocolate Cosmos",
+        "hex": "58111a",
+        "rgb": [ 88, 17, 26 ]
+    },
+    {
+        "name": "Chocolate Kisses",
+        "hex": "3c1421",
+        "rgb": [ 60, 20, 33 ]
+    },
+    {
+        "name": "Chrome Yellow",
+        "hex": "Ffa700",
+        "rgb": [ 255, 167, 0 ]
+    },
+    {
+        "name": "Cinereous",
+        "hex": "98817b",
+        "rgb": [ 152, 129, 123 ]
+    },
+    {
+        "name": "Cinnabar",
+        "hex": "E34234",
+        "rgb": [ 227, 66, 52 ]
+    },
+    {
+        "name": "Cinnamon",
+        "hex": "D2691e",
+        "rgb": [ 210, 105, 30 ]
+    },
+    {
+        "name": "Cinnamon Satin",
+        "hex": "Cd607e",
+        "rgb": [ 205, 96, 126 ]
+    },
+    {
+        "name": "Citrine",
+        "hex": "E4d00a",
+        "rgb": [ 228, 208, 10 ]
+    },
+    {
+        "name": "Citrine Brown",
+        "hex": "933709",
+        "rgb": [ 147, 55, 9 ]
+    },
+    {
+        "name": "Citron",
+        "hex": "9fa91f",
+        "rgb": [ 159, 169, 31 ]
+    },
+    {
+        "name": "Claret",
+        "hex": "7f1734",
+        "rgb": [ 127, 23, 52 ]
+    },
+    {
+        "name": "Classic Rose",
+        "hex": "Fbcce7",
+        "rgb": [ 251, 204, 231 ]
+    },
+    {
+        "name": "Cobalt Blue",
+        "hex": "0047ab",
+        "rgb": [ 0, 71, 171 ]
+    },
+    {
+        "name": "Cocoa Brown",
+        "hex": "D2691e",
+        "rgb": [ 210, 105, 30 ]
+    },
+    {
+        "name": "Coconut",
+        "hex": "965a3e",
+        "rgb": [ 150, 90, 62 ]
+    },
+    {
+        "name": "Coffee",
+        "hex": "6f4e37",
+        "rgb": [ 111, 78, 55 ]
+    },
+    {
+        "name": "Coin Bronze",
+        "hex": "514100",
+        "rgb": [ 81, 65, 0 ]
+    },
+    {
+        "name": "Cola",
+        "hex": "3c3024",
+        "rgb": [ 60, 48, 36 ]
+    },
+    {
+        "name": "Columbia Blue",
+        "hex": "C4d8e2",
+        "rgb": [ 196, 216, 226 ]
+    },
+    {
+        "name": "Conditioner",
+        "hex": "Ffffcc",
+        "rgb": [ 255, 255, 204 ]
+    },
+    {
+        "name": "Congo Pink",
+        "hex": "F88379",
+        "rgb": [ 248, 131, 121 ]
+    },
+    {
+        "name": "Cookies And Cream",
+        "hex": "Eee0b1",
+        "rgb": [ 238, 224, 177 ]
+    },
+    {
+        "name": "Cool Black",
+        "hex": "002e63",
+        "rgb": [ 0, 46, 99 ]
+    },
+    {
+        "name": "Cool Grey",
+        "hex": "8c92ac",
+        "rgb": [ 140, 146, 172 ]
+    },
+    {
+        "name": "Copper",
+        "hex": "B87333",
+        "rgb": [ 184, 115, 51 ]
+    },
+    {
+        "name": "Copper Penny",
+        "hex": "Ad6f69",
+        "rgb": [ 173, 111, 105 ]
+    },
+    {
+        "name": "Copper Red",
+        "hex": "Cb6d51",
+        "rgb": [ 203, 109, 81 ]
+    },
+    {
+        "name": "Copper Rose",
+        "hex": "996666",
+        "rgb": [ 153, 102, 102 ]
+    },
+    {
+        "name": "Coquelicot",
+        "hex": "Ff3800",
+        "rgb": [ 255, 56, 0 ]
+    },
+    {
+        "name": "Coral",
+        "hex": "Ff7f50",
+        "rgb": [ 255, 127, 80 ]
+    },
+    {
+        "name": "Coral Pink",
+        "hex": "F88379",
+        "rgb": [ 248, 131, 121 ]
+    },
+    {
+        "name": "Coral Red",
+        "hex": "Ff4040",
+        "rgb": [ 255, 64, 64 ]
+    },
+    {
+        "name": "Coral Reef",
+        "hex": "Fd7c6e",
+        "rgb": [ 253, 124, 110 ]
+    },
+    {
+        "name": "Cordovan",
+        "hex": "893f45",
+        "rgb": [ 137, 63, 69 ]
+    },
+    {
+        "name": "Corn",
+        "hex": "Fbec5d",
+        "rgb": [ 251, 236, 93 ]
+    },
+    {
+        "name": "Cornell Red",
+        "hex": "B31b1b",
+        "rgb": [ 179, 27, 27 ]
+    },
+    {
+        "name": "Cornflower",
+        "hex": "93ccea",
+        "rgb": [ 147, 204, 234 ]
+    },
+    {
+        "name": "Cornflower Blue",
+        "hex": "6495ed",
+        "rgb": [ 100, 149, 237 ]
+    },
+    {
+        "name": "Cornsilk",
+        "hex": "Fff8dc",
+        "rgb": [ 255, 248, 220 ]
+    },
+    {
+        "name": "Cosmic Cobalt",
+        "hex": "2e2d88",
+        "rgb": [ 46, 45, 136 ]
+    },
+    {
+        "name": "Cosmic Latte",
+        "hex": "Fff8e7",
+        "rgb": [ 255, 248, 231 ]
+    },
+    {
+        "name": "Cotton Candy",
+        "hex": "Ffbcd9",
+        "rgb": [ 255, 188, 217 ]
+    },
+    {
+        "name": "Coyote Brown",
+        "hex": "81613c",
+        "rgb": [ 129, 97, 60 ]
+    },
+    {
+        "name": "Crayola Blue",
+        "hex": "1f75fe",
+        "rgb": [ 31, 117, 254 ]
+    },
+    {
+        "name": "Crayola Blue-violet",
+        "hex": "7366bd",
+        "rgb": [ 115, 102, 189 ]
+    },
+    {
+        "name": "Crayola Bright Yellow",
+        "hex": "Ffaa1d",
+        "rgb": [ 255, 170, 29 ]
+    },
+    {
+        "name": "Crayola Brown",
+        "hex": "Af593e",
+        "rgb": [ 175, 89, 62 ]
+    },
+    {
+        "name": "Crayola Cadet Blue",
+        "hex": "A9b2c3",
+        "rgb": [ 169, 178, 195 ]
+    },
+    {
+        "name": "Crayola Cerulean",
+        "hex": "1dacd6",
+        "rgb": [ 29, 172, 214 ]
+    },
+    {
+        "name": "Crayola Copper",
+        "hex": "Da8a67",
+        "rgb": [ 218, 138, 103 ]
+    },
+    {
+        "name": "Crayola Dandelion",
+        "hex": "Fddb6d",
+        "rgb": [ 253, 219, 109 ]
+    },
+    {
+        "name": "Crayola Forest Green",
+        "hex": "5fa777",
+        "rgb": [ 95, 167, 119 ]
+    },
+    {
+        "name": "Crayola Fuchsia",
+        "hex": "C154c1",
+        "rgb": [ 193, 84, 193 ]
+    },
+    {
+        "name": "Crayola Gold",
+        "hex": "E6be8a",
+        "rgb": [ 230, 190, 138 ]
+    },
+    {
+        "name": "Crayola Green",
+        "hex": "1cac78",
+        "rgb": [ 28, 172, 120 ]
+    },
+    {
+        "name": "Crayola Lemon Yellow",
+        "hex": "Ffff9f",
+        "rgb": [ 255, 255, 159 ]
+    },
+    {
+        "name": "Crayola Magenta",
+        "hex": "Ff55a3",
+        "rgb": [ 255, 85, 163 ]
+    },
+    {
+        "name": "Crayola Maize",
+        "hex": "F2c649",
+        "rgb": [ 242, 198, 73 ]
+    },
+    {
+        "name": "Crayola Maroon",
+        "hex": "C32148",
+        "rgb": [ 195, 33, 72 ]
+    },
+    {
+        "name": "Crayola Mulberry",
+        "hex": "C8509b",
+        "rgb": [ 200, 80, 155 ]
+    },
+    {
+        "name": "Crayola Navy Blue",
+        "hex": "1974d2",
+        "rgb": [ 25, 116, 210 ]
+    },
+    {
+        "name": "Crayola Orange",
+        "hex": "Ff7538",
+        "rgb": [ 255, 117, 56 ]
+    },
+    {
+        "name": "Crayola Orange-red",
+        "hex": "Ff5349",
+        "rgb": [ 255, 83, 73 ]
+    },
+    {
+        "name": "Crayola Orange-yellow",
+        "hex": "F8d568",
+        "rgb": [ 248, 213, 104 ]
+    },
+    {
+        "name": "Crayola Orchid",
+        "hex": "E29cd2",
+        "rgb": [ 226, 156, 210 ]
+    },
+    {
+        "name": "Crayola Outer Space",
+        "hex": "2d383a",
+        "rgb": [ 45, 56, 58 ]
+    },
+    {
+        "name": "Crayola Periwinkle",
+        "hex": "C3cde6",
+        "rgb": [ 195, 205, 230 ]
+    },
+    {
+        "name": "Crayola Red",
+        "hex": "Ee204d",
+        "rgb": [ 238, 32, 77 ]
+    },
+    {
+        "name": "Crayola Red-orange",
+        "hex": "Ff681f",
+        "rgb": [ 255, 104, 31 ]
+    },
+    {
+        "name": "Crayola Red-violet",
+        "hex": "C0448f",
+        "rgb": [ 192, 68, 143 ]
+    },
+    {
+        "name": "Crayola Sea Green",
+        "hex": "00ffcd",
+        "rgb": [ 0, 255, 205 ]
+    },
+    {
+        "name": "Crayola Shocking Pink",
+        "hex": "Ff6fff",
+        "rgb": [ 255, 111, 255 ]
+    },
+    {
+        "name": "Crayola Silver",
+        "hex": "C9c0bb",
+        "rgb": [ 201, 192, 187 ]
+    },
+    {
+        "name": "Crayola Sky Blue",
+        "hex": "76d7ea",
+        "rgb": [ 118, 215, 234 ]
+    },
+    {
+        "name": "Crayola Spring Green",
+        "hex": "Ecebbd",
+        "rgb": [ 236, 235, 189 ]
+    },
+    {
+        "name": "Crayola Tan",
+        "hex": "D99a6c",
+        "rgb": [ 217, 154, 108 ]
+    },
+    {
+        "name": "Crayola Thistle",
+        "hex": "Ebb0d7",
+        "rgb": [ 235, 176, 215 ]
+    },
+    {
+        "name": "Crayola Violet",
+        "hex": "963d7f",
+        "rgb": [ 150, 61, 127 ]
+    },
+    {
+        "name": "Crayola Violet-blue",
+        "hex": "766ec8",
+        "rgb": [ 118, 110, 200 ]
+    },
+    {
+        "name": "Crayola Yellow",
+        "hex": "Fce883",
+        "rgb": [ 252, 232, 131 ]
+    },
+    {
+        "name": "Crayola Yellow-green",
+        "hex": "C5e384",
+        "rgb": [ 197, 227, 132 ]
+    },
+    {
+        "name": "Cream",
+        "hex": "Fffdd0",
+        "rgb": [ 255, 253, 208 ]
+    },
+    {
+        "name": "Crimson",
+        "hex": "Dc143c",
+        "rgb": [ 220, 20, 60 ]
+    },
+    {
+        "name": "Crimson Glory",
+        "hex": "Be0032",
+        "rgb": [ 190, 0, 50 ]
+    },
+    {
+        "name": "Crimson Red",
+        "hex": "990000",
+        "rgb": [ 153, 0, 0 ]
+    },
+    {
+        "name": "Crystal",
+        "hex": "A7d8de",
+        "rgb": [ 167, 216, 222 ]
+    },
+    {
+        "name": "Crystal Blue",
+        "hex": "68a0b0",
+        "rgb": [ 104, 160, 176 ]
+    },
+    {
+        "name": "Cultured",
+        "hex": "F5f5f5",
+        "rgb": [ 245, 245, 245 ]
+    },
+    {
+        "name": "Cyan",
+        "hex": "00ffff",
+        "rgb": [ 0, 255, 255 ]
+    },
+    {
+        "name": "Cyan Azure",
+        "hex": "4e82b4",
+        "rgb": [ 78, 130, 180 ]
+    },
+    {
+        "name": "Cyan Cobalt Blue",
+        "hex": "28589c",
+        "rgb": [ 40, 88, 156 ]
+    },
+    {
+        "name": "Cyan Cornflower Blue",
+        "hex": "188bc2",
+        "rgb": [ 24, 139, 194 ]
+    },
+    {
+        "name": "Cyan-blue Azure",
+        "hex": "4682bf",
+        "rgb": [ 70, 130, 191 ]
+    },
+    {
+        "name": "Cyber Grape",
+        "hex": "58427c",
+        "rgb": [ 88, 66, 124 ]
+    },
+    {
+        "name": "Cyber Yellow",
+        "hex": "Ffd300",
+        "rgb": [ 255, 211, 0 ]
+    },
+    {
+        "name": "Cyclamen",
+        "hex": "F56fa1",
+        "rgb": [ 245, 111, 161 ]
+    },
+    {
+        "name": "Daffodil",
+        "hex": "Ffff31",
+        "rgb": [ 255, 255, 49 ]
+    },
+    {
+        "name": "Dandelion",
+        "hex": "F0e130",
+        "rgb": [ 240, 225, 48 ]
+    },
+    {
+        "name": "Dark Blood",
+        "hex": "630f0f",
+        "rgb": [ 99, 15, 15 ]
+    },
+    {
+        "name": "Dark Blue",
+        "hex": "00008b",
+        "rgb": [ 0, 0, 139 ]
+    },
+    {
+        "name": "Dark Blue-gray",
+        "hex": "666699",
+        "rgb": [ 102, 102, 153 ]
+    },
+    {
+        "name": "Dark Bronze",
+        "hex": "804a00",
+        "rgb": [ 128, 74, 0 ]
+    },
+    {
+        "name": "Dark Brown",
+        "hex": "654321",
+        "rgb": [ 101, 67, 33 ]
+    },
+    {
+        "name": "Dark Brown-tangelo",
+        "hex": "88654e",
+        "rgb": [ 136, 101, 78 ]
+    },
+    {
+        "name": "Dark Byzantium",
+        "hex": "5d3954",
+        "rgb": [ 93, 57, 84 ]
+    },
+    {
+        "name": "Dark Candy Apple Red",
+        "hex": "A40000",
+        "rgb": [ 164, 0, 0 ]
+    },
+    {
+        "name": "Dark Cerulean",
+        "hex": "08457e",
+        "rgb": [ 8, 69, 126 ]
+    },
+    {
+        "name": "Dark Charcoal",
+        "hex": "333333",
+        "rgb": [ 51, 51, 51 ]
+    },
+    {
+        "name": "Dark Chestnut",
+        "hex": "986960",
+        "rgb": [ 152, 105, 96 ]
+    },
+    {
+        "name": "Dark Chocolate",
+        "hex": "490206",
+        "rgb": [ 73, 2, 6 ]
+    },
+    {
+        "name": "Dark Coral",
+        "hex": "Cd5b45",
+        "rgb": [ 205, 91, 69 ]
+    },
+    {
+        "name": "Dark Cornflower Blue",
+        "hex": "26428b",
+        "rgb": [ 38, 66, 139 ]
+    },
+    {
+        "name": "Dark Cyan",
+        "hex": "008b8b",
+        "rgb": [ 0, 139, 139 ]
+    },
+    {
+        "name": "Dark Electric Blue",
+        "hex": "536878",
+        "rgb": [ 83, 104, 120 ]
+    },
+    {
+        "name": "Dark Gold",
+        "hex": "Aa6c39",
+        "rgb": [ 170, 108, 57 ]
+    },
+    {
+        "name": "Dark Goldenrod",
+        "hex": "B8860b",
+        "rgb": [ 184, 134, 11 ]
+    },
+    {
+        "name": "Dark Gray (x11)",
+        "hex": "A9a9a9",
+        "rgb": [ 169, 169, 169 ]
+    },
+    {
+        "name": "Dark Green",
+        "hex": "013220",
+        "rgb": [ 1, 50, 32 ]
+    },
+    {
+        "name": "Dark Green (x11)",
+        "hex": "006400",
+        "rgb": [ 0, 100, 0 ]
+    },
+    {
+        "name": "Dark Gunmetal",
+        "hex": "1f262a",
+        "rgb": [ 31, 38, 42 ]
+    },
+    {
+        "name": "Dark Imperial Blue",
+        "hex": "00416a",
+        "rgb": [ 0, 65, 106 ]
+    },
+    {
+        "name": "Dark Imperial Blue",
+        "hex": "00147e",
+        "rgb": [ 0, 20, 126 ]
+    },
+    {
+        "name": "Dark Jungle Green",
+        "hex": "1a2421",
+        "rgb": [ 26, 36, 33 ]
+    },
+    {
+        "name": "Dark Khaki",
+        "hex": "Bdb76b",
+        "rgb": [ 189, 183, 107 ]
+    },
+    {
+        "name": "Dark Lava",
+        "hex": "483c32",
+        "rgb": [ 72, 60, 50 ]
+    },
+    {
+        "name": "Dark Lavender",
+        "hex": "734f96",
+        "rgb": [ 115, 79, 150 ]
+    },
+    {
+        "name": "Dark Lemon Lime",
+        "hex": "8bbe1b",
+        "rgb": [ 139, 190, 27 ]
+    },
+    {
+        "name": "Dark Liver",
+        "hex": "534b4f",
+        "rgb": [ 83, 75, 79 ]
+    },
+    {
+        "name": "Dark Magenta",
+        "hex": "8b008b",
+        "rgb": [ 139, 0, 139 ]
+    },
+    {
+        "name": "Dark Medium Gray",
+        "hex": "A9a9a9",
+        "rgb": [ 169, 169, 169 ]
+    },
+    {
+        "name": "Dark Midnight Blue",
+        "hex": "003366",
+        "rgb": [ 0, 51, 102 ]
+    },
+    {
+        "name": "Dark Moss Green",
+        "hex": "4a5d23",
+        "rgb": [ 74, 93, 35 ]
+    },
+    {
+        "name": "Dark Olive Drab",
+        "hex": "3c341f",
+        "rgb": [ 60, 52, 31 ]
+    },
+    {
+        "name": "Dark Olive Green",
+        "hex": "556b2f",
+        "rgb": [ 85, 107, 47 ]
+    },
+    {
+        "name": "Dark Orange",
+        "hex": "Ff8c00",
+        "rgb": [ 255, 140, 0 ]
+    },
+    {
+        "name": "Dark Orchid",
+        "hex": "9932cc",
+        "rgb": [ 153, 50, 204 ]
+    },
+    {
+        "name": "Dark Pastel Blue",
+        "hex": "779ecb",
+        "rgb": [ 119, 158, 203 ]
+    },
+    {
+        "name": "Dark Pastel Green",
+        "hex": "03c03c",
+        "rgb": [ 3, 192, 60 ]
+    },
+    {
+        "name": "Dark Pastel Purple",
+        "hex": "966fd6",
+        "rgb": [ 150, 111, 214 ]
+    },
+    {
+        "name": "Dark Pastel Red",
+        "hex": "C23b22",
+        "rgb": [ 194, 59, 34 ]
+    },
+    {
+        "name": "Dark Pink",
+        "hex": "E75480",
+        "rgb": [ 231, 84, 128 ]
+    },
+    {
+        "name": "Dark Powder Blue",
+        "hex": "003399",
+        "rgb": [ 0, 51, 153 ]
+    },
+    {
+        "name": "Dark Puce",
+        "hex": "4f3a3c",
+        "rgb": [ 79, 58, 60 ]
+    },
+    {
+        "name": "Dark Purple",
+        "hex": "301934",
+        "rgb": [ 48, 25, 52 ]
+    },
+    {
+        "name": "Dark Raspberry",
+        "hex": "872657",
+        "rgb": [ 135, 38, 87 ]
+    },
+    {
+        "name": "Dark Red",
+        "hex": "8b0000",
+        "rgb": [ 139, 0, 0 ]
+    },
+    {
+        "name": "Dark Salmon",
+        "hex": "E9967a",
+        "rgb": [ 233, 150, 122 ]
+    },
+    {
+        "name": "Dark Scarlet",
+        "hex": "560319",
+        "rgb": [ 86, 3, 25 ]
+    },
+    {
+        "name": "Dark Sea Green",
+        "hex": "8fbc8f",
+        "rgb": [ 143, 188, 143 ]
+    },
+    {
+        "name": "Dark Sienna",
+        "hex": "3c1414",
+        "rgb": [ 60, 20, 20 ]
+    },
+    {
+        "name": "Dark Silver",
+        "hex": "71706e",
+        "rgb": [ 113, 112, 110 ]
+    },
+    {
+        "name": "Dark Sky Blue",
+        "hex": "8cbed6",
+        "rgb": [ 140, 190, 214 ]
+    },
+    {
+        "name": "Dark Slate Blue",
+        "hex": "483d8b",
+        "rgb": [ 72, 61, 139 ]
+    },
+    {
+        "name": "Dark Slate Gray",
+        "hex": "2f4f4f",
+        "rgb": [ 47, 79, 79 ]
+    },
+    {
+        "name": "Dark Spring Green",
+        "hex": "177245",
+        "rgb": [ 23, 114, 69 ]
+    },
+    {
+        "name": "Dark Tan",
+        "hex": "918151",
+        "rgb": [ 145, 129, 81 ]
+    },
+    {
+        "name": "Dark Tangerine",
+        "hex": "Ffa812",
+        "rgb": [ 255, 168, 18 ]
+    },
+    {
+        "name": "Dark Taupe",
+        "hex": "483c32",
+        "rgb": [ 72, 60, 50 ]
+    },
+    {
+        "name": "Dark Terra Cotta",
+        "hex": "Cc4e5c",
+        "rgb": [ 204, 78, 92 ]
+    },
+    {
+        "name": "Dark Turquoise",
+        "hex": "00ced1",
+        "rgb": [ 0, 206, 209 ]
+    },
+    {
+        "name": "Dark Vanilla",
+        "hex": "D1bea8",
+        "rgb": [ 209, 190, 168 ]
+    },
+    {
+        "name": "Dark Violet",
+        "hex": "9400d3",
+        "rgb": [ 148, 0, 211 ]
+    },
+    {
+        "name": "Dark Yellow",
+        "hex": "9b870c",
+        "rgb": [ 155, 135, 12 ]
+    },
+    {
+        "name": "Dartmouth Green",
+        "hex": "00703c",
+        "rgb": [ 0, 112, 60 ]
+    },
+    {
+        "name": "Davy's Grey",
+        "hex": "555555",
+        "rgb": [ 85, 85, 85 ]
+    },
+    {
+        "name": "Debian Red",
+        "hex": "D70a53",
+        "rgb": [ 215, 10, 83 ]
+    },
+    {
+        "name": "Deep Amethyst",
+        "hex": "9c8aa4",
+        "rgb": [ 156, 138, 164 ]
+    },
+    {
+        "name": "Deep Aquamarine",
+        "hex": "40826d",
+        "rgb": [ 64, 130, 109 ]
+    },
+    {
+        "name": "Deep Carmine",
+        "hex": "A9203e",
+        "rgb": [ 169, 32, 62 ]
+    },
+    {
+        "name": "Deep Carmine Pink",
+        "hex": "Ef3038",
+        "rgb": [ 239, 48, 56 ]
+    },
+    {
+        "name": "Deep Carrot Orange",
+        "hex": "E9692c",
+        "rgb": [ 233, 105, 44 ]
+    },
+    {
+        "name": "Deep Cerise",
+        "hex": "Da3287",
+        "rgb": [ 218, 50, 135 ]
+    },
+    {
+        "name": "Deep Champagne",
+        "hex": "Fad6a5",
+        "rgb": [ 250, 214, 165 ]
+    },
+    {
+        "name": "Deep Chestnut",
+        "hex": "B94e48",
+        "rgb": [ 185, 78, 72 ]
+    },
+    {
+        "name": "Deep Coffee",
+        "hex": "704241",
+        "rgb": [ 112, 66, 65 ]
+    },
+    {
+        "name": "Deep Dumpling",
+        "hex": "9b351b",
+        "rgb": [ 155, 53, 27 ]
+    },
+    {
+        "name": "Deep Fuchsia",
+        "hex": "C154c1",
+        "rgb": [ 193, 84, 193 ]
+    },
+    {
+        "name": "Deep Green",
+        "hex": "056608",
+        "rgb": [ 5, 102, 8 ]
+    },
+    {
+        "name": "Deep Green-cyan Turquoise",
+        "hex": "0e7c61",
+        "rgb": [ 14, 124, 97 ]
+    },
+    {
+        "name": "Deep Jungle Green",
+        "hex": "004b49",
+        "rgb": [ 0, 75, 73 ]
+    },
+    {
+        "name": "Deep Koamaru",
+        "hex": "333366",
+        "rgb": [ 51, 51, 102 ]
+    },
+    {
+        "name": "Deep Lemon",
+        "hex": "F5c71a",
+        "rgb": [ 245, 199, 26 ]
+    },
+    {
+        "name": "Deep Lilac",
+        "hex": "9955bb",
+        "rgb": [ 153, 85, 187 ]
+    },
+    {
+        "name": "Deep Magenta",
+        "hex": "Cc00cc",
+        "rgb": [ 204, 0, 204 ]
+    },
+    {
+        "name": "Deep Maroon",
+        "hex": "820000",
+        "rgb": [ 130, 0, 0 ]
+    },
+    {
+        "name": "Deep Mauve",
+        "hex": "D473d4",
+        "rgb": [ 212, 115, 212 ]
+    },
+    {
+        "name": "Deep Moss Green",
+        "hex": "355e3b",
+        "rgb": [ 53, 94, 59 ]
+    },
+    {
+        "name": "Deep Peach",
+        "hex": "Ffcba4",
+        "rgb": [ 255, 203, 164 ]
+    },
+    {
+        "name": "Deep Pink",
+        "hex": "Ff1493",
+        "rgb": [ 255, 20, 147 ]
+    },
+    {
+        "name": "Deep Puce",
+        "hex": "A95c68",
+        "rgb": [ 169, 92, 104 ]
+    },
+    {
+        "name": "Deep Red",
+        "hex": "850101",
+        "rgb": [ 133, 1, 1 ]
+    },
+    {
+        "name": "Deep Ruby",
+        "hex": "843f5b",
+        "rgb": [ 132, 63, 91 ]
+    },
+    {
+        "name": "Deep Saffron",
+        "hex": "Ff9933",
+        "rgb": [ 255, 153, 51 ]
+    },
+    {
+        "name": "Deep Sky Blue",
+        "hex": "00bfff",
+        "rgb": [ 0, 191, 255 ]
+    },
+    {
+        "name": "Deep Space Sparkle",
+        "hex": "4a646c",
+        "rgb": [ 74, 100, 108 ]
+    },
+    {
+        "name": "Deep Spring Bud",
+        "hex": "556b2f",
+        "rgb": [ 85, 107, 47 ]
+    },
+    {
+        "name": "Deep Taupe",
+        "hex": "7e5e60",
+        "rgb": [ 126, 94, 96 ]
+    },
+    {
+        "name": "Deep Tuscan Red",
+        "hex": "66424d",
+        "rgb": [ 102, 66, 77 ]
+    },
+    {
+        "name": "Deep Violet",
+        "hex": "330066",
+        "rgb": [ 51, 0, 102 ]
+    },
+    {
+        "name": "Deer",
+        "hex": "Ba8759",
+        "rgb": [ 186, 135, 89 ]
+    },
+    {
+        "name": "Denim",
+        "hex": "1560bd",
+        "rgb": [ 21, 96, 189 ]
+    },
+    {
+        "name": "Denim Blue",
+        "hex": "2243b6",
+        "rgb": [ 34, 67, 182 ]
+    },
+    {
+        "name": "Desaturated Cyan",
+        "hex": "669999",
+        "rgb": [ 102, 153, 153 ]
+    },
+    {
+        "name": "Desert",
+        "hex": "C19a6b",
+        "rgb": [ 193, 154, 107 ]
+    },
+    {
+        "name": "Desert Sand",
+        "hex": "Edc9af",
+        "rgb": [ 237, 201, 175 ]
+    },
+    {
+        "name": "Desire",
+        "hex": "Ea3c53",
+        "rgb": [ 234, 60, 83 ]
+    },
+    {
+        "name": "Diamond",
+        "hex": "B9f2ff",
+        "rgb": [ 185, 242, 255 ]
+    },
+    {
+        "name": "Dim Gray",
+        "hex": "696969",
+        "rgb": [ 105, 105, 105 ]
+    },
+    {
+        "name": "Dingy Dungeon",
+        "hex": "C53151",
+        "rgb": [ 197, 49, 81 ]
+    },
+    {
+        "name": "Dirt",
+        "hex": "9b7653",
+        "rgb": [ 155, 118, 83 ]
+    },
+    {
+        "name": "Dirty Brown",
+        "hex": "B5651e",
+        "rgb": [ 181, 101, 30 ]
+    },
+    {
+        "name": "Dirty White",
+        "hex": "E8e4c9",
+        "rgb": [ 232, 228, 201 ]
+    },
+    {
+        "name": "Dodger Blue",
+        "hex": "1e90ff",
+        "rgb": [ 30, 144, 255 ]
+    },
+    {
+        "name": "Dodie Yellow",
+        "hex": "Fef65b",
+        "rgb": [ 254, 246, 91 ]
+    },
+    {
+        "name": "Dogs Liver",
+        "hex": "B86d29",
+        "rgb": [ 184, 109, 41 ]
+    },
+    {
+        "name": "Dogwood Rose",
+        "hex": "D71868",
+        "rgb": [ 215, 24, 104 ]
+    },
+    {
+        "name": "Dollar Bill",
+        "hex": "85bb65",
+        "rgb": [ 133, 187, 101 ]
+    },
+    {
+        "name": "Dolphin Gray",
+        "hex": "828e84",
+        "rgb": [ 130, 142, 132 ]
+    },
+    {
+        "name": "Drab",
+        "hex": "967117",
+        "rgb": [ 150, 113, 23 ]
+    },
+    {
+        "name": "Duke Blue",
+        "hex": "00009c",
+        "rgb": [ 0, 0, 156 ]
+    },
+    {
+        "name": "Dust Storm",
+        "hex": "E5ccc9",
+        "rgb": [ 229, 204, 201 ]
+    },
+    {
+        "name": "Dutch White",
+        "hex": "Efdfbb",
+        "rgb": [ 239, 223, 187 ]
+    },
+    {
+        "name": "Earth Yellow",
+        "hex": "E1a95f",
+        "rgb": [ 225, 169, 95 ]
+    },
+    {
+        "name": "Ebony",
+        "hex": "555d50",
+        "rgb": [ 85, 93, 80 ]
+    },
+    {
+        "name": "Ecru",
+        "hex": "C2b280",
+        "rgb": [ 194, 178, 128 ]
+    },
+    {
+        "name": "Eerie Black",
+        "hex": "1b1b1b",
+        "rgb": [ 27, 27, 27 ]
+    },
+    {
+        "name": "Eggplant",
+        "hex": "614051",
+        "rgb": [ 97, 64, 81 ]
+    },
+    {
+        "name": "Eggshell",
+        "hex": "F0ead6",
+        "rgb": [ 240, 234, 214 ]
+    },
+    {
+        "name": "Egyptian Blue",
+        "hex": "1034a6",
+        "rgb": [ 16, 52, 166 ]
+    },
+    {
+        "name": "Electric Blue",
+        "hex": "7df9ff",
+        "rgb": [ 125, 249, 255 ]
+    },
+    {
+        "name": "Electric Brown",
+        "hex": "B56257",
+        "rgb": [ 181, 98, 87 ]
+    },
+    {
+        "name": "Electric Crimson",
+        "hex": "Ff003f",
+        "rgb": [ 255, 0, 63 ]
+    },
+    {
+        "name": "Electric Cyan",
+        "hex": "00ffff",
+        "rgb": [ 0, 255, 255 ]
+    },
+    {
+        "name": "Electric Green",
+        "hex": "00ff00",
+        "rgb": [ 0, 255, 0 ]
+    },
+    {
+        "name": "Electric Indigo",
+        "hex": "6f00ff",
+        "rgb": [ 111, 0, 255 ]
+    },
+    {
+        "name": "Electric Lavender",
+        "hex": "F4bbff",
+        "rgb": [ 244, 187, 255 ]
+    },
+    {
+        "name": "Electric Lime",
+        "hex": "Ccff00",
+        "rgb": [ 204, 255, 0 ]
+    },
+    {
+        "name": "Electric Orange",
+        "hex": "Ff3503",
+        "rgb": [ 255, 53, 3 ]
+    },
+    {
+        "name": "Electric Pink",
+        "hex": "F62681",
+        "rgb": [ 246, 38, 129 ]
+    },
+    {
+        "name": "Electric Purple",
+        "hex": "Bf00ff",
+        "rgb": [ 191, 0, 255 ]
+    },
+    {
+        "name": "Electric Red",
+        "hex": "E60000",
+        "rgb": [ 230, 0, 0 ]
+    },
+    {
+        "name": "Electric Ultramarine",
+        "hex": "3f00ff",
+        "rgb": [ 63, 0, 255 ]
+    },
+    {
+        "name": "Electric Violet",
+        "hex": "8f00ff",
+        "rgb": [ 143, 0, 255 ]
+    },
+    {
+        "name": "Electric Yellow",
+        "hex": "Ffff33",
+        "rgb": [ 255, 255, 51 ]
+    },
+    {
+        "name": "Emerald",
+        "hex": "50c878",
+        "rgb": [ 80, 200, 120 ]
+    },
+    {
+        "name": "Emerald Green",
+        "hex": "046307",
+        "rgb": [ 4, 99, 7 ]
+    },
+    {
+        "name": "Eminence",
+        "hex": "6c3082",
+        "rgb": [ 108, 48, 130 ]
+    },
+    {
+        "name": "English Green",
+        "hex": "1b4d3e",
+        "rgb": [ 27, 77, 62 ]
+    },
+    {
+        "name": "English Lavender",
+        "hex": "B48395",
+        "rgb": [ 180, 131, 149 ]
+    },
+    {
+        "name": "English Red",
+        "hex": "Ab4b52",
+        "rgb": [ 171, 75, 82 ]
+    },
+    {
+        "name": "English Vermillion",
+        "hex": "Cc474b",
+        "rgb": [ 204, 71, 75 ]
+    },
+    {
+        "name": "English Violet",
+        "hex": "563c5c",
+        "rgb": [ 86, 60, 92 ]
+    },
+    {
+        "name": "Eton Blue",
+        "hex": "96c8a2",
+        "rgb": [ 150, 200, 162 ]
+    },
+    {
+        "name": "Eucalyptus",
+        "hex": "44d7a8",
+        "rgb": [ 68, 215, 168 ]
+    },
+    {
+        "name": "Fallow",
+        "hex": "C19a6b",
+        "rgb": [ 193, 154, 107 ]
+    },
+    {
+        "name": "Falu Red",
+        "hex": "801818",
+        "rgb": [ 128, 24, 24 ]
+    },
+    {
+        "name": "Fandango",
+        "hex": "B53389",
+        "rgb": [ 181, 51, 137 ]
+    },
+    {
+        "name": "Fandango Pink",
+        "hex": "De5285",
+        "rgb": [ 222, 82, 133 ]
+    },
+    {
+        "name": "Fashion Fuchsia",
+        "hex": "F400a1",
+        "rgb": [ 244, 0, 161 ]
+    },
+    {
+        "name": "Fawn",
+        "hex": "E5aa70",
+        "rgb": [ 229, 170, 112 ]
+    },
+    {
+        "name": "Feldgrau",
+        "hex": "4d5d53",
+        "rgb": [ 77, 93, 83 ]
+    },
+    {
+        "name": "Feldspar",
+        "hex": "Fdd5b1",
+        "rgb": [ 253, 213, 177 ]
+    },
+    {
+        "name": "Fern Green",
+        "hex": "4f7942",
+        "rgb": [ 79, 121, 66 ]
+    },
+    {
+        "name": "Ferrari Red",
+        "hex": "Ff2800",
+        "rgb": [ 255, 40, 0 ]
+    },
+    {
+        "name": "Field Drab",
+        "hex": "6c541e",
+        "rgb": [ 108, 84, 30 ]
+    },
+    {
+        "name": "Fiery Rose",
+        "hex": "Ff5470",
+        "rgb": [ 255, 84, 112 ]
+    },
+    {
+        "name": "Fire Engine Red",
+        "hex": "Ce2029",
+        "rgb": [ 206, 32, 41 ]
+    },
+    {
+        "name": "Fire Opal",
+        "hex": "E95c4b",
+        "rgb": [ 233, 92, 75 ]
+    },
+    {
+        "name": "Firebrick",
+        "hex": "B22222",
+        "rgb": [ 178, 34, 34 ]
+    },
+    {
+        "name": "Flame",
+        "hex": "E25822",
+        "rgb": [ 226, 88, 34 ]
+    },
+    {
+        "name": "Flamingo Pink",
+        "hex": "Fc8eac",
+        "rgb": [ 252, 142, 172 ]
+    },
+    {
+        "name": "Flattery",
+        "hex": "6b4423",
+        "rgb": [ 107, 68, 35 ]
+    },
+    {
+        "name": "Flavescent",
+        "hex": "F7e98e",
+        "rgb": [ 247, 233, 142 ]
+    },
+    {
+        "name": "Flax",
+        "hex": "Eedc82",
+        "rgb": [ 238, 220, 130 ]
+    },
+    {
+        "name": "Flesh",
+        "hex": "Ffe9d1",
+        "rgb": [ 255, 233, 209 ]
+    },
+    {
+        "name": "Flirt",
+        "hex": "A2006d",
+        "rgb": [ 162, 0, 109 ]
+    },
+    {
+        "name": "Floral Lavender",
+        "hex": "B57edc",
+        "rgb": [ 181, 126, 220 ]
+    },
+    {
+        "name": "Floral White",
+        "hex": "Fffaf0",
+        "rgb": [ 255, 250, 240 ]
+    },
+    {
+        "name": "Fluorescent Blue",
+        "hex": "15f4ee",
+        "rgb": [ 21, 244, 238 ]
+    },
+    {
+        "name": "Fluorescent Orange",
+        "hex": "Ffbf00",
+        "rgb": [ 255, 191, 0 ]
+    },
+    {
+        "name": "Fluorescent Pink",
+        "hex": "Ff1493",
+        "rgb": [ 255, 20, 147 ]
+    },
+    {
+        "name": "Fluorescent Yellow",
+        "hex": "Ccff00",
+        "rgb": [ 204, 255, 0 ]
+    },
+    {
+        "name": "Fogra Black",
+        "hex": "010b13",
+        "rgb": [ 1, 11, 19 ]
+    },
+    {
+        "name": "Folly",
+        "hex": "Ff004f",
+        "rgb": [ 255, 0, 79 ]
+    },
+    {
+        "name": "Forest Green",
+        "hex": "228b22",
+        "rgb": [ 34, 139, 34 ]
+    },
+    {
+        "name": "French Beige",
+        "hex": "A67b5b",
+        "rgb": [ 166, 123, 91 ]
+    },
+    {
+        "name": "French Bistre",
+        "hex": "856d4d",
+        "rgb": [ 133, 109, 77 ]
+    },
+    {
+        "name": "French Blue",
+        "hex": "0072bb",
+        "rgb": [ 0, 114, 187 ]
+    },
+    {
+        "name": "French Fuchsia",
+        "hex": "Fd3f92",
+        "rgb": [ 253, 63, 146 ]
+    },
+    {
+        "name": "French Lilac",
+        "hex": "86608e",
+        "rgb": [ 134, 96, 142 ]
+    },
+    {
+        "name": "French Lime",
+        "hex": "9efd38",
+        "rgb": [ 158, 253, 56 ]
+    },
+    {
+        "name": "French Mauve",
+        "hex": "D473d4",
+        "rgb": [ 212, 115, 212 ]
+    },
+    {
+        "name": "French Pink",
+        "hex": "Fd6c9e",
+        "rgb": [ 253, 108, 158 ]
+    },
+    {
+        "name": "French Plum",
+        "hex": "811453",
+        "rgb": [ 129, 20, 83 ]
+    },
+    {
+        "name": "French Puce",
+        "hex": "4e1609",
+        "rgb": [ 78, 22, 9 ]
+    },
+    {
+        "name": "French Raspberry",
+        "hex": "C72c48",
+        "rgb": [ 199, 44, 72 ]
+    },
+    {
+        "name": "French Rose",
+        "hex": "F64a8a",
+        "rgb": [ 246, 74, 138 ]
+    },
+    {
+        "name": "French Sky Blue",
+        "hex": "77b5fe",
+        "rgb": [ 119, 181, 254 ]
+    },
+    {
+        "name": "French Violet",
+        "hex": "8806ce",
+        "rgb": [ 136, 6, 206 ]
+    },
+    {
+        "name": "French Wine",
+        "hex": "Ac1e44",
+        "rgb": [ 172, 30, 68 ]
+    },
+    {
+        "name": "Fresh Air",
+        "hex": "A6e7ff",
+        "rgb": [ 166, 231, 255 ]
+    },
+    {
+        "name": "Frostbite",
+        "hex": "E936a7",
+        "rgb": [ 233, 54, 167 ]
+    },
+    {
+        "name": "Fuchsia",
+        "hex": "Ff00ff",
+        "rgb": [ 255, 0, 255 ]
+    },
+    {
+        "name": "Fuchsia Pink",
+        "hex": "Ff77ff",
+        "rgb": [ 255, 119, 255 ]
+    },
+    {
+        "name": "Fuchsia Purple",
+        "hex": "Cc397b",
+        "rgb": [ 204, 57, 123 ]
+    },
+    {
+        "name": "Fuchsia Rose",
+        "hex": "C74375",
+        "rgb": [ 199, 67, 117 ]
+    },
+    {
+        "name": "Fulvous",
+        "hex": "E48400",
+        "rgb": [ 228, 132, 0 ]
+    },
+    {
+        "name": "Fuzzy Wuzzy",
+        "hex": "Cc6666",
+        "rgb": [ 204, 102, 102 ]
+    },
+    {
+        "name": "Gainsboro",
+        "hex": "Dcdcdc",
+        "rgb": [ 220, 220, 220 ]
+    },
+    {
+        "name": "Gamboge",
+        "hex": "E49b0f",
+        "rgb": [ 228, 155, 15 ]
+    },
+    {
+        "name": "Gamboge Orange",
+        "hex": "996600",
+        "rgb": [ 153, 102, 0 ]
+    },
+    {
+        "name": "Gargoyle Gas",
+        "hex": "Ffdf46",
+        "rgb": [ 255, 223, 70 ]
+    },
+    {
+        "name": "Garnet",
+        "hex": "733635",
+        "rgb": [ 115, 54, 53 ]
+    },
+    {
+        "name": "Generic Viridian",
+        "hex": "007f66",
+        "rgb": [ 0, 127, 102 ]
+    },
+    {
+        "name": "Ghost White",
+        "hex": "F8f8ff",
+        "rgb": [ 248, 248, 255 ]
+    },
+    {
+        "name": "Giant's Club",
+        "hex": "B05c52",
+        "rgb": [ 176, 92, 82 ]
+    },
+    {
+        "name": "Giants Orange",
+        "hex": "Fe5a1d",
+        "rgb": [ 254, 90, 29 ]
+    },
+    {
+        "name": "Glaucous",
+        "hex": "6082b6",
+        "rgb": [ 96, 130, 182 ]
+    },
+    {
+        "name": "Glossy Grape",
+        "hex": "Ab92b3",
+        "rgb": [ 171, 146, 179 ]
+    },
+    {
+        "name": "Go Green",
+        "hex": "00ab66",
+        "rgb": [ 0, 171, 102 ]
+    },
+    {
+        "name": "Gold",
+        "hex": "Ffd700",
+        "rgb": [ 255, 215, 0 ]
+    },
+    {
+        "name": "Gold Foil",
+        "hex": "Bd9b16",
+        "rgb": [ 189, 155, 22 ]
+    },
+    {
+        "name": "Gold Fusion",
+        "hex": "85754e",
+        "rgb": [ 133, 117, 78 ]
+    },
+    {
+        "name": "Golden Brown",
+        "hex": "996515",
+        "rgb": [ 153, 101, 21 ]
+    },
+    {
+        "name": "Golden Gate Bridge International Orange",
+        "hex": "C0362c",
+        "rgb": [ 192, 54, 44 ]
+    },
+    {
+        "name": "Golden Poppy",
+        "hex": "Fcc200",
+        "rgb": [ 252, 194, 0 ]
+    },
+    {
+        "name": "Golden Yellow",
+        "hex": "Ffdf00",
+        "rgb": [ 255, 223, 0 ]
+    },
+    {
+        "name": "Goldenrod",
+        "hex": "Daa520",
+        "rgb": [ 218, 165, 32 ]
+    },
+    {
+        "name": "Granite Gray",
+        "hex": "676767",
+        "rgb": [ 103, 103, 103 ]
+    },
+    {
+        "name": "Granny Smith Apple",
+        "hex": "A8e4a0",
+        "rgb": [ 168, 228, 160 ]
+    },
+    {
+        "name": "Grape",
+        "hex": "6f2da8",
+        "rgb": [ 111, 45, 168 ]
+    },
+    {
+        "name": "Gray",
+        "hex": "808080",
+        "rgb": [ 128, 128, 128 ]
+    },
+    {
+        "name": "Gray (x11 Gray)",
+        "hex": "Bebebe",
+        "rgb": [ 190, 190, 190 ]
+    },
+    {
+        "name": "Gray-asparagus",
+        "hex": "465945",
+        "rgb": [ 70, 89, 69 ]
+    },
+    {
+        "name": "Gray-blue",
+        "hex": "8c92ac",
+        "rgb": [ 140, 146, 172 ]
+    },
+    {
+        "name": "Green",
+        "hex": "008000",
+        "rgb": [ 0, 128, 0 ]
+    },
+    {
+        "name": "Green Lizard",
+        "hex": "A7f432",
+        "rgb": [ 167, 244, 50 ]
+    },
+    {
+        "name": "Green Sheen",
+        "hex": "6eaea1",
+        "rgb": [ 110, 174, 161 ]
+    },
+    {
+        "name": "Green-blue",
+        "hex": "1164b4",
+        "rgb": [ 17, 100, 180 ]
+    },
+    {
+        "name": "Green-cyan",
+        "hex": "009966",
+        "rgb": [ 0, 153, 102 ]
+    },
+    {
+        "name": "Green-yellow",
+        "hex": "Adff2f",
+        "rgb": [ 173, 255, 47 ]
+    },
+    {
+        "name": "Grullo",
+        "hex": "A99a86",
+        "rgb": [ 169, 154, 134 ]
+    },
+    {
+        "name": "Gunmetal",
+        "hex": "2a3439",
+        "rgb": [ 42, 52, 57 ]
+    },
+    {
+        "name": "Guppie Green",
+        "hex": "00ff7f",
+        "rgb": [ 0, 255, 127 ]
+    },
+    {
+        "name": "Halayà úbe",
+        "hex": "663854",
+        "rgb": [ 102, 56, 84 ]
+    },
+    {
+        "name": "Halloween Orange",
+        "hex": "Eb6123",
+        "rgb": [ 235, 97, 35 ]
+    },
+    {
+        "name": "Han Blue",
+        "hex": "446ccf",
+        "rgb": [ 68, 108, 207 ]
+    },
+    {
+        "name": "Han Purple",
+        "hex": "5218fa",
+        "rgb": [ 82, 24, 250 ]
+    },
+    {
+        "name": "Hansa Yellow",
+        "hex": "E9d66b",
+        "rgb": [ 233, 214, 107 ]
+    },
+    {
+        "name": "Harlequin",
+        "hex": "3fff00",
+        "rgb": [ 63, 255, 0 ]
+    },
+    {
+        "name": "Harlequin Green",
+        "hex": "46cb18",
+        "rgb": [ 70, 203, 24 ]
+    },
+    {
+        "name": "Harvard Crimson",
+        "hex": "C90016",
+        "rgb": [ 201, 0, 22 ]
+    },
+    {
+        "name": "Harvest Gold",
+        "hex": "Da9100",
+        "rgb": [ 218, 145, 0 ]
+    },
+    {
+        "name": "Heart Gold",
+        "hex": "808000",
+        "rgb": [ 128, 128, 0 ]
+    },
+    {
+        "name": "Heat Wave",
+        "hex": "Ff7a00",
+        "rgb": [ 255, 122, 0 ]
+    },
+    {
+        "name": "Heidelberg Red",
+        "hex": "960018",
+        "rgb": [ 150, 0, 24 ]
+    },
+    {
+        "name": "Heliotrope",
+        "hex": "Df73ff",
+        "rgb": [ 223, 115, 255 ]
+    },
+    {
+        "name": "Heliotrope Gray",
+        "hex": "Aa98a9",
+        "rgb": [ 170, 152, 169 ]
+    },
+    {
+        "name": "Heliotrope Magenta",
+        "hex": "Aa00bb",
+        "rgb": [ 170, 0, 187 ]
+    },
+    {
+        "name": "Hershey Chocolate",
+        "hex": "3c1321",
+        "rgb": [ 60, 19, 33 ]
+    },
+    {
+        "name": "Hollywood Cerise",
+        "hex": "F400a1",
+        "rgb": [ 244, 0, 161 ]
+    },
+    {
+        "name": "Honeydew",
+        "hex": "F0fff0",
+        "rgb": [ 240, 255, 240 ]
+    },
+    {
+        "name": "Honolulu Blue",
+        "hex": "006db0",
+        "rgb": [ 0, 109, 176 ]
+    },
+    {
+        "name": "Hooker's Green",
+        "hex": "49796b",
+        "rgb": [ 73, 121, 107 ]
+    },
+    {
+        "name": "Horses Liver",
+        "hex": "543d37",
+        "rgb": [ 84, 61, 55 ]
+    },
+    {
+        "name": "Hot Magenta",
+        "hex": "Ff1dce",
+        "rgb": [ 255, 29, 206 ]
+    },
+    {
+        "name": "Hot Pink",
+        "hex": "Ff69b4",
+        "rgb": [ 255, 105, 180 ]
+    },
+    {
+        "name": "Hunter Green",
+        "hex": "355e3b",
+        "rgb": [ 53, 94, 59 ]
+    },
+    {
+        "name": "Iceberg",
+        "hex": "71a6d2",
+        "rgb": [ 113, 166, 210 ]
+    },
+    {
+        "name": "Icterine",
+        "hex": "Fcf75e",
+        "rgb": [ 252, 247, 94 ]
+    },
+    {
+        "name": "Iguana Green",
+        "hex": "71bc78",
+        "rgb": [ 113, 188, 120 ]
+    },
+    {
+        "name": "Illuminating Emerald",
+        "hex": "319177",
+        "rgb": [ 49, 145, 119 ]
+    },
+    {
+        "name": "Imperial",
+        "hex": "602f6b",
+        "rgb": [ 96, 47, 107 ]
+    },
+    {
+        "name": "Imperial Blue",
+        "hex": "002395",
+        "rgb": [ 0, 35, 149 ]
+    },
+    {
+        "name": "Imperial Purple",
+        "hex": "66023c",
+        "rgb": [ 102, 2, 60 ]
+    },
+    {
+        "name": "Imperial Red",
+        "hex": "Ed2939",
+        "rgb": [ 237, 41, 57 ]
+    },
+    {
+        "name": "Inchworm",
+        "hex": "B2ec5d",
+        "rgb": [ 178, 236, 93 ]
+    },
+    {
+        "name": "Independence",
+        "hex": "4c516d",
+        "rgb": [ 76, 81, 109 ]
+    },
+    {
+        "name": "India Green",
+        "hex": "138808",
+        "rgb": [ 19, 136, 8 ]
+    },
+    {
+        "name": "Indian Red",
+        "hex": "Cd5c5c",
+        "rgb": [ 205, 92, 92 ]
+    },
+    {
+        "name": "Indian Yellow",
+        "hex": "E3a857",
+        "rgb": [ 227, 168, 87 ]
+    },
+    {
+        "name": "Indigo",
+        "hex": "4b0082",
+        "rgb": [ 75, 0, 130 ]
+    },
+    {
+        "name": "Indigo Dye",
+        "hex": "091f92",
+        "rgb": [ 9, 31, 146 ]
+    },
+    {
+        "name": "Infra Red",
+        "hex": "Ff496c",
+        "rgb": [ 255, 73, 108 ]
+    },
+    {
+        "name": "Interdimensional Blue",
+        "hex": "360ccc",
+        "rgb": [ 54, 12, 204 ]
+    },
+    {
+        "name": "International Aerospace Orange",
+        "hex": "Ff4f00",
+        "rgb": [ 255, 79, 0 ]
+    },
+    {
+        "name": "International Engineering Orange",
+        "hex": "Ba160c",
+        "rgb": [ 186, 22, 12 ]
+    },
+    {
+        "name": "International Klein Blue",
+        "hex": "002fa7",
+        "rgb": [ 0, 47, 167 ]
+    },
+    {
+        "name": "Iris",
+        "hex": "5a4fcf",
+        "rgb": [ 90, 79, 207 ]
+    },
+    {
+        "name": "Irresistible",
+        "hex": "B3446c",
+        "rgb": [ 179, 68, 108 ]
+    },
+    {
+        "name": "Isabelline",
+        "hex": "F4f0ec",
+        "rgb": [ 244, 240, 236 ]
+    },
+    {
+        "name": "Islamic Green",
+        "hex": "009000",
+        "rgb": [ 0, 144, 0 ]
+    },
+    {
+        "name": "Italian Sky Blue",
+        "hex": "B2ffff",
+        "rgb": [ 178, 255, 255 ]
+    },
+    {
+        "name": "Ivory",
+        "hex": "Fffff0",
+        "rgb": [ 255, 255, 240 ]
+    },
+    {
+        "name": "Jacarta",
+        "hex": "3d325d",
+        "rgb": [ 61, 50, 93 ]
+    },
+    {
+        "name": "Jacko Bean",
+        "hex": "413628",
+        "rgb": [ 65, 54, 40 ]
+    },
+    {
+        "name": "Jade",
+        "hex": "00a86b",
+        "rgb": [ 0, 168, 107 ]
+    },
+    {
+        "name": "Japanese Carmine",
+        "hex": "9d2933",
+        "rgb": [ 157, 41, 51 ]
+    },
+    {
+        "name": "Japanese Indigo",
+        "hex": "264348",
+        "rgb": [ 38, 67, 72 ]
+    },
+    {
+        "name": "Japanese Laurel",
+        "hex": "2f7532",
+        "rgb": [ 47, 117, 50 ]
+    },
+    {
+        "name": "Japanese Violet",
+        "hex": "5b3256",
+        "rgb": [ 91, 50, 86 ]
+    },
+    {
+        "name": "Jasmine",
+        "hex": "F8de7e",
+        "rgb": [ 248, 222, 126 ]
+    },
+    {
+        "name": "Jasper",
+        "hex": "D73b3e",
+        "rgb": [ 215, 59, 62 ]
+    },
+    {
+        "name": "Jasper Orange",
+        "hex": "De8f4e",
+        "rgb": [ 222, 143, 78 ]
+    },
+    {
+        "name": "Jazzberry Jam",
+        "hex": "A50b5e",
+        "rgb": [ 165, 11, 94 ]
+    },
+    {
+        "name": "Jelly Bean",
+        "hex": "Da614e",
+        "rgb": [ 218, 97, 78 ]
+    },
+    {
+        "name": "Jelly Bean Blue",
+        "hex": "44798e",
+        "rgb": [ 68, 121, 142 ]
+    },
+    {
+        "name": "Jet",
+        "hex": "343434",
+        "rgb": [ 52, 52, 52 ]
+    },
+    {
+        "name": "Jet Stream",
+        "hex": "Bbd0c9",
+        "rgb": [ 187, 208, 201 ]
+    },
+    {
+        "name": "Jonquil",
+        "hex": "F4ca16",
+        "rgb": [ 244, 202, 22 ]
+    },
+    {
+        "name": "Jordy Blue",
+        "hex": "8ab9f1",
+        "rgb": [ 138, 185, 241 ]
+    },
+    {
+        "name": "June Bud",
+        "hex": "Bdda57",
+        "rgb": [ 189, 218, 87 ]
+    },
+    {
+        "name": "Jungle Green",
+        "hex": "29ab87",
+        "rgb": [ 41, 171, 135 ]
+    },
+    {
+        "name": "Kelly Green",
+        "hex": "4cbb17",
+        "rgb": [ 76, 187, 23 ]
+    },
+    {
+        "name": "Kenyan Copper",
+        "hex": "7c1c05",
+        "rgb": [ 124, 28, 5 ]
+    },
+    {
+        "name": "Keppel",
+        "hex": "3ab09e",
+        "rgb": [ 58, 176, 158 ]
+    },
+    {
+        "name": "Key Lime",
+        "hex": "E8f48c",
+        "rgb": [ 232, 244, 140 ]
+    },
+    {
+        "name": "Khaki",
+        "hex": "C3b091",
+        "rgb": [ 195, 176, 145 ]
+    },
+    {
+        "name": "Kiwi",
+        "hex": "8ee53f",
+        "rgb": [ 142, 229, 63 ]
+    },
+    {
+        "name": "Kobe",
+        "hex": "882d17",
+        "rgb": [ 136, 45, 23 ]
+    },
+    {
+        "name": "Kobi",
+        "hex": "E79fc4",
+        "rgb": [ 231, 159, 196 ]
+    },
+    {
+        "name": "Kobicha",
+        "hex": "6b4423",
+        "rgb": [ 107, 68, 35 ]
+    },
+    {
+        "name": "Kombu Green",
+        "hex": "354230",
+        "rgb": [ 53, 66, 48 ]
+    },
+    {
+        "name": "Ksu Purple",
+        "hex": "512888",
+        "rgb": [ 81, 40, 136 ]
+    },
+    {
+        "name": "Ku Crimson",
+        "hex": "E8000d",
+        "rgb": [ 232, 0, 13 ]
+    },
+    {
+        "name": "La Salle Green",
+        "hex": "087830",
+        "rgb": [ 8, 120, 48 ]
+    },
+    {
+        "name": "Languid Lavender",
+        "hex": "D6cadd",
+        "rgb": [ 214, 202, 221 ]
+    },
+    {
+        "name": "Lapis Lazuli",
+        "hex": "26619c",
+        "rgb": [ 38, 97, 156 ]
+    },
+    {
+        "name": "Laser Lemon",
+        "hex": "Ffff66",
+        "rgb": [ 255, 255, 102 ]
+    },
+    {
+        "name": "Laurel Green",
+        "hex": "A9ba9d",
+        "rgb": [ 169, 186, 157 ]
+    },
+    {
+        "name": "Lava",
+        "hex": "Cf1020",
+        "rgb": [ 207, 16, 32 ]
+    },
+    {
+        "name": "Lavender",
+        "hex": "E6e6fa",
+        "rgb": [ 230, 230, 250 ]
+    },
+    {
+        "name": "Lavender Blue",
+        "hex": "Ccccff",
+        "rgb": [ 204, 204, 255 ]
+    },
+    {
+        "name": "Lavender Blush",
+        "hex": "Fff0f5",
+        "rgb": [ 255, 240, 245 ]
+    },
+    {
+        "name": "Lavender Gray",
+        "hex": "C4c3d0",
+        "rgb": [ 196, 195, 208 ]
+    },
+    {
+        "name": "Lavender Indigo",
+        "hex": "9457eb",
+        "rgb": [ 148, 87, 235 ]
+    },
+    {
+        "name": "Lavender Magenta",
+        "hex": "Ee82ee",
+        "rgb": [ 238, 130, 238 ]
+    },
+    {
+        "name": "Lavender Mist",
+        "hex": "E6e6fa",
+        "rgb": [ 230, 230, 250 ]
+    },
+    {
+        "name": "Lavender Pink",
+        "hex": "Fbaed2",
+        "rgb": [ 251, 174, 210 ]
+    },
+    {
+        "name": "Lavender Purple",
+        "hex": "967bb6",
+        "rgb": [ 150, 123, 182 ]
+    },
+    {
+        "name": "Lavender Rose",
+        "hex": "Fba0e3",
+        "rgb": [ 251, 160, 227 ]
+    },
+    {
+        "name": "Lawn Green",
+        "hex": "7cfc00",
+        "rgb": [ 124, 252, 0 ]
+    },
+    {
+        "name": "Lemon",
+        "hex": "Fff700",
+        "rgb": [ 255, 247, 0 ]
+    },
+    {
+        "name": "Lemon Chiffon",
+        "hex": "Fffacd",
+        "rgb": [ 255, 250, 205 ]
+    },
+    {
+        "name": "Lemon Curry",
+        "hex": "Cca01d",
+        "rgb": [ 204, 160, 29 ]
+    },
+    {
+        "name": "Lemon Glacier",
+        "hex": "Fdff00",
+        "rgb": [ 253, 255, 0 ]
+    },
+    {
+        "name": "Lemon Meringue",
+        "hex": "F6eabe",
+        "rgb": [ 246, 234, 190 ]
+    },
+    {
+        "name": "Lemon Yellow",
+        "hex": "Fff44f",
+        "rgb": [ 255, 244, 79 ]
+    },
+    {
+        "name": "Lenurple",
+        "hex": "Ba93d8",
+        "rgb": [ 186, 147, 216 ]
+    },
+    {
+        "name": "Liberty",
+        "hex": "545aa7",
+        "rgb": [ 84, 90, 167 ]
+    },
+    {
+        "name": "Licorice",
+        "hex": "1a1110",
+        "rgb": [ 26, 17, 16 ]
+    },
+    {
+        "name": "Light Apricot",
+        "hex": "Fdd5b1",
+        "rgb": [ 253, 213, 177 ]
+    },
+    {
+        "name": "Light Blue",
+        "hex": "Add8e6",
+        "rgb": [ 173, 216, 230 ]
+    },
+    {
+        "name": "Light Brown",
+        "hex": "B5651d",
+        "rgb": [ 181, 101, 29 ]
+    },
+    {
+        "name": "Light Carmine Pink",
+        "hex": "E66771",
+        "rgb": [ 230, 103, 113 ]
+    },
+    {
+        "name": "Light Cobalt Blue",
+        "hex": "88ace0",
+        "rgb": [ 136, 172, 224 ]
+    },
+    {
+        "name": "Light Coral",
+        "hex": "F08080",
+        "rgb": [ 240, 128, 128 ]
+    },
+    {
+        "name": "Light Cornflower Blue",
+        "hex": "93ccea",
+        "rgb": [ 147, 204, 234 ]
+    },
+    {
+        "name": "Light Crimson",
+        "hex": "F56991",
+        "rgb": [ 245, 105, 145 ]
+    },
+    {
+        "name": "Light Cyan",
+        "hex": "E0ffff",
+        "rgb": [ 224, 255, 255 ]
+    },
+    {
+        "name": "Light Deep Pink",
+        "hex": "Ff5ccd",
+        "rgb": [ 255, 92, 205 ]
+    },
+    {
+        "name": "Light French Beige",
+        "hex": "C8ad7f",
+        "rgb": [ 200, 173, 127 ]
+    },
+    {
+        "name": "Light Fuchsia Pink",
+        "hex": "F984ef",
+        "rgb": [ 249, 132, 239 ]
+    },
+    {
+        "name": "Light Gold",
+        "hex": "B29700",
+        "rgb": [ 178, 151, 0 ]
+    },
+    {
+        "name": "Light Goldenrod Yellow",
+        "hex": "Fafad2",
+        "rgb": [ 250, 250, 210 ]
+    },
+    {
+        "name": "Light Gray",
+        "hex": "D3d3d3",
+        "rgb": [ 211, 211, 211 ]
+    },
+    {
+        "name": "Light Grayish Magenta",
+        "hex": "Cc99cc",
+        "rgb": [ 204, 153, 204 ]
+    },
+    {
+        "name": "Light Green",
+        "hex": "90ee90",
+        "rgb": [ 144, 238, 144 ]
+    },
+    {
+        "name": "Light Hot Pink",
+        "hex": "Ffb3de",
+        "rgb": [ 255, 179, 222 ]
+    },
+    {
+        "name": "Light Khaki",
+        "hex": "F0e68c",
+        "rgb": [ 240, 230, 140 ]
+    },
+    {
+        "name": "Light Medium Orchid",
+        "hex": "D39bcb",
+        "rgb": [ 211, 155, 203 ]
+    },
+    {
+        "name": "Light Moss Green",
+        "hex": "Addfad",
+        "rgb": [ 173, 223, 173 ]
+    },
+    {
+        "name": "Light Orange",
+        "hex": "Fed8b1",
+        "rgb": [ 254, 216, 177 ]
+    },
+    {
+        "name": "Light Orchid",
+        "hex": "E6a8d7",
+        "rgb": [ 230, 168, 215 ]
+    },
+    {
+        "name": "Light Pastel Purple",
+        "hex": "B19cd9",
+        "rgb": [ 177, 156, 217 ]
+    },
+    {
+        "name": "Light Periwinkle",
+        "hex": "C5cbe1",
+        "rgb": [ 197, 203, 225 ]
+    },
+    {
+        "name": "Light Pink",
+        "hex": "Ffb6c1",
+        "rgb": [ 255, 182, 193 ]
+    },
+    {
+        "name": "Light Red",
+        "hex": "Ffcccb",
+        "rgb": [ 255, 204, 203 ]
+    },
+    {
+        "name": "Light Red Ochre",
+        "hex": "E97451",
+        "rgb": [ 233, 116, 81 ]
+    },
+    {
+        "name": "Light Salmon",
+        "hex": "Ffa07a",
+        "rgb": [ 255, 160, 122 ]
+    },
+    {
+        "name": "Light Salmon Pink",
+        "hex": "Ff9999",
+        "rgb": [ 255, 153, 153 ]
+    },
+    {
+        "name": "Light Sea Green",
+        "hex": "20b2aa",
+        "rgb": [ 32, 178, 170 ]
+    },
+    {
+        "name": "Light Silver",
+        "hex": "D8d8d8",
+        "rgb": [ 216, 216, 216 ]
+    },
+    {
+        "name": "Light Sky Blue",
+        "hex": "87cefa",
+        "rgb": [ 135, 206, 250 ]
+    },
+    {
+        "name": "Light Slate Gray",
+        "hex": "778899",
+        "rgb": [ 119, 136, 153 ]
+    },
+    {
+        "name": "Light Steel Blue",
+        "hex": "B0c4de",
+        "rgb": [ 176, 196, 222 ]
+    },
+    {
+        "name": "Light Taupe",
+        "hex": "B38b6d",
+        "rgb": [ 179, 139, 109 ]
+    },
+    {
+        "name": "Light Thulian Pink",
+        "hex": "E68fac",
+        "rgb": [ 230, 143, 172 ]
+    },
+    {
+        "name": "Light Yellow",
+        "hex": "Ffffe0",
+        "rgb": [ 255, 255, 224 ]
+    },
+    {
+        "name": "Lilac",
+        "hex": "C8a2c8",
+        "rgb": [ 200, 162, 200 ]
+    },
+    {
+        "name": "Lilac Luster",
+        "hex": "Ae98aa",
+        "rgb": [ 174, 152, 170 ]
+    },
+    {
+        "name": "Lime",
+        "hex": "00ff00",
+        "rgb": [ 0, 255, 0 ]
+    },
+    {
+        "name": "Lime Green",
+        "hex": "32cd32",
+        "rgb": [ 50, 205, 50 ]
+    },
+    {
+        "name": "Limerick",
+        "hex": "9dc209",
+        "rgb": [ 157, 194, 9 ]
+    },
+    {
+        "name": "Lincoln Green",
+        "hex": "195905",
+        "rgb": [ 25, 89, 5 ]
+    },
+    {
+        "name": "Linen",
+        "hex": "Faf0e6",
+        "rgb": [ 250, 240, 230 ]
+    },
+    {
+        "name": "Lion",
+        "hex": "C19a6b",
+        "rgb": [ 193, 154, 107 ]
+    },
+    {
+        "name": "Liseran Purple",
+        "hex": "De6fa1",
+        "rgb": [ 222, 111, 161 ]
+    },
+    {
+        "name": "Little Boy Blue",
+        "hex": "6ca0dc",
+        "rgb": [ 108, 160, 220 ]
+    },
+    {
+        "name": "Little Girl Pink",
+        "hex": "F8b9d4",
+        "rgb": [ 248, 185, 212 ]
+    },
+    {
+        "name": "Liver",
+        "hex": "674c47",
+        "rgb": [ 103, 76, 71 ]
+    },
+    {
+        "name": "Liver Chestnut",
+        "hex": "987456",
+        "rgb": [ 152, 116, 86 ]
+    },
+    {
+        "name": "Livid",
+        "hex": "6699cc",
+        "rgb": [ 102, 153, 204 ]
+    },
+    {
+        "name": "Lotion",
+        "hex": "Fefdfa",
+        "rgb": [ 254, 253, 250 ]
+    },
+    {
+        "name": "Lumber",
+        "hex": "Ffe4cd",
+        "rgb": [ 255, 228, 205 ]
+    },
+    {
+        "name": "Lust",
+        "hex": "E62020",
+        "rgb": [ 230, 32, 32 ]
+    },
+    {
+        "name": "Maastricht Blue",
+        "hex": "001c3d",
+        "rgb": [ 0, 28, 61 ]
+    },
+    {
+        "name": "Macaroni And Cheese",
+        "hex": "Ffbd88",
+        "rgb": [ 255, 189, 136 ]
+    },
+    {
+        "name": "Madder Lake",
+        "hex": "Cc3336",
+        "rgb": [ 204, 51, 54 ]
+    },
+    {
+        "name": "Magenta",
+        "hex": "Ff00ff",
+        "rgb": [ 255, 0, 255 ]
+    },
+    {
+        "name": "Magenta Dye",
+        "hex": "Ca1f7b",
+        "rgb": [ 202, 31, 123 ]
+    },
+    {
+        "name": "Magenta Haze",
+        "hex": "9f4576",
+        "rgb": [ 159, 69, 118 ]
+    },
+    {
+        "name": "Magenta-pink",
+        "hex": "Cc338b",
+        "rgb": [ 204, 51, 139 ]
+    },
+    {
+        "name": "Magic Mint",
+        "hex": "Aaf0d1",
+        "rgb": [ 170, 240, 209 ]
+    },
+    {
+        "name": "Magic Potion",
+        "hex": "Ff4466",
+        "rgb": [ 255, 68, 102 ]
+    },
+    {
+        "name": "Magnolia",
+        "hex": "F8f4ff",
+        "rgb": [ 248, 244, 255 ]
+    },
+    {
+        "name": "Mahogany",
+        "hex": "C04000",
+        "rgb": [ 192, 64, 0 ]
+    },
+    {
+        "name": "Maize",
+        "hex": "Fbec5d",
+        "rgb": [ 251, 236, 93 ]
+    },
+    {
+        "name": "Majorelle Blue",
+        "hex": "6050dc",
+        "rgb": [ 96, 80, 220 ]
+    },
+    {
+        "name": "Malachite",
+        "hex": "0bda51",
+        "rgb": [ 11, 218, 81 ]
+    },
+    {
+        "name": "Manatee",
+        "hex": "979aaa",
+        "rgb": [ 151, 154, 170 ]
+    },
+    {
+        "name": "Mandarin",
+        "hex": "F37a48",
+        "rgb": [ 243, 122, 72 ]
+    },
+    {
+        "name": "Mango Green",
+        "hex": "96ff00",
+        "rgb": [ 150, 255, 0 ]
+    },
+    {
+        "name": "Mango Tango",
+        "hex": "Ff8243",
+        "rgb": [ 255, 130, 67 ]
+    },
+    {
+        "name": "Mantis",
+        "hex": "74c365",
+        "rgb": [ 116, 195, 101 ]
+    },
+    {
+        "name": "Mardi Gras",
+        "hex": "880085",
+        "rgb": [ 136, 0, 133 ]
+    },
+    {
+        "name": "Marigold",
+        "hex": "Eaa221",
+        "rgb": [ 234, 162, 33 ]
+    },
+    {
+        "name": "Maroon",
+        "hex": "800000",
+        "rgb": [ 128, 0, 0 ]
+    },
+    {
+        "name": "Maroon (x11)",
+        "hex": "B03060",
+        "rgb": [ 176, 48, 96 ]
+    },
+    {
+        "name": "Mauve",
+        "hex": "E0b0ff",
+        "rgb": [ 224, 176, 255 ]
+    },
+    {
+        "name": "Mauve Taupe",
+        "hex": "915f6d",
+        "rgb": [ 145, 95, 109 ]
+    },
+    {
+        "name": "Mauvelous",
+        "hex": "Ef98aa",
+        "rgb": [ 239, 152, 170 ]
+    },
+    {
+        "name": "Maximum Blue",
+        "hex": "47abcc",
+        "rgb": [ 71, 171, 204 ]
+    },
+    {
+        "name": "Maximum Blue Green",
+        "hex": "30bfbf",
+        "rgb": [ 48, 191, 191 ]
+    },
+    {
+        "name": "Maximum Blue Purple",
+        "hex": "Acace6",
+        "rgb": [ 172, 172, 230 ]
+    },
+    {
+        "name": "Maximum Green",
+        "hex": "5e8c31",
+        "rgb": [ 94, 140, 49 ]
+    },
+    {
+        "name": "Maximum Green Yellow",
+        "hex": "D9e650",
+        "rgb": [ 217, 230, 80 ]
+    },
+    {
+        "name": "Maximum Purple",
+        "hex": "733380",
+        "rgb": [ 115, 51, 128 ]
+    },
+    {
+        "name": "Maximum Red",
+        "hex": "D92121",
+        "rgb": [ 217, 33, 33 ]
+    },
+    {
+        "name": "Maximum Red Purple",
+        "hex": "A63a79",
+        "rgb": [ 166, 58, 121 ]
+    },
+    {
+        "name": "Maximum Yellow",
+        "hex": "Fafa37",
+        "rgb": [ 250, 250, 55 ]
+    },
+    {
+        "name": "Maximum Yellow Red",
+        "hex": "F2ba49",
+        "rgb": [ 242, 186, 73 ]
+    },
+    {
+        "name": "May Green",
+        "hex": "4c9141",
+        "rgb": [ 76, 145, 65 ]
+    },
+    {
+        "name": "Maya Blue",
+        "hex": "73c2fb",
+        "rgb": [ 115, 194, 251 ]
+    },
+    {
+        "name": "Meat Brown",
+        "hex": "E5b73b",
+        "rgb": [ 229, 183, 59 ]
+    },
+    {
+        "name": "Medium Aquamarine",
+        "hex": "66ddaa",
+        "rgb": [ 102, 221, 170 ]
+    },
+    {
+        "name": "Medium Blue",
+        "hex": "0000cd",
+        "rgb": [ 0, 0, 205 ]
+    },
+    {
+        "name": "Medium Candy Apple Red",
+        "hex": "E2062c",
+        "rgb": [ 226, 6, 44 ]
+    },
+    {
+        "name": "Medium Carmine",
+        "hex": "Af4035",
+        "rgb": [ 175, 64, 53 ]
+    },
+    {
+        "name": "Medium Champagne",
+        "hex": "F3e5ab",
+        "rgb": [ 243, 229, 171 ]
+    },
+    {
+        "name": "Medium Electric Blue",
+        "hex": "035096",
+        "rgb": [ 3, 80, 150 ]
+    },
+    {
+        "name": "Medium Jungle Green",
+        "hex": "1c352d",
+        "rgb": [ 28, 53, 45 ]
+    },
+    {
+        "name": "Medium Lavender Magenta",
+        "hex": "Dda0dd",
+        "rgb": [ 221, 160, 221 ]
+    },
+    {
+        "name": "Medium Orchid",
+        "hex": "Ba55d3",
+        "rgb": [ 186, 85, 211 ]
+    },
+    {
+        "name": "Medium Persian Blue",
+        "hex": "0067a5",
+        "rgb": [ 0, 103, 165 ]
+    },
+    {
+        "name": "Medium Purple",
+        "hex": "9370db",
+        "rgb": [ 147, 112, 219 ]
+    },
+    {
+        "name": "Medium Red-violet",
+        "hex": "Bb3385",
+        "rgb": [ 187, 51, 133 ]
+    },
+    {
+        "name": "Medium Ruby",
+        "hex": "Aa4069",
+        "rgb": [ 170, 64, 105 ]
+    },
+    {
+        "name": "Medium Sea Green",
+        "hex": "3cb371",
+        "rgb": [ 60, 179, 113 ]
+    },
+    {
+        "name": "Medium Sky Blue",
+        "hex": "80daeb",
+        "rgb": [ 128, 218, 235 ]
+    },
+    {
+        "name": "Medium Slate Blue",
+        "hex": "7b68ee",
+        "rgb": [ 123, 104, 238 ]
+    },
+    {
+        "name": "Medium Spring Bud",
+        "hex": "C9dc87",
+        "rgb": [ 201, 220, 135 ]
+    },
+    {
+        "name": "Medium Spring Green",
+        "hex": "00fa9a",
+        "rgb": [ 0, 250, 154 ]
+    },
+    {
+        "name": "Medium Taupe",
+        "hex": "674c47",
+        "rgb": [ 103, 76, 71 ]
+    },
+    {
+        "name": "Medium Turquoise",
+        "hex": "48d1cc",
+        "rgb": [ 72, 209, 204 ]
+    },
+    {
+        "name": "Medium Tuscan Red",
+        "hex": "79443b",
+        "rgb": [ 121, 68, 59 ]
+    },
+    {
+        "name": "Medium Vermilion",
+        "hex": "D9603b",
+        "rgb": [ 217, 96, 59 ]
+    },
+    {
+        "name": "Medium Violet-red",
+        "hex": "C71585",
+        "rgb": [ 199, 21, 133 ]
+    },
+    {
+        "name": "Mellow Apricot",
+        "hex": "F8b878",
+        "rgb": [ 248, 184, 120 ]
+    },
+    {
+        "name": "Mellow Yellow",
+        "hex": "F8de7e",
+        "rgb": [ 248, 222, 126 ]
+    },
+    {
+        "name": "Melon",
+        "hex": "Fdbcb4",
+        "rgb": [ 253, 188, 180 ]
+    },
+    {
+        "name": "Menthol",
+        "hex": "C1f9a2",
+        "rgb": [ 193, 249, 162 ]
+    },
+    {
+        "name": "Metallic Blue",
+        "hex": "32527b",
+        "rgb": [ 50, 82, 123 ]
+    },
+    {
+        "name": "Metallic Bronze",
+        "hex": "B08d57",
+        "rgb": [ 176, 141, 87 ]
+    },
+    {
+        "name": "Metallic Bronze",
+        "hex": "A97142",
+        "rgb": [ 169, 113, 66 ]
+    },
+    {
+        "name": "Metallic Brown",
+        "hex": "Ac4313",
+        "rgb": [ 172, 67, 19 ]
+    },
+    {
+        "name": "Metallic Gold",
+        "hex": "D4af37",
+        "rgb": [ 212, 175, 55 ]
+    },
+    {
+        "name": "Metallic Gold",
+        "hex": "A97142",
+        "rgb": [ 169, 113, 66 ]
+    },
+    {
+        "name": "Metallic Green",
+        "hex": "296e01",
+        "rgb": [ 41, 110, 1 ]
+    },
+    {
+        "name": "Metallic Orange",
+        "hex": "Da680f",
+        "rgb": [ 218, 104, 15 ]
+    },
+    {
+        "name": "Metallic Pink",
+        "hex": "Eda6c4",
+        "rgb": [ 237, 166, 196 ]
+    },
+    {
+        "name": "Metallic Red",
+        "hex": "A62c2b",
+        "rgb": [ 166, 44, 43 ]
+    },
+    {
+        "name": "Metallic Seaweed",
+        "hex": "0a7e8c",
+        "rgb": [ 10, 126, 140 ]
+    },
+    {
+        "name": "Metallic Silver",
+        "hex": "A8a9ad",
+        "rgb": [ 168, 169, 173 ]
+    },
+    {
+        "name": "Metallic Silver",
+        "hex": "Aaa9ad",
+        "rgb": [ 170, 169, 173 ]
+    },
+    {
+        "name": "Metallic Sunburst",
+        "hex": "9c7c38",
+        "rgb": [ 156, 124, 56 ]
+    },
+    {
+        "name": "Metallic Violet",
+        "hex": "5b0a91",
+        "rgb": [ 91, 10, 145 ]
+    },
+    {
+        "name": "Metallic Yellow",
+        "hex": "Fdcc0d",
+        "rgb": [ 253, 204, 13 ]
+    },
+    {
+        "name": "Mexican Pink",
+        "hex": "E4007c",
+        "rgb": [ 228, 0, 124 ]
+    },
+    {
+        "name": "Middle Blue",
+        "hex": "7ed4e6",
+        "rgb": [ 126, 212, 230 ]
+    },
+    {
+        "name": "Middle Blue Green",
+        "hex": "8dd9cc",
+        "rgb": [ 141, 217, 204 ]
+    },
+    {
+        "name": "Middle Blue Purple",
+        "hex": "8b72be",
+        "rgb": [ 139, 114, 190 ]
+    },
+    {
+        "name": "Middle Green",
+        "hex": "4d8c57",
+        "rgb": [ 77, 140, 87 ]
+    },
+    {
+        "name": "Middle Green Yellow",
+        "hex": "Acbf60",
+        "rgb": [ 172, 191, 96 ]
+    },
+    {
+        "name": "Middle Grey",
+        "hex": "8b8680",
+        "rgb": [ 139, 134, 128 ]
+    },
+    {
+        "name": "Middle Purple",
+        "hex": "D982b5",
+        "rgb": [ 217, 130, 181 ]
+    },
+    {
+        "name": "Middle Red",
+        "hex": "E58e73",
+        "rgb": [ 229, 142, 115 ]
+    },
+    {
+        "name": "Middle Red Purple",
+        "hex": "A55353",
+        "rgb": [ 165, 83, 83 ]
+    },
+    {
+        "name": "Middle Yellow",
+        "hex": "Ffeb00",
+        "rgb": [ 255, 235, 0 ]
+    },
+    {
+        "name": "Middle Yellow Red",
+        "hex": "Ecb176",
+        "rgb": [ 236, 177, 118 ]
+    },
+    {
+        "name": "Midnight",
+        "hex": "702670",
+        "rgb": [ 112, 38, 112 ]
+    },
+    {
+        "name": "Midnight Blue",
+        "hex": "191970",
+        "rgb": [ 25, 25, 112 ]
+    },
+    {
+        "name": "Midnight Blue",
+        "hex": "00468c",
+        "rgb": [ 0, 70, 140 ]
+    },
+    {
+        "name": "Midnight Green, Eagle Green",
+        "hex": "004953",
+        "rgb": [ 0, 73, 83 ]
+    },
+    {
+        "name": "Mikado Yellow",
+        "hex": "Ffc40c",
+        "rgb": [ 255, 196, 12 ]
+    },
+    {
+        "name": "Milk",
+        "hex": "Fdfff5",
+        "rgb": [ 253, 255, 245 ]
+    },
+    {
+        "name": "Milk Chocolate",
+        "hex": "84563c",
+        "rgb": [ 132, 86, 60 ]
+    },
+    {
+        "name": "Mimi Pink",
+        "hex": "Ffdae9",
+        "rgb": [ 255, 218, 233 ]
+    },
+    {
+        "name": "Mindaro",
+        "hex": "E3f988",
+        "rgb": [ 227, 249, 136 ]
+    },
+    {
+        "name": "Ming",
+        "hex": "36747d",
+        "rgb": [ 54, 116, 125 ]
+    },
+    {
+        "name": "Minion Yellow",
+        "hex": "F5e050",
+        "rgb": [ 245, 224, 80 ]
+    },
+    {
+        "name": "Mint",
+        "hex": "3eb489",
+        "rgb": [ 62, 180, 137 ]
+    },
+    {
+        "name": "Mint Cream",
+        "hex": "F5fffa",
+        "rgb": [ 245, 255, 250 ]
+    },
+    {
+        "name": "Mint Green",
+        "hex": "98ff98",
+        "rgb": [ 152, 255, 152 ]
+    },
+    {
+        "name": "Misty Moss",
+        "hex": "Bbb477",
+        "rgb": [ 187, 180, 119 ]
+    },
+    {
+        "name": "Misty Rose",
+        "hex": "Ffe4e1",
+        "rgb": [ 255, 228, 225 ]
+    },
+    {
+        "name": "Moccasin",
+        "hex": "Faebd7",
+        "rgb": [ 250, 235, 215 ]
+    },
+    {
+        "name": "Mode Beige",
+        "hex": "967117",
+        "rgb": [ 150, 113, 23 ]
+    },
+    {
+        "name": "Moonstone",
+        "hex": "3aa8c1",
+        "rgb": [ 58, 168, 193 ]
+    },
+    {
+        "name": "Moonstone Blue",
+        "hex": "73a9c2",
+        "rgb": [ 115, 169, 194 ]
+    },
+    {
+        "name": "Mordant Red 19",
+        "hex": "Ae0c00",
+        "rgb": [ 174, 12, 0 ]
+    },
+    {
+        "name": "Morning Blue",
+        "hex": "8da399",
+        "rgb": [ 141, 163, 153 ]
+    },
+    {
+        "name": "Moss Green",
+        "hex": "8a9a5b",
+        "rgb": [ 138, 154, 91 ]
+    },
+    {
+        "name": "Mountain Meadow",
+        "hex": "30ba8f",
+        "rgb": [ 48, 186, 143 ]
+    },
+    {
+        "name": "Mountbatten Pink",
+        "hex": "997a8d",
+        "rgb": [ 153, 122, 141 ]
+    },
+    {
+        "name": "Msu Green",
+        "hex": "18453b",
+        "rgb": [ 24, 69, 59 ]
+    },
+    {
+        "name": "Mud",
+        "hex": "70543e",
+        "rgb": [ 112, 84, 62 ]
+    },
+    {
+        "name": "Mughal Green",
+        "hex": "306030",
+        "rgb": [ 48, 96, 48 ]
+    },
+    {
+        "name": "Mulberry",
+        "hex": "C54b8c",
+        "rgb": [ 197, 75, 140 ]
+    },
+    {
+        "name": "Mummy's Tomb",
+        "hex": "828e84",
+        "rgb": [ 130, 142, 132 ]
+    },
+    {
+        "name": "Munsell Blue",
+        "hex": "0093af",
+        "rgb": [ 0, 147, 175 ]
+    },
+    {
+        "name": "Munsell Green",
+        "hex": "00a877",
+        "rgb": [ 0, 168, 119 ]
+    },
+    {
+        "name": "Munsell Purple",
+        "hex": "9f00c5",
+        "rgb": [ 159, 0, 197 ]
+    },
+    {
+        "name": "Munsell Red",
+        "hex": "F2003c",
+        "rgb": [ 242, 0, 60 ]
+    },
+    {
+        "name": "Munsell Yellow",
+        "hex": "Efcc00",
+        "rgb": [ 239, 204, 0 ]
+    },
+    {
+        "name": "Mustard",
+        "hex": "Ffdb58",
+        "rgb": [ 255, 219, 88 ]
+    },
+    {
+        "name": "Mustard Brown",
+        "hex": "Cd7a00",
+        "rgb": [ 205, 122, 0 ]
+    },
+    {
+        "name": "Mustard Green",
+        "hex": "6e6e30",
+        "rgb": [ 110, 110, 48 ]
+    },
+    {
+        "name": "Mustard Yellow",
+        "hex": "E1ad01",
+        "rgb": [ 225, 173, 1 ]
+    },
+    {
+        "name": "Myrtle Green",
+        "hex": "317873",
+        "rgb": [ 49, 120, 115 ]
+    },
+    {
+        "name": "Mystic",
+        "hex": "D65282",
+        "rgb": [ 214, 82, 130 ]
+    },
+    {
+        "name": "Mystic Maroon",
+        "hex": "Ad4379",
+        "rgb": [ 173, 67, 121 ]
+    },
+    {
+        "name": "Mystic Red",
+        "hex": "Ff5500",
+        "rgb": [ 255, 85, 0 ]
+    },
+    {
+        "name": "Naples Yellow",
+        "hex": "Fada5e",
+        "rgb": [ 250, 218, 94 ]
+    },
+    {
+        "name": "Natural Blue-green",
+        "hex": "064e40",
+        "rgb": [ 6, 78, 64 ]
+    },
+    {
+        "name": "Natural Blue-violet",
+        "hex": "4d1a7f",
+        "rgb": [ 77, 26, 127 ]
+    },
+    {
+        "name": "Natural Green",
+        "hex": "00ff00",
+        "rgb": [ 0, 255, 0 ]
+    },
+    {
+        "name": "Natural Lime",
+        "hex": "Bfff00",
+        "rgb": [ 191, 255, 0 ]
+    },
+    {
+        "name": "Natural Orange",
+        "hex": "Ff7f00",
+        "rgb": [ 255, 127, 0 ]
+    },
+    {
+        "name": "Natural Red-orange",
+        "hex": "Ff4500",
+        "rgb": [ 255, 69, 0 ]
+    },
+    {
+        "name": "Natural Red-violet",
+        "hex": "922b3e",
+        "rgb": [ 146, 43, 62 ]
+    },
+    {
+        "name": "Natural System Blue",
+        "hex": "0087bd",
+        "rgb": [ 0, 135, 189 ]
+    },
+    {
+        "name": "Natural System Green",
+        "hex": "009f6b",
+        "rgb": [ 0, 159, 107 ]
+    },
+    {
+        "name": "Natural System Red",
+        "hex": "C40233",
+        "rgb": [ 196, 2, 51 ]
+    },
+    {
+        "name": "Natural System Yellow",
+        "hex": "Ffd300",
+        "rgb": [ 255, 211, 0 ]
+    },
+    {
+        "name": "Natural Violet",
+        "hex": "7f00ff",
+        "rgb": [ 127, 0, 255 ]
+    },
+    {
+        "name": "Natural Yellow Orange",
+        "hex": "Ff9505",
+        "rgb": [ 255, 149, 5 ]
+    },
+    {
+        "name": "Natural Yellow-green",
+        "hex": "30b21a",
+        "rgb": [ 48, 178, 26 ]
+    },
+    {
+        "name": "Navajo White",
+        "hex": "Ffdead",
+        "rgb": [ 255, 222, 173 ]
+    },
+    {
+        "name": "Navy Blue",
+        "hex": "000080",
+        "rgb": [ 0, 0, 128 ]
+    },
+    {
+        "name": "Neon Blue",
+        "hex": "1b03a3",
+        "rgb": [ 27, 3, 163 ]
+    },
+    {
+        "name": "Neon Green",
+        "hex": "39ff14",
+        "rgb": [ 57, 255, 20 ]
+    },
+    {
+        "name": "New Car",
+        "hex": "214fc6",
+        "rgb": [ 33, 79, 198 ]
+    },
+    {
+        "name": "New York Pink",
+        "hex": "D7837f",
+        "rgb": [ 215, 131, 127 ]
+    },
+    {
+        "name": "Nickel",
+        "hex": "727472",
+        "rgb": [ 114, 116, 114 ]
+    },
+    {
+        "name": "Non-photo Blue",
+        "hex": "A4dded",
+        "rgb": [ 164, 221, 237 ]
+    },
+    {
+        "name": "North Texas Green",
+        "hex": "059033",
+        "rgb": [ 5, 144, 51 ]
+    },
+    {
+        "name": "Nyanza",
+        "hex": "E9ffdb",
+        "rgb": [ 233, 255, 219 ]
+    },
+    {
+        "name": "Ocean Blue",
+        "hex": "4f42b5",
+        "rgb": [ 79, 66, 181 ]
+    },
+    {
+        "name": "Ocean Boat Blue",
+        "hex": "0077be",
+        "rgb": [ 0, 119, 190 ]
+    },
+    {
+        "name": "Ocean Green",
+        "hex": "48bf91",
+        "rgb": [ 72, 191, 145 ]
+    },
+    {
+        "name": "Ochre",
+        "hex": "Cc7722",
+        "rgb": [ 204, 119, 34 ]
+    },
+    {
+        "name": "Office Green",
+        "hex": "008000",
+        "rgb": [ 0, 128, 0 ]
+    },
+    {
+        "name": "Ogre Odor",
+        "hex": "Fd5240",
+        "rgb": [ 253, 82, 64 ]
+    },
+    {
+        "name": "Old Burgundy",
+        "hex": "43302e",
+        "rgb": [ 67, 48, 46 ]
+    },
+    {
+        "name": "Old Gold",
+        "hex": "Cfb53b",
+        "rgb": [ 207, 181, 59 ]
+    },
+    {
+        "name": "Old Heliotrope",
+        "hex": "563c5c",
+        "rgb": [ 86, 60, 92 ]
+    },
+    {
+        "name": "Old Lace",
+        "hex": "Fdf5e6",
+        "rgb": [ 253, 245, 230 ]
+    },
+    {
+        "name": "Old Lavender",
+        "hex": "796878",
+        "rgb": [ 121, 104, 120 ]
+    },
+    {
+        "name": "Old Mauve",
+        "hex": "673147",
+        "rgb": [ 103, 49, 71 ]
+    },
+    {
+        "name": "Old Moss Green",
+        "hex": "867e36",
+        "rgb": [ 134, 126, 54 ]
+    },
+    {
+        "name": "Old Rose",
+        "hex": "C08081",
+        "rgb": [ 192, 128, 129 ]
+    },
+    {
+        "name": "Old Silver",
+        "hex": "848482",
+        "rgb": [ 132, 132, 130 ]
+    },
+    {
+        "name": "Olive",
+        "hex": "808000",
+        "rgb": [ 128, 128, 0 ]
+    },
+    {
+        "name": "Olive Drab",
+        "hex": "6b8e23",
+        "rgb": [ 107, 142, 35 ]
+    },
+    {
+        "name": "Olive Green",
+        "hex": "B5b35c",
+        "rgb": [ 181, 179, 92 ]
+    },
+    {
+        "name": "Olivine",
+        "hex": "9ab973",
+        "rgb": [ 154, 185, 115 ]
+    },
+    {
+        "name": "Onyx",
+        "hex": "353839",
+        "rgb": [ 53, 56, 57 ]
+    },
+    {
+        "name": "Opal",
+        "hex": "A8c3bc",
+        "rgb": [ 168, 195, 188 ]
+    },
+    {
+        "name": "Opera Mauve",
+        "hex": "B784a7",
+        "rgb": [ 183, 132, 167 ]
+    },
+    {
+        "name": "Orange",
+        "hex": "Ffa500",
+        "rgb": [ 255, 165, 0 ]
+    },
+    {
+        "name": "Orange Peel",
+        "hex": "Ff9f00",
+        "rgb": [ 255, 159, 0 ]
+    },
+    {
+        "name": "Orange Soda",
+        "hex": "Fa5b3d",
+        "rgb": [ 250, 91, 61 ]
+    },
+    {
+        "name": "Orange-red",
+        "hex": "Ff681f",
+        "rgb": [ 255, 104, 31 ]
+    },
+    {
+        "name": "Orange-yellow",
+        "hex": "F5bd1f",
+        "rgb": [ 245, 189, 31 ]
+    },
+    {
+        "name": "Orchid",
+        "hex": "Da70d6",
+        "rgb": [ 218, 112, 214 ]
+    },
+    {
+        "name": "Orchid Pink",
+        "hex": "F2bdcd",
+        "rgb": [ 242, 189, 205 ]
+    },
+    {
+        "name": "Orioles Orange",
+        "hex": "Fb4f14",
+        "rgb": [ 251, 79, 20 ]
+    },
+    {
+        "name": "Otter Brown",
+        "hex": "654321",
+        "rgb": [ 101, 67, 33 ]
+    },
+    {
+        "name": "Ou Crimson Red",
+        "hex": "990000",
+        "rgb": [ 153, 0, 0 ]
+    },
+    {
+        "name": "Outer Space",
+        "hex": "414a4c",
+        "rgb": [ 65, 74, 76 ]
+    },
+    {
+        "name": "Outrageous Orange",
+        "hex": "Ff6e4a",
+        "rgb": [ 255, 110, 74 ]
+    },
+    {
+        "name": "Oxblood",
+        "hex": "800020",
+        "rgb": [ 128, 0, 32 ]
+    },
+    {
+        "name": "Oxford Blue",
+        "hex": "002147",
+        "rgb": [ 0, 33, 71 ]
+    },
+    {
+        "name": "Oxley",
+        "hex": "6d9a79",
+        "rgb": [ 109, 154, 121 ]
+    },
+    {
+        "name": "Pacific Blue",
+        "hex": "1ca9c9",
+        "rgb": [ 28, 169, 201 ]
+    },
+    {
+        "name": "Pakistan Green",
+        "hex": "006600",
+        "rgb": [ 0, 102, 0 ]
+    },
+    {
+        "name": "Palatinate Blue",
+        "hex": "273be2",
+        "rgb": [ 39, 59, 226 ]
+    },
+    {
+        "name": "Palatinate Purple",
+        "hex": "682860",
+        "rgb": [ 104, 40, 96 ]
+    },
+    {
+        "name": "Pale Aqua",
+        "hex": "Bcd4e6",
+        "rgb": [ 188, 212, 230 ]
+    },
+    {
+        "name": "Pale Blue",
+        "hex": "Afeeee",
+        "rgb": [ 175, 238, 238 ]
+    },
+    {
+        "name": "Pale Brown",
+        "hex": "987654",
+        "rgb": [ 152, 118, 84 ]
+    },
+    {
+        "name": "Pale Carmine",
+        "hex": "Af4035",
+        "rgb": [ 175, 64, 53 ]
+    },
+    {
+        "name": "Pale Cerulean",
+        "hex": "9bc4e2",
+        "rgb": [ 155, 196, 226 ]
+    },
+    {
+        "name": "Pale Chestnut",
+        "hex": "Ddadaf",
+        "rgb": [ 221, 173, 175 ]
+    },
+    {
+        "name": "Pale Copper",
+        "hex": "Da8a67",
+        "rgb": [ 218, 138, 103 ]
+    },
+    {
+        "name": "Pale Cornflower Blue",
+        "hex": "Abcdef",
+        "rgb": [ 171, 205, 239 ]
+    },
+    {
+        "name": "Pale Cyan",
+        "hex": "87d3f8",
+        "rgb": [ 135, 211, 248 ]
+    },
+    {
+        "name": "Pale Gold",
+        "hex": "E6be8a",
+        "rgb": [ 230, 190, 138 ]
+    },
+    {
+        "name": "Pale Goldenrod",
+        "hex": "Eee8aa",
+        "rgb": [ 238, 232, 170 ]
+    },
+    {
+        "name": "Pale Green",
+        "hex": "98fb98",
+        "rgb": [ 152, 251, 152 ]
+    },
+    {
+        "name": "Pale Lavender",
+        "hex": "Dcd0ff",
+        "rgb": [ 220, 208, 255 ]
+    },
+    {
+        "name": "Pale Magenta",
+        "hex": "F984e5",
+        "rgb": [ 249, 132, 229 ]
+    },
+    {
+        "name": "Pale Magenta-pink",
+        "hex": "Ff99cc",
+        "rgb": [ 255, 153, 204 ]
+    },
+    {
+        "name": "Pale Pink",
+        "hex": "Fadadd",
+        "rgb": [ 250, 218, 221 ]
+    },
+    {
+        "name": "Pale Plum",
+        "hex": "Dda0dd",
+        "rgb": [ 221, 160, 221 ]
+    },
+    {
+        "name": "Pale Red-violet",
+        "hex": "Db7093",
+        "rgb": [ 219, 112, 147 ]
+    },
+    {
+        "name": "Pale Robin Egg Blue",
+        "hex": "96ded1",
+        "rgb": [ 150, 222, 209 ]
+    },
+    {
+        "name": "Pale Silver",
+        "hex": "C9c0bb",
+        "rgb": [ 201, 192, 187 ]
+    },
+    {
+        "name": "Pale Spring Bud",
+        "hex": "Ecebbd",
+        "rgb": [ 236, 235, 189 ]
+    },
+    {
+        "name": "Pale Taupe",
+        "hex": "Bc987e",
+        "rgb": [ 188, 152, 126 ]
+    },
+    {
+        "name": "Pale Turquoise",
+        "hex": "Afeeee",
+        "rgb": [ 175, 238, 238 ]
+    },
+    {
+        "name": "Pale Violet",
+        "hex": "Cc99ff",
+        "rgb": [ 204, 153, 255 ]
+    },
+    {
+        "name": "Pale Violet-red",
+        "hex": "Db7093",
+        "rgb": [ 219, 112, 147 ]
+    },
+    {
+        "name": "Palm Leaf",
+        "hex": "6f9940",
+        "rgb": [ 111, 153, 64 ]
+    },
+    {
+        "name": "Pansy Purple",
+        "hex": "78184a",
+        "rgb": [ 120, 24, 74 ]
+    },
+    {
+        "name": "Pantone Blue",
+        "hex": "0018a8",
+        "rgb": [ 0, 24, 168 ]
+    },
+    {
+        "name": "Pantone Green",
+        "hex": "00ad43",
+        "rgb": [ 0, 173, 67 ]
+    },
+    {
+        "name": "Pantone Magenta",
+        "hex": "D0417e",
+        "rgb": [ 208, 65, 126 ]
+    },
+    {
+        "name": "Pantone Orange",
+        "hex": "Ff5800",
+        "rgb": [ 255, 88, 0 ]
+    },
+    {
+        "name": "Pantone Pink",
+        "hex": "D74894",
+        "rgb": [ 215, 72, 148 ]
+    },
+    {
+        "name": "Pantone Red",
+        "hex": "Ed2939",
+        "rgb": [ 237, 41, 57 ]
+    },
+    {
+        "name": "Pantone Yellow",
+        "hex": "Fedf00",
+        "rgb": [ 254, 223, 0 ]
+    },
+    {
+        "name": "Paolo Veronese Green",
+        "hex": "009b7d",
+        "rgb": [ 0, 155, 125 ]
+    },
+    {
+        "name": "Papaya Whip",
+        "hex": "Ffefd5",
+        "rgb": [ 255, 239, 213 ]
+    },
+    {
+        "name": "Paradise Pink",
+        "hex": "E63e62",
+        "rgb": [ 230, 62, 98 ]
+    },
+    {
+        "name": "Paris Green",
+        "hex": "50c878",
+        "rgb": [ 80, 200, 120 ]
+    },
+    {
+        "name": "Parrot Pink",
+        "hex": "D998a0",
+        "rgb": [ 217, 152, 160 ]
+    },
+    {
+        "name": "Pastel Blue",
+        "hex": "Aec6cf",
+        "rgb": [ 174, 198, 207 ]
+    },
+    {
+        "name": "Pastel Brown",
+        "hex": "836953",
+        "rgb": [ 131, 105, 83 ]
+    },
+    {
+        "name": "Pastel Gray",
+        "hex": "Cfcfc4",
+        "rgb": [ 207, 207, 196 ]
+    },
+    {
+        "name": "Pastel Green",
+        "hex": "77dd77",
+        "rgb": [ 119, 221, 119 ]
+    },
+    {
+        "name": "Pastel Magenta",
+        "hex": "F49ac2",
+        "rgb": [ 244, 154, 194 ]
+    },
+    {
+        "name": "Pastel Orange",
+        "hex": "Ffb347",
+        "rgb": [ 255, 179, 71 ]
+    },
+    {
+        "name": "Pastel Pink",
+        "hex": "Dea5a4",
+        "rgb": [ 222, 165, 164 ]
+    },
+    {
+        "name": "Pastel Purple",
+        "hex": "B39eb5",
+        "rgb": [ 179, 158, 181 ]
+    },
+    {
+        "name": "Pastel Red",
+        "hex": "Ff6961",
+        "rgb": [ 255, 105, 97 ]
+    },
+    {
+        "name": "Pastel Violet",
+        "hex": "Cb99c9",
+        "rgb": [ 203, 153, 201 ]
+    },
+    {
+        "name": "Pastel Yellow",
+        "hex": "Fdfd96",
+        "rgb": [ 253, 253, 150 ]
+    },
+    {
+        "name": "Patriarch",
+        "hex": "800080",
+        "rgb": [ 128, 0, 128 ]
+    },
+    {
+        "name": "Payne's Grey",
+        "hex": "536878",
+        "rgb": [ 83, 104, 120 ]
+    },
+    {
+        "name": "Peach",
+        "hex": "Ffe5b4",
+        "rgb": [ 255, 229, 180 ]
+    },
+    {
+        "name": "Peach",
+        "hex": "Ffcba4",
+        "rgb": [ 255, 203, 164 ]
+    },
+    {
+        "name": "Peach Puff",
+        "hex": "Ffdab9",
+        "rgb": [ 255, 218, 185 ]
+    },
+    {
+        "name": "Peach-orange",
+        "hex": "Ffcc99",
+        "rgb": [ 255, 204, 153 ]
+    },
+    {
+        "name": "Peach-yellow",
+        "hex": "Fadfad",
+        "rgb": [ 250, 223, 173 ]
+    },
+    {
+        "name": "Pear",
+        "hex": "D1e231",
+        "rgb": [ 209, 226, 49 ]
+    },
+    {
+        "name": "Pearl",
+        "hex": "Eae0c8",
+        "rgb": [ 234, 224, 200 ]
+    },
+    {
+        "name": "Pearl Aqua",
+        "hex": "88d8c0",
+        "rgb": [ 136, 216, 192 ]
+    },
+    {
+        "name": "Pearly Purple",
+        "hex": "B768a2",
+        "rgb": [ 183, 104, 162 ]
+    },
+    {
+        "name": "Peridot",
+        "hex": "E6e200",
+        "rgb": [ 230, 226, 0 ]
+    },
+    {
+        "name": "Periwinkle",
+        "hex": "Ccccff",
+        "rgb": [ 204, 204, 255 ]
+    },
+    {
+        "name": "Permanent Geranium Lake",
+        "hex": "E12c2c",
+        "rgb": [ 225, 44, 44 ]
+    },
+    {
+        "name": "Persian Blue",
+        "hex": "1c39bb",
+        "rgb": [ 28, 57, 187 ]
+    },
+    {
+        "name": "Persian Green",
+        "hex": "00a693",
+        "rgb": [ 0, 166, 147 ]
+    },
+    {
+        "name": "Persian Indigo",
+        "hex": "32127a",
+        "rgb": [ 50, 18, 122 ]
+    },
+    {
+        "name": "Persian Orange",
+        "hex": "D99058",
+        "rgb": [ 217, 144, 88 ]
+    },
+    {
+        "name": "Persian Pink",
+        "hex": "F77fbe",
+        "rgb": [ 247, 127, 190 ]
+    },
+    {
+        "name": "Persian Plum",
+        "hex": "701c1c",
+        "rgb": [ 112, 28, 28 ]
+    },
+    {
+        "name": "Persian Red",
+        "hex": "Cc3333",
+        "rgb": [ 204, 51, 51 ]
+    },
+    {
+        "name": "Persian Rose",
+        "hex": "Fe28a2",
+        "rgb": [ 254, 40, 162 ]
+    },
+    {
+        "name": "Persimmon",
+        "hex": "Ec5800",
+        "rgb": [ 236, 88, 0 ]
+    },
+    {
+        "name": "Peru",
+        "hex": "Cd853f",
+        "rgb": [ 205, 133, 63 ]
+    },
+    {
+        "name": "Pewter Blue",
+        "hex": "8ba8b7",
+        "rgb": [ 139, 168, 183 ]
+    },
+    {
+        "name": "Philippine Blue",
+        "hex": "0038a7",
+        "rgb": [ 0, 56, 167 ]
+    },
+    {
+        "name": "Philippine Bronze",
+        "hex": "6e3a07",
+        "rgb": [ 110, 58, 7 ]
+    },
+    {
+        "name": "Philippine Brown",
+        "hex": "5d1916",
+        "rgb": [ 93, 25, 22 ]
+    },
+    {
+        "name": "Philippine Gold",
+        "hex": "B17304",
+        "rgb": [ 177, 115, 4 ]
+    },
+    {
+        "name": "Philippine Golden Yellow",
+        "hex": "Ffdf00",
+        "rgb": [ 255, 223, 0 ]
+    },
+    {
+        "name": "Philippine Gray",
+        "hex": "8c8c8c",
+        "rgb": [ 140, 140, 140 ]
+    },
+    {
+        "name": "Philippine Green",
+        "hex": "008543",
+        "rgb": [ 0, 133, 67 ]
+    },
+    {
+        "name": "Philippine Orange",
+        "hex": "Ff7300",
+        "rgb": [ 255, 115, 0 ]
+    },
+    {
+        "name": "Philippine Pink",
+        "hex": "Fa1a8e",
+        "rgb": [ 250, 26, 142 ]
+    },
+    {
+        "name": "Philippine Red",
+        "hex": "Ce1127",
+        "rgb": [ 206, 17, 39 ]
+    },
+    {
+        "name": "Philippine Silver",
+        "hex": "B3b3b3",
+        "rgb": [ 179, 179, 179 ]
+    },
+    {
+        "name": "Philippine Violet",
+        "hex": "81007f",
+        "rgb": [ 129, 0, 127 ]
+    },
+    {
+        "name": "Philippine Yellow",
+        "hex": "Fecb00",
+        "rgb": [ 254, 203, 0 ]
+    },
+    {
+        "name": "Phlox",
+        "hex": "Df00ff",
+        "rgb": [ 223, 0, 255 ]
+    },
+    {
+        "name": "Phthalo Blue",
+        "hex": "000f89",
+        "rgb": [ 0, 15, 137 ]
+    },
+    {
+        "name": "Phthalo Green",
+        "hex": "123524",
+        "rgb": [ 18, 53, 36 ]
+    },
+    {
+        "name": "Picton Blue",
+        "hex": "45b1e8",
+        "rgb": [ 69, 177, 232 ]
+    },
+    {
+        "name": "Pictorial Carmine",
+        "hex": "C30b4e",
+        "rgb": [ 195, 11, 78 ]
+    },
+    {
+        "name": "Piggy Pink",
+        "hex": "Fddde6",
+        "rgb": [ 253, 221, 230 ]
+    },
+    {
+        "name": "Pigment Blue",
+        "hex": "333399",
+        "rgb": [ 51, 51, 153 ]
+    },
+    {
+        "name": "Pigment Green",
+        "hex": "00a550",
+        "rgb": [ 0, 165, 80 ]
+    },
+    {
+        "name": "Pigment Red",
+        "hex": "Ed1c24",
+        "rgb": [ 237, 28, 36 ]
+    },
+    {
+        "name": "Pine Green",
+        "hex": "01796f",
+        "rgb": [ 1, 121, 111 ]
+    },
+    {
+        "name": "Pine Tree",
+        "hex": "2a2f23",
+        "rgb": [ 42, 47, 35 ]
+    },
+    {
+        "name": "Pineapple",
+        "hex": "563c0d",
+        "rgb": [ 86, 60, 13 ]
+    },
+    {
+        "name": "Pink",
+        "hex": "Ffc0cb",
+        "rgb": [ 255, 192, 203 ]
+    },
+    {
+        "name": "Pink Flamingo",
+        "hex": "Fc74fd",
+        "rgb": [ 252, 116, 253 ]
+    },
+    {
+        "name": "Pink Lace",
+        "hex": "Ffddf4",
+        "rgb": [ 255, 221, 244 ]
+    },
+    {
+        "name": "Pink Lavender",
+        "hex": "D8b2d1",
+        "rgb": [ 216, 178, 209 ]
+    },
+    {
+        "name": "Pink Pearl",
+        "hex": "E7accf",
+        "rgb": [ 231, 172, 207 ]
+    },
+    {
+        "name": "Pink Raspberry",
+        "hex": "980036",
+        "rgb": [ 152, 0, 54 ]
+    },
+    {
+        "name": "Pink Sherbet",
+        "hex": "F78fa7",
+        "rgb": [ 247, 143, 167 ]
+    },
+    {
+        "name": "Pink-orange",
+        "hex": "Ff9966",
+        "rgb": [ 255, 153, 102 ]
+    },
+    {
+        "name": "Pistachio",
+        "hex": "93c572",
+        "rgb": [ 147, 197, 114 ]
+    },
+    {
+        "name": "Pixie Powder",
+        "hex": "391285",
+        "rgb": [ 57, 18, 133 ]
+    },
+    {
+        "name": "Platinum",
+        "hex": "E5e4e2",
+        "rgb": [ 229, 228, 226 ]
+    },
+    {
+        "name": "Plum",
+        "hex": "Dda0dd",
+        "rgb": [ 221, 160, 221 ]
+    },
+    {
+        "name": "Plump Purple",
+        "hex": "5946b2",
+        "rgb": [ 89, 70, 178 ]
+    },
+    {
+        "name": "Police Blue",
+        "hex": "374f6b",
+        "rgb": [ 55, 79, 107 ]
+    },
+    {
+        "name": "Polished Pine",
+        "hex": "5da493",
+        "rgb": [ 93, 164, 147 ]
+    },
+    {
+        "name": "Pomp And Power",
+        "hex": "86608e",
+        "rgb": [ 134, 96, 142 ]
+    },
+    {
+        "name": "Popstar",
+        "hex": "Be4f62",
+        "rgb": [ 190, 79, 98 ]
+    },
+    {
+        "name": "Portland Orange",
+        "hex": "Ff5a36",
+        "rgb": [ 255, 90, 54 ]
+    },
+    {
+        "name": "Powder Blue",
+        "hex": "B0e0e6",
+        "rgb": [ 176, 224, 230 ]
+    },
+    {
+        "name": "Princess Perfume",
+        "hex": "Ff85cf",
+        "rgb": [ 255, 133, 207 ]
+    },
+    {
+        "name": "Princeton Orange",
+        "hex": "F58025",
+        "rgb": [ 245, 128, 37 ]
+    },
+    {
+        "name": "Process Cyan",
+        "hex": "00b7eb",
+        "rgb": [ 0, 183, 235 ]
+    },
+    {
+        "name": "Process Magenta",
+        "hex": "Ff0090",
+        "rgb": [ 255, 0, 144 ]
+    },
+    {
+        "name": "Process Yellow",
+        "hex": "Ffef00",
+        "rgb": [ 255, 239, 0 ]
+    },
+    {
+        "name": "Prune",
+        "hex": "701c1c",
+        "rgb": [ 112, 28, 28 ]
+    },
+    {
+        "name": "Prussian Blue",
+        "hex": "003153",
+        "rgb": [ 0, 49, 83 ]
+    },
+    {
+        "name": "Psychedelic Purple",
+        "hex": "Df00ff",
+        "rgb": [ 223, 0, 255 ]
+    },
+    {
+        "name": "Puce",
+        "hex": "Cc8899",
+        "rgb": [ 204, 136, 153 ]
+    },
+    {
+        "name": "Puce Red",
+        "hex": "722f37",
+        "rgb": [ 114, 47, 55 ]
+    },
+    {
+        "name": "Pullman Brown, Ups Brown",
+        "hex": "644117",
+        "rgb": [ 100, 65, 23 ]
+    },
+    {
+        "name": "Pullman Green",
+        "hex": "3b331c",
+        "rgb": [ 59, 51, 28 ]
+    },
+    {
+        "name": "Pumpkin",
+        "hex": "Ff7518",
+        "rgb": [ 255, 117, 24 ]
+    },
+    {
+        "name": "Purple",
+        "hex": "800080",
+        "rgb": [ 128, 0, 128 ]
+    },
+    {
+        "name": "Purple (x11)",
+        "hex": "A020f0",
+        "rgb": [ 160, 32, 240 ]
+    },
+    {
+        "name": "Purple Heart",
+        "hex": "69359c",
+        "rgb": [ 105, 53, 156 ]
+    },
+    {
+        "name": "Purple Mountain Majesty",
+        "hex": "9678b6",
+        "rgb": [ 150, 120, 182 ]
+    },
+    {
+        "name": "Purple Navy",
+        "hex": "4e5180",
+        "rgb": [ 78, 81, 128 ]
+    },
+    {
+        "name": "Purple Pizzazz",
+        "hex": "Fe4eda",
+        "rgb": [ 254, 78, 218 ]
+    },
+    {
+        "name": "Purple Plum",
+        "hex": "9c51b6",
+        "rgb": [ 156, 81, 182 ]
+    },
+    {
+        "name": "Purple Taupe",
+        "hex": "50404d",
+        "rgb": [ 80, 64, 77 ]
+    },
+    {
+        "name": "Purpureus",
+        "hex": "9a4eae",
+        "rgb": [ 154, 78, 174 ]
+    },
+    {
+        "name": "Quartz",
+        "hex": "51484f",
+        "rgb": [ 81, 72, 79 ]
+    },
+    {
+        "name": "Queen Blue",
+        "hex": "436b95",
+        "rgb": [ 67, 107, 149 ]
+    },
+    {
+        "name": "Queen Pink",
+        "hex": "E8ccd7",
+        "rgb": [ 232, 204, 215 ]
+    },
+    {
+        "name": "Quick Silver",
+        "hex": "A6a6a6",
+        "rgb": [ 166, 166, 166 ]
+    },
+    {
+        "name": "Quinacridone Magenta",
+        "hex": "8e3a59",
+        "rgb": [ 142, 58, 89 ]
+    },
+    {
+        "name": "Quincy",
+        "hex": "6a5445",
+        "rgb": [ 106, 84, 69 ]
+    },
+    {
+        "name": "Rackley",
+        "hex": "5d8aa8",
+        "rgb": [ 93, 138, 168 ]
+    },
+    {
+        "name": "Radical Red",
+        "hex": "Ff355e",
+        "rgb": [ 255, 53, 94 ]
+    },
+    {
+        "name": "Rainbow Indigo",
+        "hex": "233067",
+        "rgb": [ 35, 48, 103 ]
+    },
+    {
+        "name": "Raisin Black",
+        "hex": "242124",
+        "rgb": [ 36, 33, 36 ]
+    },
+    {
+        "name": "Rajah",
+        "hex": "Fbab60",
+        "rgb": [ 251, 171, 96 ]
+    },
+    {
+        "name": "Raspberry",
+        "hex": "E30b5d",
+        "rgb": [ 227, 11, 93 ]
+    },
+    {
+        "name": "Raspberry Glace",
+        "hex": "915f6d",
+        "rgb": [ 145, 95, 109 ]
+    },
+    {
+        "name": "Raspberry Pink",
+        "hex": "E25098",
+        "rgb": [ 226, 80, 152 ]
+    },
+    {
+        "name": "Raspberry Rose",
+        "hex": "B3446c",
+        "rgb": [ 179, 68, 108 ]
+    },
+    {
+        "name": "Raw Sienna",
+        "hex": "D68a59",
+        "rgb": [ 214, 138, 89 ]
+    },
+    {
+        "name": "Raw Umber",
+        "hex": "826644",
+        "rgb": [ 130, 102, 68 ]
+    },
+    {
+        "name": "Razzle Dazzle Rose",
+        "hex": "Ff33cc",
+        "rgb": [ 255, 51, 204 ]
+    },
+    {
+        "name": "Razzmatazz",
+        "hex": "E3256b",
+        "rgb": [ 227, 37, 107 ]
+    },
+    {
+        "name": "Razzmic Berry",
+        "hex": "8d4e85",
+        "rgb": [ 141, 78, 133 ]
+    },
+    {
+        "name": "Real Brown",
+        "hex": "993300",
+        "rgb": [ 153, 51, 0 ]
+    },
+    {
+        "name": "Real Orange",
+        "hex": "Ff6600",
+        "rgb": [ 255, 102, 0 ]
+    },
+    {
+        "name": "Real Plum",
+        "hex": "8e4585",
+        "rgb": [ 142, 69, 133 ]
+    },
+    {
+        "name": "Real Violet",
+        "hex": "8f00ff",
+        "rgb": [ 143, 0, 255 ]
+    },
+    {
+        "name": "Rebecca Purple",
+        "hex": "663399",
+        "rgb": [ 102, 51, 153 ]
+    },
+    {
+        "name": "Red",
+        "hex": "Ff0000",
+        "rgb": [ 255, 0, 0 ]
+    },
+    {
+        "name": "Red Devil",
+        "hex": "860111",
+        "rgb": [ 134, 1, 17 ]
+    },
+    {
+        "name": "Red Salsa",
+        "hex": "Fd3a4a",
+        "rgb": [ 253, 58, 74 ]
+    },
+    {
+        "name": "Red-brown",
+        "hex": "A52a2a",
+        "rgb": [ 165, 42, 42 ]
+    },
+    {
+        "name": "Red-orange",
+        "hex": "Ff5349",
+        "rgb": [ 255, 83, 73 ]
+    },
+    {
+        "name": "Red-purple",
+        "hex": "E40078",
+        "rgb": [ 228, 0, 120 ]
+    },
+    {
+        "name": "Red-violet",
+        "hex": "C71585",
+        "rgb": [ 199, 21, 133 ]
+    },
+    {
+        "name": "Redwood",
+        "hex": "A45a52",
+        "rgb": [ 164, 90, 82 ]
+    },
+    {
+        "name": "Regalia",
+        "hex": "522d80",
+        "rgb": [ 82, 45, 128 ]
+    },
+    {
+        "name": "Registration Black",
+        "hex": "000000",
+        "rgb": [ 0, 0, 0 ]
+    },
+    {
+        "name": "Resolution Blue",
+        "hex": "002387",
+        "rgb": [ 0, 35, 135 ]
+    },
+    {
+        "name": "Rhythm",
+        "hex": "777696",
+        "rgb": [ 119, 118, 150 ]
+    },
+    {
+        "name": "Rich Black",
+        "hex": "004040",
+        "rgb": [ 0, 64, 64 ]
+    },
+    {
+        "name": "Rich Brilliant Lavender",
+        "hex": "F1a7fe",
+        "rgb": [ 241, 167, 254 ]
+    },
+    {
+        "name": "Rich Carmine",
+        "hex": "D70040",
+        "rgb": [ 215, 0, 64 ]
+    },
+    {
+        "name": "Rich Carmine, Chinese Carmine",
+        "hex": "D70040",
+        "rgb": [ 215, 0, 64 ]
+    },
+    {
+        "name": "Rich Electric Blue",
+        "hex": "0892d0",
+        "rgb": [ 8, 146, 208 ]
+    },
+    {
+        "name": "Rich Fogra Black",
+        "hex": "010203",
+        "rgb": [ 1, 2, 3 ]
+    },
+    {
+        "name": "Rich Gold",
+        "hex": "A57c00",
+        "rgb": [ 165, 124, 0 ]
+    },
+    {
+        "name": "Rich Lavender",
+        "hex": "A76bcf",
+        "rgb": [ 167, 107, 207 ]
+    },
+    {
+        "name": "Rich Lilac",
+        "hex": "B666d2",
+        "rgb": [ 182, 102, 210 ]
+    },
+    {
+        "name": "Rich Liver",
+        "hex": "6c2e1f",
+        "rgb": [ 108, 46, 31 ]
+    },
+    {
+        "name": "Rich Maroon",
+        "hex": "B03060",
+        "rgb": [ 176, 48, 96 ]
+    },
+    {
+        "name": "Rifle Green",
+        "hex": "444c38",
+        "rgb": [ 68, 76, 56 ]
+    },
+    {
+        "name": "Ripe Mango",
+        "hex": "Ffc324",
+        "rgb": [ 255, 195, 36 ]
+    },
+    {
+        "name": "Roast Coffee",
+        "hex": "704241",
+        "rgb": [ 112, 66, 65 ]
+    },
+    {
+        "name": "Robin Egg Blue",
+        "hex": "00cccc",
+        "rgb": [ 0, 204, 204 ]
+    },
+    {
+        "name": "Rocket Metallic",
+        "hex": "8a7f80",
+        "rgb": [ 138, 127, 128 ]
+    },
+    {
+        "name": "Roman Silver",
+        "hex": "838996",
+        "rgb": [ 131, 137, 150 ]
+    },
+    {
+        "name": "Root Beer",
+        "hex": "290e05",
+        "rgb": [ 41, 14, 5 ]
+    },
+    {
+        "name": "Rose",
+        "hex": "Ff007f",
+        "rgb": [ 255, 0, 127 ]
+    },
+    {
+        "name": "Rose Bonbon",
+        "hex": "F9429e",
+        "rgb": [ 249, 66, 158 ]
+    },
+    {
+        "name": "Rose Dust",
+        "hex": "9e5e6f",
+        "rgb": [ 158, 94, 111 ]
+    },
+    {
+        "name": "Rose Ebony",
+        "hex": "674846",
+        "rgb": [ 103, 72, 70 ]
+    },
+    {
+        "name": "Rose Garnet",
+        "hex": "960145",
+        "rgb": [ 150, 1, 69 ]
+    },
+    {
+        "name": "Rose Gold",
+        "hex": "B76e79",
+        "rgb": [ 183, 110, 121 ]
+    },
+    {
+        "name": "Rose Madder",
+        "hex": "E32636",
+        "rgb": [ 227, 38, 54 ]
+    },
+    {
+        "name": "Rose Pink",
+        "hex": "Ff66cc",
+        "rgb": [ 255, 102, 204 ]
+    },
+    {
+        "name": "Rose Quartz",
+        "hex": "Aa98a9",
+        "rgb": [ 170, 152, 169 ]
+    },
+    {
+        "name": "Rose Quartz Pink",
+        "hex": "Bd559c",
+        "rgb": [ 189, 85, 156 ]
+    },
+    {
+        "name": "Rose Red",
+        "hex": "C21e56",
+        "rgb": [ 194, 30, 86 ]
+    },
+    {
+        "name": "Rose Taupe",
+        "hex": "905d5d",
+        "rgb": [ 144, 93, 93 ]
+    },
+    {
+        "name": "Rose Vale",
+        "hex": "Ab4e52",
+        "rgb": [ 171, 78, 82 ]
+    },
+    {
+        "name": "Rosewood",
+        "hex": "65000b",
+        "rgb": [ 101, 0, 11 ]
+    },
+    {
+        "name": "Rosso Corsa",
+        "hex": "D40000",
+        "rgb": [ 212, 0, 0 ]
+    },
+    {
+        "name": "Rosy Brown",
+        "hex": "Bc8f8f",
+        "rgb": [ 188, 143, 143 ]
+    },
+    {
+        "name": "Royal Azure",
+        "hex": "0038a8",
+        "rgb": [ 0, 56, 168 ]
+    },
+    {
+        "name": "Royal Blue",
+        "hex": "002366",
+        "rgb": [ 0, 35, 102 ]
+    },
+    {
+        "name": "Royal Blue",
+        "hex": "4169e1",
+        "rgb": [ 65, 105, 225 ]
+    },
+    {
+        "name": "Royal Brown",
+        "hex": "523b35",
+        "rgb": [ 82, 59, 53 ]
+    },
+    {
+        "name": "Royal Fuchsia",
+        "hex": "Ca2c92",
+        "rgb": [ 202, 44, 146 ]
+    },
+    {
+        "name": "Royal Green",
+        "hex": "136207",
+        "rgb": [ 19, 98, 7 ]
+    },
+    {
+        "name": "Royal Orange",
+        "hex": "F99245",
+        "rgb": [ 249, 146, 69 ]
+    },
+    {
+        "name": "Royal Pink",
+        "hex": "E73895",
+        "rgb": [ 231, 56, 149 ]
+    },
+    {
+        "name": "Royal Purple",
+        "hex": "7851a9",
+        "rgb": [ 120, 81, 169 ]
+    },
+    {
+        "name": "Royal Red",
+        "hex": "9b1c31",
+        "rgb": [ 155, 28, 49 ]
+    },
+    {
+        "name": "Royal Red",
+        "hex": "D00060",
+        "rgb": [ 208, 0, 96 ]
+    },
+    {
+        "name": "Royal Yellow",
+        "hex": "Fada5e",
+        "rgb": [ 250, 218, 94 ]
+    },
+    {
+        "name": "Ruber",
+        "hex": "Ce4676",
+        "rgb": [ 206, 70, 118 ]
+    },
+    {
+        "name": "Rubine Red",
+        "hex": "D10056",
+        "rgb": [ 209, 0, 86 ]
+    },
+    {
+        "name": "Ruby",
+        "hex": "E0115f",
+        "rgb": [ 224, 17, 95 ]
+    },
+    {
+        "name": "Ruby Red",
+        "hex": "9b111e",
+        "rgb": [ 155, 17, 30 ]
+    },
+    {
+        "name": "Ruddy",
+        "hex": "Ff0028",
+        "rgb": [ 255, 0, 40 ]
+    },
+    {
+        "name": "Ruddy Brown",
+        "hex": "Bb6528",
+        "rgb": [ 187, 101, 40 ]
+    },
+    {
+        "name": "Ruddy Pink",
+        "hex": "E18e96",
+        "rgb": [ 225, 142, 150 ]
+    },
+    {
+        "name": "Rufous",
+        "hex": "A81c07",
+        "rgb": [ 168, 28, 7 ]
+    },
+    {
+        "name": "Russet",
+        "hex": "80461b",
+        "rgb": [ 128, 70, 27 ]
+    },
+    {
+        "name": "Russian Green",
+        "hex": "679267",
+        "rgb": [ 103, 146, 103 ]
+    },
+    {
+        "name": "Russian Violet",
+        "hex": "32174d",
+        "rgb": [ 50, 23, 77 ]
+    },
+    {
+        "name": "Rust",
+        "hex": "B7410e",
+        "rgb": [ 183, 65, 14 ]
+    },
+    {
+        "name": "Rusty Red",
+        "hex": "Da2c43",
+        "rgb": [ 218, 44, 67 ]
+    },
+    {
+        "name": "Ryb Blue",
+        "hex": "0247fe",
+        "rgb": [ 2, 71, 254 ]
+    },
+    {
+        "name": "Ryb Green",
+        "hex": "66b032",
+        "rgb": [ 102, 176, 50 ]
+    },
+    {
+        "name": "Ryb Orange",
+        "hex": "Fb9902",
+        "rgb": [ 251, 153, 2 ]
+    },
+    {
+        "name": "Ryb Red",
+        "hex": "Fe2712",
+        "rgb": [ 254, 39, 18 ]
+    },
+    {
+        "name": "Ryb Violet",
+        "hex": "8601af",
+        "rgb": [ 134, 1, 175 ]
+    },
+    {
+        "name": "Ryb Yellow",
+        "hex": "Fefe33",
+        "rgb": [ 254, 254, 51 ]
+    },
+    {
+        "name": "Sacramento State Green",
+        "hex": "043927",
+        "rgb": [ 4, 57, 39 ]
+    },
+    {
+        "name": "Saddle Brown",
+        "hex": "8b4513",
+        "rgb": [ 139, 69, 19 ]
+    },
+    {
+        "name": "Safety Orange",
+        "hex": "Ff7800",
+        "rgb": [ 255, 120, 0 ]
+    },
+    {
+        "name": "Safety Yellow",
+        "hex": "Eed202",
+        "rgb": [ 238, 210, 2 ]
+    },
+    {
+        "name": "Saffron",
+        "hex": "F4c430",
+        "rgb": [ 244, 196, 48 ]
+    },
+    {
+        "name": "Sage",
+        "hex": "Bcb88a",
+        "rgb": [ 188, 184, 138 ]
+    },
+    {
+        "name": "Salem",
+        "hex": "177b4d",
+        "rgb": [ 23, 123, 77 ]
+    },
+    {
+        "name": "Salmon",
+        "hex": "Fa8072",
+        "rgb": [ 250, 128, 114 ]
+    },
+    {
+        "name": "Salmon Pink",
+        "hex": "Ff91a4",
+        "rgb": [ 255, 145, 164 ]
+    },
+    {
+        "name": "Sand",
+        "hex": "C2b280",
+        "rgb": [ 194, 178, 128 ]
+    },
+    {
+        "name": "Sand Dune",
+        "hex": "967117",
+        "rgb": [ 150, 113, 23 ]
+    },
+    {
+        "name": "Sandstorm",
+        "hex": "Ecd540",
+        "rgb": [ 236, 213, 64 ]
+    },
+    {
+        "name": "Sandy Brown",
+        "hex": "F4a460",
+        "rgb": [ 244, 164, 96 ]
+    },
+    {
+        "name": "Sandy Tan",
+        "hex": "Fdd9b5",
+        "rgb": [ 253, 217, 181 ]
+    },
+    {
+        "name": "Sandy Taupe",
+        "hex": "967117",
+        "rgb": [ 150, 113, 23 ]
+    },
+    {
+        "name": "Sangria",
+        "hex": "92000a",
+        "rgb": [ 146, 0, 10 ]
+    },
+    {
+        "name": "Sap Green",
+        "hex": "507d2a",
+        "rgb": [ 80, 125, 42 ]
+    },
+    {
+        "name": "Sapphire",
+        "hex": "0f52ba",
+        "rgb": [ 15, 82, 186 ]
+    },
+    {
+        "name": "Sapphire Blue",
+        "hex": "0067a5",
+        "rgb": [ 0, 103, 165 ]
+    },
+    {
+        "name": "Sasquatch Socks",
+        "hex": "Ff4681",
+        "rgb": [ 255, 70, 129 ]
+    },
+    {
+        "name": "Satin Sheen Gold",
+        "hex": "Cba135",
+        "rgb": [ 203, 161, 53 ]
+    },
+    {
+        "name": "Scarlet",
+        "hex": "Ff2400",
+        "rgb": [ 255, 36, 0 ]
+    },
+    {
+        "name": "Scarlet",
+        "hex": "Fd0e35",
+        "rgb": [ 253, 14, 53 ]
+    },
+    {
+        "name": "Schauss Pink",
+        "hex": "Ff91af",
+        "rgb": [ 255, 145, 175 ]
+    },
+    {
+        "name": "School Bus Yellow",
+        "hex": "Ffd800",
+        "rgb": [ 255, 216, 0 ]
+    },
+    {
+        "name": "Screamin' Green",
+        "hex": "66ff66",
+        "rgb": [ 102, 255, 102 ]
+    },
+    {
+        "name": "Sea Blue",
+        "hex": "006994",
+        "rgb": [ 0, 105, 148 ]
+    },
+    {
+        "name": "Sea Foam Green",
+        "hex": "9fe2bf",
+        "rgb": [ 159, 226, 191 ]
+    },
+    {
+        "name": "Sea Green",
+        "hex": "2e8b57",
+        "rgb": [ 46, 139, 87 ]
+    },
+    {
+        "name": "Sea Serpent",
+        "hex": "4bc7cf",
+        "rgb": [ 75, 199, 207 ]
+    },
+    {
+        "name": "Seal Brown",
+        "hex": "59260b",
+        "rgb": [ 89, 38, 11 ]
+    },
+    {
+        "name": "Seashell",
+        "hex": "Fff5ee",
+        "rgb": [ 255, 245, 238 ]
+    },
+    {
+        "name": "Selective Yellow",
+        "hex": "Ffba00",
+        "rgb": [ 255, 186, 0 ]
+    },
+    {
+        "name": "Sepia",
+        "hex": "704214",
+        "rgb": [ 112, 66, 20 ]
+    },
+    {
+        "name": "Shadow",
+        "hex": "8a795d",
+        "rgb": [ 138, 121, 93 ]
+    },
+    {
+        "name": "Shadow Blue",
+        "hex": "778ba5",
+        "rgb": [ 119, 139, 165 ]
+    },
+    {
+        "name": "Shampoo",
+        "hex": "Ffcff1",
+        "rgb": [ 255, 207, 241 ]
+    },
+    {
+        "name": "Shamrock Green",
+        "hex": "009e60",
+        "rgb": [ 0, 158, 96 ]
+    },
+    {
+        "name": "Shandy",
+        "hex": "Ffe670",
+        "rgb": [ 255, 230, 112 ]
+    },
+    {
+        "name": "Sheen Green",
+        "hex": "8fd400",
+        "rgb": [ 143, 212, 0 ]
+    },
+    {
+        "name": "Shimmering Blush",
+        "hex": "D98695",
+        "rgb": [ 217, 134, 149 ]
+    },
+    {
+        "name": "Shiny Shamrock",
+        "hex": "5fa778",
+        "rgb": [ 95, 167, 120 ]
+    },
+    {
+        "name": "Shocking Pink",
+        "hex": "Fc0fc0",
+        "rgb": [ 252, 15, 192 ]
+    },
+    {
+        "name": "Sienna",
+        "hex": "882d17",
+        "rgb": [ 136, 45, 23 ]
+    },
+    {
+        "name": "Silver",
+        "hex": "C0c0c0",
+        "rgb": [ 192, 192, 192 ]
+    },
+    {
+        "name": "Silver Chalice",
+        "hex": "Acacac",
+        "rgb": [ 172, 172, 172 ]
+    },
+    {
+        "name": "Silver Foil",
+        "hex": "Afb1ae",
+        "rgb": [ 175, 177, 174 ]
+    },
+    {
+        "name": "Silver Lake Blue",
+        "hex": "5d89ba",
+        "rgb": [ 93, 137, 186 ]
+    },
+    {
+        "name": "Silver Pink",
+        "hex": "C4aead",
+        "rgb": [ 196, 174, 173 ]
+    },
+    {
+        "name": "Silver Sand",
+        "hex": "Bfc1c2",
+        "rgb": [ 191, 193, 194 ]
+    },
+    {
+        "name": "Sinopia",
+        "hex": "Cb410b",
+        "rgb": [ 203, 65, 11 ]
+    },
+    {
+        "name": "Sizzling Red",
+        "hex": "Ff3855",
+        "rgb": [ 255, 56, 85 ]
+    },
+    {
+        "name": "Sizzling Sunrise",
+        "hex": "Ffdb00",
+        "rgb": [ 255, 219, 0 ]
+    },
+    {
+        "name": "Skobeloff",
+        "hex": "007474",
+        "rgb": [ 0, 116, 116 ]
+    },
+    {
+        "name": "Sky Blue",
+        "hex": "87ceeb",
+        "rgb": [ 135, 206, 235 ]
+    },
+    {
+        "name": "Sky Magenta",
+        "hex": "Cf71af",
+        "rgb": [ 207, 113, 175 ]
+    },
+    {
+        "name": "Slate Blue",
+        "hex": "6a5acd",
+        "rgb": [ 106, 90, 205 ]
+    },
+    {
+        "name": "Slate Gray",
+        "hex": "708090",
+        "rgb": [ 112, 128, 144 ]
+    },
+    {
+        "name": "Slimy Green",
+        "hex": "299617",
+        "rgb": [ 41, 150, 23 ]
+    },
+    {
+        "name": "Smalt, Dark Powder Blue",
+        "hex": "003399",
+        "rgb": [ 0, 51, 153 ]
+    },
+    {
+        "name": "Smashed Pumpkin",
+        "hex": "Ff6d3a",
+        "rgb": [ 255, 109, 58 ]
+    },
+    {
+        "name": "Smitten",
+        "hex": "C84186",
+        "rgb": [ 200, 65, 134 ]
+    },
+    {
+        "name": "Smoke",
+        "hex": "738276",
+        "rgb": [ 115, 130, 118 ]
+    },
+    {
+        "name": "Smokey Topaz",
+        "hex": "832a0d",
+        "rgb": [ 131, 42, 13 ]
+    },
+    {
+        "name": "Smoky Black",
+        "hex": "100c08",
+        "rgb": [ 16, 12, 8 ]
+    },
+    {
+        "name": "Smoky Topaz",
+        "hex": "933d41",
+        "rgb": [ 147, 61, 65 ]
+    },
+    {
+        "name": "Snow",
+        "hex": "Fffafa",
+        "rgb": [ 255, 250, 250 ]
+    },
+    {
+        "name": "Soap",
+        "hex": "Cec8ef",
+        "rgb": [ 206, 200, 239 ]
+    },
+    {
+        "name": "Soldier Green",
+        "hex": "545a2c",
+        "rgb": [ 84, 90, 44 ]
+    },
+    {
+        "name": "Solid Pink",
+        "hex": "893843",
+        "rgb": [ 137, 56, 67 ]
+    },
+    {
+        "name": "Sonic Silver",
+        "hex": "757575",
+        "rgb": [ 117, 117, 117 ]
+    },
+    {
+        "name": "Space Cadet",
+        "hex": "1d2951",
+        "rgb": [ 29, 41, 81 ]
+    },
+    {
+        "name": "Spanish Bistre",
+        "hex": "807532",
+        "rgb": [ 128, 117, 50 ]
+    },
+    {
+        "name": "Spanish Blue",
+        "hex": "0070b8",
+        "rgb": [ 0, 112, 184 ]
+    },
+    {
+        "name": "Spanish Carmine",
+        "hex": "D10047",
+        "rgb": [ 209, 0, 71 ]
+    },
+    {
+        "name": "Spanish Crimson",
+        "hex": "E51a4c",
+        "rgb": [ 229, 26, 76 ]
+    },
+    {
+        "name": "Spanish Gray",
+        "hex": "989898",
+        "rgb": [ 152, 152, 152 ]
+    },
+    {
+        "name": "Spanish Green",
+        "hex": "009150",
+        "rgb": [ 0, 145, 80 ]
+    },
+    {
+        "name": "Spanish Orange",
+        "hex": "E86100",
+        "rgb": [ 232, 97, 0 ]
+    },
+    {
+        "name": "Spanish Pink",
+        "hex": "F7bfbe",
+        "rgb": [ 247, 191, 190 ]
+    },
+    {
+        "name": "Spanish Purple",
+        "hex": "66033c",
+        "rgb": [ 102, 3, 60 ]
+    },
+    {
+        "name": "Spanish Red",
+        "hex": "E60026",
+        "rgb": [ 230, 0, 38 ]
+    },
+    {
+        "name": "Spanish Sky Blue",
+        "hex": "00ffff",
+        "rgb": [ 0, 255, 255 ]
+    },
+    {
+        "name": "Spanish Violet",
+        "hex": "4c2882",
+        "rgb": [ 76, 40, 130 ]
+    },
+    {
+        "name": "Spanish Viridian",
+        "hex": "007f5c",
+        "rgb": [ 0, 127, 92 ]
+    },
+    {
+        "name": "Spanish Yellow",
+        "hex": "F6b511",
+        "rgb": [ 246, 181, 17 ]
+    },
+    {
+        "name": "Spartan Crimson",
+        "hex": "9e1316",
+        "rgb": [ 158, 19, 22 ]
+    },
+    {
+        "name": "Spicy Mix",
+        "hex": "8b5f4d",
+        "rgb": [ 139, 95, 77 ]
+    },
+    {
+        "name": "Spiro Disco Ball",
+        "hex": "0fc0fc",
+        "rgb": [ 15, 192, 252 ]
+    },
+    {
+        "name": "Spring Bud",
+        "hex": "A7fc00",
+        "rgb": [ 167, 252, 0 ]
+    },
+    {
+        "name": "Spring Frost",
+        "hex": "87ff2a",
+        "rgb": [ 135, 255, 42 ]
+    },
+    {
+        "name": "Spring Green",
+        "hex": "00ff7f",
+        "rgb": [ 0, 255, 127 ]
+    },
+    {
+        "name": "St. Patrick's Blue",
+        "hex": "23297a",
+        "rgb": [ 35, 41, 122 ]
+    },
+    {
+        "name": "Star Command Blue",
+        "hex": "007bb8",
+        "rgb": [ 0, 123, 184 ]
+    },
+    {
+        "name": "Steel Blue",
+        "hex": "4682b4",
+        "rgb": [ 70, 130, 180 ]
+    },
+    {
+        "name": "Steel Pink",
+        "hex": "Cc33cc",
+        "rgb": [ 204, 51, 204 ]
+    },
+    {
+        "name": "Steel Teal",
+        "hex": "5f8a8b",
+        "rgb": [ 95, 138, 139 ]
+    },
+    {
+        "name": "Stil De Grain Yellow",
+        "hex": "Fada5e",
+        "rgb": [ 250, 218, 94 ]
+    },
+    {
+        "name": "Stizza",
+        "hex": "990000",
+        "rgb": [ 153, 0, 0 ]
+    },
+    {
+        "name": "Stormcloud",
+        "hex": "4f666a",
+        "rgb": [ 79, 102, 106 ]
+    },
+    {
+        "name": "Straw",
+        "hex": "E4d96f",
+        "rgb": [ 228, 217, 111 ]
+    },
+    {
+        "name": "Strawberry",
+        "hex": "Fc5a8d",
+        "rgb": [ 252, 90, 141 ]
+    },
+    {
+        "name": "Sugar Plum",
+        "hex": "914e75",
+        "rgb": [ 145, 78, 117 ]
+    },
+    {
+        "name": "Sunburnt Cyclops",
+        "hex": "Ff404c",
+        "rgb": [ 255, 64, 76 ]
+    },
+    {
+        "name": "Sunglow",
+        "hex": "Ffcc33",
+        "rgb": [ 255, 204, 51 ]
+    },
+    {
+        "name": "Sunny",
+        "hex": "F2f27a",
+        "rgb": [ 242, 242, 122 ]
+    },
+    {
+        "name": "Sunray",
+        "hex": "E3ab57",
+        "rgb": [ 227, 171, 87 ]
+    },
+    {
+        "name": "Sunset",
+        "hex": "Fad6a5",
+        "rgb": [ 250, 214, 165 ]
+    },
+    {
+        "name": "Sunset Orange",
+        "hex": "Fd5e53",
+        "rgb": [ 253, 94, 83 ]
+    },
+    {
+        "name": "Super Pink",
+        "hex": "Cf6ba9",
+        "rgb": [ 207, 107, 169 ]
+    },
+    {
+        "name": "Sweet Brown",
+        "hex": "A83731",
+        "rgb": [ 168, 55, 49 ]
+    },
+    {
+        "name": "Tan",
+        "hex": "D2b48c",
+        "rgb": [ 210, 180, 140 ]
+    },
+    {
+        "name": "Tangelo",
+        "hex": "F94d00",
+        "rgb": [ 249, 77, 0 ]
+    },
+    {
+        "name": "Tangerine",
+        "hex": "F28500",
+        "rgb": [ 242, 133, 0 ]
+    },
+    {
+        "name": "Tangerine Yellow",
+        "hex": "Ffcc00",
+        "rgb": [ 255, 204, 0 ]
+    },
+    {
+        "name": "Tango Pink",
+        "hex": "E4717a",
+        "rgb": [ 228, 113, 122 ]
+    },
+    {
+        "name": "Tart Orange",
+        "hex": "Fb4d46",
+        "rgb": [ 251, 77, 70 ]
+    },
+    {
+        "name": "Taupe",
+        "hex": "483c32",
+        "rgb": [ 72, 60, 50 ]
+    },
+    {
+        "name": "Taupe Gray",
+        "hex": "8b8589",
+        "rgb": [ 139, 133, 137 ]
+    },
+    {
+        "name": "Tea Green",
+        "hex": "D0f0c0",
+        "rgb": [ 208, 240, 192 ]
+    },
+    {
+        "name": "Tea Rose",
+        "hex": "F88379",
+        "rgb": [ 248, 131, 121 ]
+    },
+    {
+        "name": "Tea Rose",
+        "hex": "F4c2c2",
+        "rgb": [ 244, 194, 194 ]
+    },
+    {
+        "name": "Teal",
+        "hex": "008080",
+        "rgb": [ 0, 128, 128 ]
+    },
+    {
+        "name": "Teal Blue",
+        "hex": "367588",
+        "rgb": [ 54, 117, 136 ]
+    },
+    {
+        "name": "Teal Deer",
+        "hex": "99e6b3",
+        "rgb": [ 153, 230, 179 ]
+    },
+    {
+        "name": "Teal Green",
+        "hex": "00827f",
+        "rgb": [ 0, 130, 127 ]
+    },
+    {
+        "name": "Telemagenta",
+        "hex": "Cf3476",
+        "rgb": [ 207, 52, 118 ]
+    },
+    {
+        "name": "Temptress",
+        "hex": "3c2126",
+        "rgb": [ 60, 33, 38 ]
+    },
+    {
+        "name": "Tenné, Tawny",
+        "hex": "Cd5700",
+        "rgb": [ 205, 87, 0 ]
+    },
+    {
+        "name": "Terra Cotta",
+        "hex": "E2725b",
+        "rgb": [ 226, 114, 91 ]
+    },
+    {
+        "name": "Thistle",
+        "hex": "D8bfd8",
+        "rgb": [ 216, 191, 216 ]
+    },
+    {
+        "name": "Thulian Pink",
+        "hex": "De6fa1",
+        "rgb": [ 222, 111, 161 ]
+    },
+    {
+        "name": "Tickle Me Pink",
+        "hex": "Fc89ac",
+        "rgb": [ 252, 137, 172 ]
+    },
+    {
+        "name": "Tiffany Blue",
+        "hex": "0abab5",
+        "rgb": [ 10, 186, 181 ]
+    },
+    {
+        "name": "Tiger's Eye",
+        "hex": "E08d3c",
+        "rgb": [ 224, 141, 60 ]
+    },
+    {
+        "name": "Timberwolf",
+        "hex": "Dbd7d2",
+        "rgb": [ 219, 215, 210 ]
+    },
+    {
+        "name": "Titanium",
+        "hex": "878681",
+        "rgb": [ 135, 134, 129 ]
+    },
+    {
+        "name": "Titanium Yellow",
+        "hex": "Eee600",
+        "rgb": [ 238, 230, 0 ]
+    },
+    {
+        "name": "Tomato",
+        "hex": "Ff6347",
+        "rgb": [ 255, 99, 71 ]
+    },
+    {
+        "name": "Toolbox",
+        "hex": "746cc0",
+        "rgb": [ 116, 108, 192 ]
+    },
+    {
+        "name": "Topaz",
+        "hex": "Ffc87c",
+        "rgb": [ 255, 200, 124 ]
+    },
+    {
+        "name": "Tractor Red",
+        "hex": "Fd0e35",
+        "rgb": [ 253, 14, 53 ]
+    },
+    {
+        "name": "Traditional Brown",
+        "hex": "964b00",
+        "rgb": [ 150, 75, 0 ]
+    },
+    {
+        "name": "Traditional Chartreuse",
+        "hex": "Dfff00",
+        "rgb": [ 223, 255, 0 ]
+    },
+    {
+        "name": "Traditional Chocolate",
+        "hex": "7b3f00",
+        "rgb": [ 123, 63, 0 ]
+    },
+    {
+        "name": "Traditional Forest Green",
+        "hex": "014421",
+        "rgb": [ 1, 68, 33 ]
+    },
+    {
+        "name": "Trolley Grey",
+        "hex": "808080",
+        "rgb": [ 128, 128, 128 ]
+    },
+    {
+        "name": "Tropical Rain Forest",
+        "hex": "00755e",
+        "rgb": [ 0, 117, 94 ]
+    },
+    {
+        "name": "Tropical Violet",
+        "hex": "Cda4de",
+        "rgb": [ 205, 164, 222 ]
+    },
+    {
+        "name": "True Blue",
+        "hex": "0073cf",
+        "rgb": [ 0, 115, 207 ]
+    },
+    {
+        "name": "True Green",
+        "hex": "008001",
+        "rgb": [ 0, 128, 1 ]
+    },
+    {
+        "name": "Tufts Blue",
+        "hex": "3e8ede",
+        "rgb": [ 62, 142, 222 ]
+    },
+    {
+        "name": "Tulip",
+        "hex": "Ff878d",
+        "rgb": [ 255, 135, 141 ]
+    },
+    {
+        "name": "Tumbleweed",
+        "hex": "Deaa88",
+        "rgb": [ 222, 170, 136 ]
+    },
+    {
+        "name": "Turkish Rose",
+        "hex": "B57281",
+        "rgb": [ 181, 114, 129 ]
+    },
+    {
+        "name": "Turquoise",
+        "hex": "40e0d0",
+        "rgb": [ 64, 224, 208 ]
+    },
+    {
+        "name": "Turquoise Blue",
+        "hex": "00ffef",
+        "rgb": [ 0, 255, 239 ]
+    },
+    {
+        "name": "Turquoise Green",
+        "hex": "A0d6b4",
+        "rgb": [ 160, 214, 180 ]
+    },
+    {
+        "name": "Turquoise Surf",
+        "hex": "00c5cd",
+        "rgb": [ 0, 197, 205 ]
+    },
+    {
+        "name": "Turtle Green",
+        "hex": "8a9a5b",
+        "rgb": [ 138, 154, 91 ]
+    },
+    {
+        "name": "Tuscan",
+        "hex": "Fad6a5",
+        "rgb": [ 250, 214, 165 ]
+    },
+    {
+        "name": "Tuscan Brown",
+        "hex": "6f4e37",
+        "rgb": [ 111, 78, 55 ]
+    },
+    {
+        "name": "Tuscan Red",
+        "hex": "7c4848",
+        "rgb": [ 124, 72, 72 ]
+    },
+    {
+        "name": "Tuscan Tan",
+        "hex": "A67b5b",
+        "rgb": [ 166, 123, 91 ]
+    },
+    {
+        "name": "Tuscany",
+        "hex": "C09999",
+        "rgb": [ 192, 153, 153 ]
+    },
+    {
+        "name": "Twilight Lavender",
+        "hex": "8a496b",
+        "rgb": [ 138, 73, 107 ]
+    },
+    {
+        "name": "Tyrian Purple",
+        "hex": "66023c",
+        "rgb": [ 102, 2, 60 ]
+    },
+    {
+        "name": "Ua Blue",
+        "hex": "0033aa",
+        "rgb": [ 0, 51, 170 ]
+    },
+    {
+        "name": "Ua Red",
+        "hex": "D9004c",
+        "rgb": [ 217, 0, 76 ]
+    },
+    {
+        "name": "Ube",
+        "hex": "8878c3",
+        "rgb": [ 136, 120, 195 ]
+    },
+    {
+        "name": "Ucla Blue",
+        "hex": "536895",
+        "rgb": [ 83, 104, 149 ]
+    },
+    {
+        "name": "Ucla Gold",
+        "hex": "Ffb300",
+        "rgb": [ 255, 179, 0 ]
+    },
+    {
+        "name": "Ue Red",
+        "hex": "Ba0001",
+        "rgb": [ 186, 0, 1 ]
+    },
+    {
+        "name": "Ufo Green",
+        "hex": "3cd070",
+        "rgb": [ 60, 208, 112 ]
+    },
+    {
+        "name": "Ultra Pink",
+        "hex": "Ff6fff",
+        "rgb": [ 255, 111, 255 ]
+    },
+    {
+        "name": "Ultra Red",
+        "hex": "Fc6c85",
+        "rgb": [ 252, 108, 133 ]
+    },
+    {
+        "name": "Ultramarine",
+        "hex": "3f00ff",
+        "rgb": [ 63, 0, 255 ]
+    },
+    {
+        "name": "Ultramarine Blue",
+        "hex": "4166f5",
+        "rgb": [ 65, 102, 245 ]
+    },
+    {
+        "name": "Umber",
+        "hex": "635147",
+        "rgb": [ 99, 81, 71 ]
+    },
+    {
+        "name": "Unbleached Silk",
+        "hex": "Ffddca",
+        "rgb": [ 255, 221, 202 ]
+    },
+    {
+        "name": "United Nations Blue",
+        "hex": "5b92e5",
+        "rgb": [ 91, 146, 229 ]
+    },
+    {
+        "name": "University Of California Gold",
+        "hex": "B78727",
+        "rgb": [ 183, 135, 39 ]
+    },
+    {
+        "name": "University Of Tennessee Orange",
+        "hex": "F77f00",
+        "rgb": [ 247, 127, 0 ]
+    },
+    {
+        "name": "Unmellow Yellow",
+        "hex": "Ffff66",
+        "rgb": [ 255, 255, 102 ]
+    },
+    {
+        "name": "Up Forest Green",
+        "hex": "014421",
+        "rgb": [ 1, 68, 33 ]
+    },
+    {
+        "name": "Up Maroon",
+        "hex": "7b1113",
+        "rgb": [ 123, 17, 19 ]
+    },
+    {
+        "name": "Upsdell Red",
+        "hex": "Ae2029",
+        "rgb": [ 174, 32, 41 ]
+    },
+    {
+        "name": "Urobilin",
+        "hex": "E1ad21",
+        "rgb": [ 225, 173, 33 ]
+    },
+    {
+        "name": "Usafa Blue",
+        "hex": "004f98",
+        "rgb": [ 0, 79, 152 ]
+    },
+    {
+        "name": "Usc Cardinal",
+        "hex": "990000",
+        "rgb": [ 153, 0, 0 ]
+    },
+    {
+        "name": "Usc Gold",
+        "hex": "Ffcc00",
+        "rgb": [ 255, 204, 0 ]
+    },
+    {
+        "name": "Utah Crimson",
+        "hex": "D3003f",
+        "rgb": [ 211, 0, 63 ]
+    },
+    {
+        "name": "Vampire Black",
+        "hex": "080808",
+        "rgb": [ 8, 8, 8 ]
+    },
+    {
+        "name": "Van Dyke Brown",
+        "hex": "664228",
+        "rgb": [ 102, 66, 40 ]
+    },
+    {
+        "name": "Vanilla",
+        "hex": "F3e5ab",
+        "rgb": [ 243, 229, 171 ]
+    },
+    {
+        "name": "Vanilla Ice",
+        "hex": "F38fa9",
+        "rgb": [ 243, 143, 169 ]
+    },
+    {
+        "name": "Vegas Gold",
+        "hex": "C5b358",
+        "rgb": [ 197, 179, 88 ]
+    },
+    {
+        "name": "Venetian Red",
+        "hex": "C80815",
+        "rgb": [ 200, 8, 21 ]
+    },
+    {
+        "name": "Verdigris",
+        "hex": "43b3ae",
+        "rgb": [ 67, 179, 174 ]
+    },
+    {
+        "name": "Vermilion",
+        "hex": "E34234",
+        "rgb": [ 227, 66, 52 ]
+    },
+    {
+        "name": "Vermilion",
+        "hex": "D9381e",
+        "rgb": [ 217, 56, 30 ]
+    },
+    {
+        "name": "Veronica",
+        "hex": "A020f0",
+        "rgb": [ 160, 32, 240 ]
+    },
+    {
+        "name": "Verse Green",
+        "hex": "18880d",
+        "rgb": [ 24, 136, 13 ]
+    },
+    {
+        "name": "Very Light Azure",
+        "hex": "74bbfb",
+        "rgb": [ 116, 187, 251 ]
+    },
+    {
+        "name": "Very Light Blue",
+        "hex": "6666ff",
+        "rgb": [ 102, 102, 255 ]
+    },
+    {
+        "name": "Very Light Malachite Green",
+        "hex": "64e986",
+        "rgb": [ 100, 233, 134 ]
+    },
+    {
+        "name": "Very Light Tangelo",
+        "hex": "Ffb077",
+        "rgb": [ 255, 176, 119 ]
+    },
+    {
+        "name": "Very Pale Orange",
+        "hex": "Ffdfbf",
+        "rgb": [ 255, 223, 191 ]
+    },
+    {
+        "name": "Very Pale Yellow",
+        "hex": "Ffffbf",
+        "rgb": [ 255, 255, 191 ]
+    },
+    {
+        "name": "Violet",
+        "hex": "Ee82ee",
+        "rgb": [ 238, 130, 238 ]
+    },
+    {
+        "name": "Violet-blue",
+        "hex": "324ab2",
+        "rgb": [ 50, 74, 178 ]
+    },
+    {
+        "name": "Violet-red",
+        "hex": "F75394",
+        "rgb": [ 247, 83, 148 ]
+    },
+    {
+        "name": "Violet-red",
+        "hex": "891446",
+        "rgb": [ 137, 20, 70 ]
+    },
+    {
+        "name": "Violin Brown",
+        "hex": "674403",
+        "rgb": [ 103, 68, 3 ]
+    },
+    {
+        "name": "Viridian",
+        "hex": "40826d",
+        "rgb": [ 64, 130, 109 ]
+    },
+    {
+        "name": "Viridian Green",
+        "hex": "009698",
+        "rgb": [ 0, 150, 152 ]
+    },
+    {
+        "name": "Vista Blue",
+        "hex": "7c9ed9",
+        "rgb": [ 124, 158, 217 ]
+    },
+    {
+        "name": "Vivid Amber",
+        "hex": "Cc9900",
+        "rgb": [ 204, 153, 0 ]
+    },
+    {
+        "name": "Vivid Auburn",
+        "hex": "922724",
+        "rgb": [ 146, 39, 36 ]
+    },
+    {
+        "name": "Vivid Burgundy",
+        "hex": "9f1d35",
+        "rgb": [ 159, 29, 53 ]
+    },
+    {
+        "name": "Vivid Cerise",
+        "hex": "Da1d81",
+        "rgb": [ 218, 29, 129 ]
+    },
+    {
+        "name": "Vivid Cerulean",
+        "hex": "00aaee",
+        "rgb": [ 0, 170, 238 ]
+    },
+    {
+        "name": "Vivid Crimson",
+        "hex": "Cc0033",
+        "rgb": [ 204, 0, 51 ]
+    },
+    {
+        "name": "Vivid Gamboge",
+        "hex": "Ff9900",
+        "rgb": [ 255, 153, 0 ]
+    },
+    {
+        "name": "Vivid Lime Green",
+        "hex": "A6d608",
+        "rgb": [ 166, 214, 8 ]
+    },
+    {
+        "name": "Vivid Malachite",
+        "hex": "00cc33",
+        "rgb": [ 0, 204, 51 ]
+    },
+    {
+        "name": "Vivid Mulberry",
+        "hex": "B80ce3",
+        "rgb": [ 184, 12, 227 ]
+    },
+    {
+        "name": "Vivid Orange",
+        "hex": "Ff5f00",
+        "rgb": [ 255, 95, 0 ]
+    },
+    {
+        "name": "Vivid Orange Peel",
+        "hex": "Ffa000",
+        "rgb": [ 255, 160, 0 ]
+    },
+    {
+        "name": "Vivid Orchid",
+        "hex": "Cc00ff",
+        "rgb": [ 204, 0, 255 ]
+    },
+    {
+        "name": "Vivid Raspberry",
+        "hex": "Ff006c",
+        "rgb": [ 255, 0, 108 ]
+    },
+    {
+        "name": "Vivid Red",
+        "hex": "F70d1a",
+        "rgb": [ 247, 13, 26 ]
+    },
+    {
+        "name": "Vivid Red-tangelo",
+        "hex": "Df6124",
+        "rgb": [ 223, 97, 36 ]
+    },
+    {
+        "name": "Vivid Sky Blue",
+        "hex": "00ccff",
+        "rgb": [ 0, 204, 255 ]
+    },
+    {
+        "name": "Vivid Tangelo",
+        "hex": "F07427",
+        "rgb": [ 240, 116, 39 ]
+    },
+    {
+        "name": "Vivid Tangerine",
+        "hex": "Ffa089",
+        "rgb": [ 255, 160, 137 ]
+    },
+    {
+        "name": "Vivid Vermilion",
+        "hex": "E56024",
+        "rgb": [ 229, 96, 36 ]
+    },
+    {
+        "name": "Vivid Violet",
+        "hex": "9f00ff",
+        "rgb": [ 159, 0, 255 ]
+    },
+    {
+        "name": "Vivid Yellow",
+        "hex": "Ffe302",
+        "rgb": [ 255, 227, 2 ]
+    },
+    {
+        "name": "Vodka",
+        "hex": "Bfc0ee",
+        "rgb": [ 191, 192, 238 ]
+    },
+    {
+        "name": "Volt",
+        "hex": "Ceff00",
+        "rgb": [ 206, 255, 0 ]
+    },
+    {
+        "name": "Wageningen Green",
+        "hex": "34b233",
+        "rgb": [ 52, 178, 51 ]
+    },
+    {
+        "name": "Warm Black",
+        "hex": "004242",
+        "rgb": [ 0, 66, 66 ]
+    },
+    {
+        "name": "Water",
+        "hex": "D4f1f9",
+        "rgb": [ 212, 241, 249 ]
+    },
+    {
+        "name": "Watermelon",
+        "hex": "F05c85",
+        "rgb": [ 240, 92, 133 ]
+    },
+    {
+        "name": "Watermelon Red",
+        "hex": "Bf4147",
+        "rgb": [ 191, 65, 71 ]
+    },
+    {
+        "name": "Waterspout",
+        "hex": "A4f4f9",
+        "rgb": [ 164, 244, 249 ]
+    },
+    {
+        "name": "Weldon Blue",
+        "hex": "7c98ab",
+        "rgb": [ 124, 152, 171 ]
+    },
+    {
+        "name": "Wenge",
+        "hex": "645452",
+        "rgb": [ 100, 84, 82 ]
+    },
+    {
+        "name": "Wheat",
+        "hex": "F5deb3",
+        "rgb": [ 245, 222, 179 ]
+    },
+    {
+        "name": "White",
+        "hex": "Ffffff",
+        "rgb": [ 255, 255, 255 ]
+    },
+    {
+        "name": "White Chocolate",
+        "hex": "Ede6d6",
+        "rgb": [ 237, 230, 214 ]
+    },
+    {
+        "name": "White Coffee",
+        "hex": "E6e0d4",
+        "rgb": [ 230, 224, 212 ]
+    },
+    {
+        "name": "White Smoke",
+        "hex": "F5f5f5",
+        "rgb": [ 245, 245, 245 ]
+    },
+    {
+        "name": "Wild Blue Yonder",
+        "hex": "A2add0",
+        "rgb": [ 162, 173, 208 ]
+    },
+    {
+        "name": "Wild Orchid",
+        "hex": "D470a2",
+        "rgb": [ 212, 112, 162 ]
+    },
+    {
+        "name": "Wild Strawberry",
+        "hex": "Ff43a4",
+        "rgb": [ 255, 67, 164 ]
+    },
+    {
+        "name": "Wild Watermelon",
+        "hex": "Fc6c85",
+        "rgb": [ 252, 108, 133 ]
+    },
+    {
+        "name": "Willpower Orange",
+        "hex": "Fd5800",
+        "rgb": [ 253, 88, 0 ]
+    },
+    {
+        "name": "Windsor Tan",
+        "hex": "A75502",
+        "rgb": [ 167, 85, 2 ]
+    },
+    {
+        "name": "Wine",
+        "hex": "722f37",
+        "rgb": [ 114, 47, 55 ]
+    },
+    {
+        "name": "Wine Dregs",
+        "hex": "673147",
+        "rgb": [ 103, 49, 71 ]
+    },
+    {
+        "name": "Wine Red",
+        "hex": "B11226",
+        "rgb": [ 177, 18, 38 ]
+    },
+    {
+        "name": "Winter Sky",
+        "hex": "Ff007c",
+        "rgb": [ 255, 0, 124 ]
+    },
+    {
+        "name": "Winter Wizard",
+        "hex": "A0e6ff",
+        "rgb": [ 160, 230, 255 ]
+    },
+    {
+        "name": "Wintergreen Dream",
+        "hex": "56887d",
+        "rgb": [ 86, 136, 125 ]
+    },
+    {
+        "name": "Wisteria",
+        "hex": "C9a0dc",
+        "rgb": [ 201, 160, 220 ]
+    },
+    {
+        "name": "Wood Brown",
+        "hex": "C19a6b",
+        "rgb": [ 193, 154, 107 ]
+    },
+    {
+        "name": "Xanadu",
+        "hex": "738678",
+        "rgb": [ 115, 134, 120 ]
+    },
+    {
+        "name": "Yale Blue",
+        "hex": "0f4d92",
+        "rgb": [ 15, 77, 146 ]
+    },
+    {
+        "name": "Yankees Blue",
+        "hex": "1c2841",
+        "rgb": [ 28, 40, 65 ]
+    },
+    {
+        "name": "Yellow",
+        "hex": "Ffff00",
+        "rgb": [ 255, 255, 0 ]
+    },
+    {
+        "name": "Yellow Orange",
+        "hex": "Ffae42",
+        "rgb": [ 255, 174, 66 ]
+    },
+    {
+        "name": "Yellow Rose",
+        "hex": "Fff000",
+        "rgb": [ 255, 240, 0 ]
+    },
+    {
+        "name": "Yellow Sunshine",
+        "hex": "Fff700",
+        "rgb": [ 255, 247, 0 ]
+    },
+    {
+        "name": "Yellow-green",
+        "hex": "9acd32",
+        "rgb": [ 154, 205, 50 ]
+    },
+    {
+        "name": "Yinmn Blue",
+        "hex": "2e5090",
+        "rgb": [ 46, 80, 144 ]
+    },
+    {
+        "name": "Zaffre",
+        "hex": "0014a8",
+        "rgb": [ 0, 20, 168 ]
+    },
+    {
+        "name": "Zinnwaldite Brown",
+        "hex": "2c1608",
+        "rgb": [ 44, 22, 8 ]
+    },
+    {
+        "name": "Zomp",
+        "hex": "39a78e",
+        "rgb": [ 57, 167, 142 ]
+    }
+]

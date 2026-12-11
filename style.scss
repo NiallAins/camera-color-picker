@@ -1,0 +1,362 @@
+//
+// Variables
+//
+
+$f-size-base: 16px;
+$f-size-sm: 0.75rem;
+$f-size-md: 1rem;
+$f-size-lg: 1.25rem;
+$f-family: Helvetica, Arial;
+
+$c-bg: #fff;
+$c-bg-d: #eee;
+$c-video-bg: #222228;
+$c-border: #666;
+$c-text: #111;
+$c-text-active: #fff;
+$c-bg-active: dodgerblue;
+$c-text-error: #400;
+$c-bg-error: #fdd;
+
+$w-pad-sm: 0.5rem;
+$w-pad: 1rem;
+$w-pad-lg: 1.5rem;
+$w-target: 28px;
+$w-border: 1px;
+$w-border-lg: 2px;
+$w-border-rad: 0.25rem;
+$w-border-rad-lg: 1rem;
+$w-page-lg: var(--w-video);
+$w-page-sm: var(--w-page-sm);
+$h-color: var(--h-color);
+
+$dur-toast: var(--dur-toast);
+
+$z-video: 10;
+$z-target: 20;
+$z-output: 30;
+$z-ui: 40;
+$z-ui-focus: 45;
+$z-toast: 50;
+
+//
+// Mixins
+//
+
+@mixin button-base {
+    display: inline-block;
+    cursor: pointer;
+    border: none;
+
+    &:focus {
+        outline: none;
+    }
+
+    &:focus-visible {
+        z-index: $z-ui-focus;
+        box-shadow:
+            0 0 0 2px $c-bg-active,
+            inset 0 0 0 2px $c-bg-active;
+    }
+}
+
+@mixin button {
+    @include button-base;
+
+    width: max-content;
+    min-width: 6rem;
+    padding: $w-pad-sm 0;
+    border-radius: $w-border-rad;
+    text-align: center;
+    font-size: $f-size-lg;
+    font-family: $f-family;
+    text-decoration: none;
+    background: $c-bg;
+    color: inherit;
+
+    &:hover {
+        background-color: $c-bg-d;
+    }
+}
+
+@mixin button-text {
+    @include button;
+    padding-left: $w-pad-lg;
+    padding-right: $w-pad-lg;
+}
+
+@mixin button-group {
+    @include button;
+    border-radius: 0;
+
+    &:not(:focus-visible) {
+        box-shadow: inset -2px 0 $c-border;
+    }
+
+    &:first-child {
+        border-top-left-radius: $w-border-rad;
+        border-bottom-left-radius: $w-border-rad;
+    }
+
+    &:last-child {
+        border-top-right-radius: $w-border-rad;
+        border-bottom-right-radius: $w-border-rad;
+
+        &:not(:focus-visible) {
+            box-shadow: none;
+        }
+    }
+}
+
+@mixin button-group-active {
+    color: $c-text-active;
+    cursor: default;
+    
+    &, &:hover {
+        background-color: $c-bg-active;
+    }
+
+    &:focus-visible {
+        box-shadow:
+            0 0 0 2px $c-bg-active,
+            inset 0 0 0 2px $c-bg;
+    }
+}
+
+
+//
+// Base styles
+//
+
+html,
+body {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    font-family: $f-family;
+    background: $c-video-bg;
+}
+
+html {
+    font-size: $f-size-base;
+}
+
+
+//
+// Layout
+//
+
+.page {
+    &--active {
+        .ui__start {
+            display: none;
+        }
+    }
+
+    &:not(&--active) {
+        .video,
+        .mode,
+        .output {
+            display: none;
+        }
+    }
+
+    &--palette {
+        .video::after {
+            display: none;
+        }
+
+        .mode__palette {
+            @include button-group-active;
+        }
+    }
+
+    &:not(&--palette) {
+        .mode__target {
+            @include button-group-active;
+        }
+    }
+
+    &--save {
+        .output__controls--capture,
+        .video::after,
+        .mode {
+            display: none;
+        }
+    }
+
+    &:not(&--save) {
+        .output__controls--save {
+            display: none;
+        }
+
+        .output__canvas {
+            visibility: hidden;
+        }
+
+        .output__colors-color:first-child {
+            border-top-left-radius: $w-border-rad-lg;
+            border-top-right-radius: $w-border-rad-lg;
+        }
+    }
+
+    &:not(&--error) {
+        .ui__error {
+            display: none;
+        }
+    }
+
+    &--toast {
+        .toast {
+            top: $w-pad * 2;
+            opacity: 1;
+        }
+    }
+}
+
+.video {
+    position: fixed;
+    inset: 0;
+    z-index: $z-video;
+    
+    &::after {
+        content: '';
+        position: absolute;
+        top: calc(50% - #{ $w-target * 0.5 });
+        left: calc(50% - #{ $w-target * 0.5 });
+        z-index: $z-target;
+        width: $w-target;
+        height: $w-target;
+        border-radius: 100%;
+        border: $w-border-lg solid $c-border;
+        box-shadow: 0 0 0 $w-border-lg $c-bg;
+        opacity: 0.75;
+    }
+
+    &__player {
+        width: 100%;
+        height: 100%;
+    }
+
+    &__canvas {
+        display: none;
+    }
+}
+
+.ui {
+    &__start,
+    &__error {
+        @include button-text;
+        position: absolute;
+        top: 50vh;
+        left: 50vw;
+        z-index: $z-ui;
+        translate: -50% -50%;
+    }
+
+    &__error {
+        cursor: default;
+        border-radius: none;
+        color: $c-text-error;
+        border-color: $c-text-error;
+        background: $c-bg-error;
+    }
+
+    &__button-container {
+        display: flex;
+
+        &-button {
+            @include button-group;
+        }
+    }
+}
+
+.mode {
+    position: absolute;
+    inset:  auto auto $w-pad calc(((100vw - #{ $w-page-lg }) * 0.5) + $w-pad);
+    z-index: $z-ui;
+}
+
+.output {
+    position: absolute;
+    inset: auto calc(((100vw - #{ $w-page-lg }) * 0.5) + $w-pad) $w-pad auto;
+    z-index: $z-output;
+    width: $w-page-sm;
+    max-width: calc(100% - #{ 2 * $w-pad });
+
+    &__canvas {
+        width: 100%;
+        border-radius: $w-border-rad-lg;
+    }
+
+    &__controls {
+        justify-content: end;
+        margin: $w-pad $w-pad-sm;
+    }
+
+    &__colors {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        inset: auto 0 0 0;
+
+        &-content {
+            display: contents;
+        }
+    
+        &-color {
+            @include button-base;
+
+            display: flex;
+            gap: $w-pad;
+            justify-content: space-between;
+            height: $h-color;
+            padding: 0 $w-pad;
+            line-height: $h-color;
+            font-size: $f-size-lg;
+            
+            &--dark {
+                color: $c-bg;
+            }
+
+            &:last-child {
+                border-bottom-left-radius: $w-border-rad-lg;
+                border-bottom-right-radius: $w-border-rad-lg;
+            }
+        }
+    }
+}
+
+.toast {
+    @include button-text;
+
+    position: fixed;
+    top: 0;
+    left: 50%;
+    z-index: $z-toast;
+    opacity: 0;
+    translate: -50% 0;
+    box-shadow: 0 0 4px #00000088;
+    transition:
+        opacity $dur-toast,
+        top $dur-toast;
+}
+
+
+@media (max-width: 720px) {
+    .mode {
+        inset: $w-pad $w-pad auto auto;
+    }
+
+    .output {
+        width: calc(100% - #{ 2 * $w-pad });
+        max-width: unset;
+        inset: auto $w-pad $w-pad $w-pad;
+
+        &__colors {
+            margin: 0 auto;
+        }
+    }
+}
