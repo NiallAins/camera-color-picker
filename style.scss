@@ -259,7 +259,7 @@ html {
     &__start {
         display: flex;
         flex-direction: column;
-        gap: $w-pad;
+        gap: $w-pad-lg;
 
         &-start--desktop,
         &-start--mobile,

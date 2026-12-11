@@ -240,7 +240,7 @@ function _init() {
     window.addEventListener('beforeinstallprompt', e => {
         e.preventDefault();
         installEvent = e;
-        EL_INSTALL.class.add('ui__start-install--active');
+        EL_INSTALL.classList.add('ui__start-install--active');
     });
 
     EL_PAGE.style.setProperty('--h-color', H_COLOR + 'px');

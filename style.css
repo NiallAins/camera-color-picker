@@ -104,7 +104,7 @@ html {
 .ui__start {
   display: flex;
   flex-direction: column;
-  gap: 1rem;
+  gap: 1.5rem;
 }
 .ui__start-start--desktop, .ui__start-start--mobile, .ui__start-install {
   display: inline-block;
