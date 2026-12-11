@@ -63,7 +63,7 @@ html {
   display: none;
 }
 .page--toast .toast {
-  top: 2rem;
+  top: 5rem;
   opacity: 1;
 }
 
@@ -278,7 +278,7 @@ html {
   padding-left: 1.5rem;
   padding-right: 1.5rem;
   position: fixed;
-  top: 0;
+  top: 3rem;
   left: 50%;
   z-index: 50;
   opacity: 0;

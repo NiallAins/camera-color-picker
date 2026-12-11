@@ -210,7 +210,7 @@ html {
 
     &--toast {
         .toast {
-            top: $w-pad * 2;
+            top: $w-pad * 5;
             opacity: 1;
         }
     }
@@ -334,7 +334,7 @@ html {
     @include button-text;
 
     position: fixed;
-    top: 0;
+    top: $w-pad * 3;
     left: 50%;
     z-index: $z-toast;
     opacity: 0;

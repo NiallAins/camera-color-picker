@@ -22,7 +22,7 @@ const
     W_LINE = 2,
     F_SIZE = 20,
     DUR_TOAST_FADE = 400,
-    DUR_TOAST_SHOW = 4000;
+    DUR_TOAST_SHOW = 2400;
 
 let
     hasToast = false,
@@ -125,7 +125,7 @@ function _initCanvas() {
 
     EL_PAGE.style.setProperty(
         '--v-offset-vid',
-        videoAspect > 1
+        window.innerHeight > window.innerWidth
             ? ((window.innerHeight - CAN_VID.height) / -3) + 'px'
             : 0
     );
@@ -133,7 +133,7 @@ function _initCanvas() {
     const
         OUT_W = W_PAGE_SM,
         OUT_H = Math.min(
-            window.innerHeight - (W_PAD * 2),
+            window.innerHeight - (W_PAD * 4),
             (W_PAGE_SM * videoAspect) + (PALETTE_SIZE * H_COLOR)
         );
     
@@ -185,10 +185,13 @@ function _generateSave(COLORS) {
     // Credit
     C.save();
         C.globalAlpha = 0.5;
-        C.font = `${ 12 * CAN_Q }px Helvetica`;
+        C.font = `${ 10 * CAN_Q }px Helvetica`;
         C.textBaseline = 'bottom';
         C.textAlign = 'right';
-        C.fillText('nialldesign.dev', W - (P + 0.5), (W * videoAspect) - (P * 0.5));
+        C.strokeStyle = '#000000';
+        C.lineWidth = 3;
+        C.strokeText('nialldesign.dev', W - P, (W * videoAspect) - (P * 0.75));
+        C.fillText('nialldesign.dev', W - P, (W * videoAspect) - (P * 0.75));
     C.restore();
 
     // Target
