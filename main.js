@@ -139,6 +139,7 @@ function _initCanvas() {
     
     CAN_OUT.width = OUT_W * CAN_Q;
     CAN_OUT.height = OUT_H * CAN_Q;
+    CAN_OUT.style.aspectRatio = OUT_W / OUT_H;
 
     CTX_OUT.fillStyle = '#ffffff';
     CTX_OUT.textBaseline = 'middle';

@@ -1,0 +1,22 @@
+{
+    "name": "Camera Color Picker",
+    "short_name": "CamColPic",
+    "theme_color": "#222228",
+    "description": "Find the colour name for whatever object your camera ia pointing, or get the colour palette of a whole scene.",
+    "icons": [
+        {
+            "src": "./icons/android-chrome-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "./icons/android-chrome-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ],
+    "start_url": ".",
+    "display": "fullscreen",
+    "background_color": "#222228",
+    "orientation": "portrait"
+}

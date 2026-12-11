@@ -1,5 +1,5 @@
 export const
     SAMPLE_QUALITY = 12,
-    SAMPLE_REFRESH = 1500,
+    SAMPLE_REFRESH = 1000,
     TARGET_SIZE = 28,
     PALETTE_SIZE = 5;
