@@ -20,8 +20,7 @@ const
     W_PAD = 16,
     W_LINE = 2,
     DUR_TOAST_FADE = 400,
-    DUR_TOAST_SHOW = 4000,
-    IS_MOBILE = window.innerWidth < window.innerHeight;
+    DUR_TOAST_SHOW = 4000;
 
 let
     hasToast = false,
@@ -123,9 +122,12 @@ function _initCanvas() {
     CAN_VID.height = VIDEO.videoHeight;
     
     CAN_OUT.width = W_PAGE_SM;
-    CAN_OUT.height =
-        (W_PAGE_SM * videoAspect) +
-        (videoAspect > 1 ? 0 : PALETTE_SIZE * H_COLOR);
+    CAN_OUT.height = Math.min(
+        window.innerHeight - (W_PAD * 2),
+        (W_PAGE_SM * videoAspect) + (PALETTE_SIZE * H_COLOR)
+    );
+
+    EL_PAGE.style.setProperty('--v-offset-vid', ((window.innerHeight - CAN_VID.height) / -3) + 'px');
 
     CTX_OUT.fillStyle = '#ffffff';
     CTX_OUT.textBaseline = 'middle';

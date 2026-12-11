@@ -111,7 +111,7 @@ $z-toast: 50;
 @mixin button-group-active {
     color: $c-text-active;
     cursor: default;
-    
+
     &, &:hover {
         background-color: $c-bg-active;
     }
@@ -218,8 +218,9 @@ html {
 
 .video {
     position: fixed;
-    inset: 0;
+    inset: 0 0 0 0;
     z-index: $z-video;
+    translate: 0 var(--v-offset-vid);
     
     &::after {
         content: '';
