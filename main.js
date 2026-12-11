@@ -15,10 +15,12 @@ const
     CAN_OUT = document.getElementById('output_canvas'),
     CTX_TAR = CAN_VID.getContext('2d', { willReadFrequently: true }),
     CTX_OUT = CAN_OUT.getContext('2d'),
+    CAN_Q = 2,
     H_COLOR = 56,
     W_PAGE_SM = 352,
     W_PAD = 16,
     W_LINE = 2,
+    F_SIZE = 20,
     DUR_TOAST_FADE = 400,
     DUR_TOAST_SHOW = 4000;
 
@@ -94,7 +96,7 @@ function copyColor(value) {
     clearTimeout(toastTimer);
     EL_PAGE.classList.remove('page--toast');
     toastTimer = setTimeout(() => {
-        EL_TOAST.innerHTML = `Copied &nbsp;<b>${ value }</b>!`;
+        EL_TOAST.innerHTML = `Copied &nbsp;<b>${ value }</b>`;
         EL_PAGE.classList.add('page--toast');
         hasToast = true;
         toastTimer = setTimeout(
@@ -120,19 +122,28 @@ function _initCanvas() {
     videoAspect = VIDEO.videoHeight / VIDEO.videoWidth;
     CAN_VID.width = VIDEO.videoWidth;
     CAN_VID.height = VIDEO.videoHeight;
-    
-    CAN_OUT.width = W_PAGE_SM;
-    CAN_OUT.height = Math.min(
-        window.innerHeight - (W_PAD * 2),
-        (W_PAGE_SM * videoAspect) + (PALETTE_SIZE * H_COLOR)
+
+    EL_PAGE.style.setProperty(
+        '--v-offset-vid',
+        videoAspect > 1
+            ? ((window.innerHeight - CAN_VID.height) / -3) + 'px'
+            : 0
     );
 
-    EL_PAGE.style.setProperty('--v-offset-vid', ((window.innerHeight - CAN_VID.height) / -3) + 'px');
+    const
+        OUT_W = W_PAGE_SM,
+        OUT_H = Math.min(
+            window.innerHeight - (W_PAD * 2),
+            (W_PAGE_SM * videoAspect) + (PALETTE_SIZE * H_COLOR)
+        );
+    
+    CAN_OUT.width = OUT_W * CAN_Q;
+    CAN_OUT.height = OUT_H * CAN_Q;
 
     CTX_OUT.fillStyle = '#ffffff';
     CTX_OUT.textBaseline = 'middle';
-    CTX_OUT.font = '16px Helvetica';
-    CTX_OUT.lineWidth = W_LINE;
+    CTX_OUT.font = `${ F_SIZE * CAN_Q }px Helvetica`;
+    CTX_OUT.lineWidth = W_LINE * CAN_Q;
 }
 
 function _colorLoop() {
@@ -165,19 +176,29 @@ function _generateSave(COLORS) {
     const
         C = CTX_OUT,
         W = CAN_OUT.width,
-        H = H_COLOR;
+        P = W_PAD * CAN_Q,
+        H = H_COLOR * CAN_Q;
 
     // Picture
     C.drawImage(VIDEO, 0, 0, W, W * videoAspect);
 
+    // Credit
+    C.save();
+        C.globalAlpha = 0.5;
+        C.font = `${ 12 * CAN_Q }px Helvetica`;
+        C.textBaseline = 'bottom';
+        C.textAlign = 'right';
+        C.fillText('nialldesign.dev', W - (P + 0.5), (W * videoAspect) - (P * 0.5));
+    C.restore();
+
     // Target
     if (!paletteMode) {
         C.beginPath();
-            C.arc(W * 0.5, W * 0.5 * videoAspect, W_PAD, 0, Math.PI * 2);
+            C.arc(W * 0.5, W * 0.5 * videoAspect, P, 0, Math.PI * 2);
             C.strokeStyle = '#000000';
         C.stroke();
         C.beginPath();
-            C.arc(W * 0.5, W * 0.5 * videoAspect, W_PAD + W_LINE, 0, Math.PI * 2);
+            C.arc(W * 0.5, W * 0.5 * videoAspect, P + W_LINE, 0, Math.PI * 2);
             C.strokeStyle = '#ffffff';
         C.stroke();
     }
@@ -192,11 +213,11 @@ function _generateSave(COLORS) {
             C.restore();
 
             C.translate(0, H * -0.5);
-            C.fillText(COLORS[c].name, W_PAD, 0);
+            C.fillText(COLORS[c].name, P, 0);
 
             C.save();
                 C.textAlign = 'right';
-                C.fillText('#' + COLORS[c].hex, W - W_PAD, 0);
+                C.fillText('#' + COLORS[c].hex, W - P, 0);
             C.restore();
 
             C.translate(0, H * -0.5);
@@ -211,6 +232,7 @@ function _init() {
     EL_PAGE.style.setProperty('--h-color', H_COLOR + 'px');
     EL_PAGE.style.setProperty('--w-page-sm', W_PAGE_SM + 'px');
     EL_PAGE.style.setProperty('--dur-toast', DUR_TOAST_FADE + 'ms');
+    EL_PAGE.style.setProperty('--f-size', F_SIZE + 'px');
 
     window.startCamera = startCamera.bind(this);
     window.toggleSaveMode = toggleSaveMode.bind(this);

@@ -113,7 +113,7 @@ html {
   padding: 0.5rem 0;
   border-radius: 0.25rem;
   text-align: center;
-  font-size: 1.25rem;
+  font-size: var(--f-size);
   font-family: Helvetica, Arial;
   text-decoration: none;
   background: #fff;
@@ -160,7 +160,7 @@ html {
   padding: 0.5rem 0;
   border-radius: 0.25rem;
   text-align: center;
-  font-size: 1.25rem;
+  font-size: var(--f-size);
   font-family: Helvetica, Arial;
   text-decoration: none;
   background: #fff;
@@ -236,7 +236,7 @@ html {
   height: var(--h-color);
   padding: 0 1rem;
   line-height: var(--h-color);
-  font-size: 1.25rem;
+  font-size: var(--f-size);
 }
 .output__colors-color--dark {
   color: #fff;
@@ -265,7 +265,7 @@ html {
   padding: 0.5rem 0;
   border-radius: 0.25rem;
   text-align: center;
-  font-size: 1.25rem;
+  font-size: var(--f-size);
   font-family: Helvetica, Arial;
   text-decoration: none;
   background: #fff;

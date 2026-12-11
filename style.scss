@@ -5,7 +5,7 @@
 $f-size-base: 16px;
 $f-size-sm: 0.75rem;
 $f-size-md: 1rem;
-$f-size-lg: 1.25rem;
+$f-size-lg: var(--f-size);
 $f-family: Helvetica, Arial;
 
 $c-bg: #fff;
