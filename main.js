@@ -169,14 +169,16 @@ function _generateSave(COLORS) {
     C.drawImage(VIDEO, 0, 0, W, W * videoAspect);
 
     // Target
-    C.beginPath();
-        C.arc(W * 0.5, W * 0.5 * videoAspect, W_PAD, 0, Math.PI * 2);
-        C.strokeStyle = '#000000';
-    C.stroke();
-    C.beginPath();
-        C.arc(W * 0.5, W * 0.5 * videoAspect, W_PAD + W_LINE, 0, Math.PI * 2);
-        C.strokeStyle = '#ffffff';
-    C.stroke();
+    if (!paletteMode) {
+        C.beginPath();
+            C.arc(W * 0.5, W * 0.5 * videoAspect, W_PAD, 0, Math.PI * 2);
+            C.strokeStyle = '#000000';
+        C.stroke();
+        C.beginPath();
+            C.arc(W * 0.5, W * 0.5 * videoAspect, W_PAD + W_LINE, 0, Math.PI * 2);
+            C.strokeStyle = '#ffffff';
+        C.stroke();
+    }
 
     // Colors
     C.save();
