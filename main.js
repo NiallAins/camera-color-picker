@@ -234,6 +234,13 @@ function _generateSave(COLORS) {
 }
 
 function _init() {
+    // Register cache service worker
+    if ('serviceWorker' in window.navigator){
+        window.navigator.serviceWorker
+            .register('/cache.js')
+            .then(sw => console.log(sw).catch(err => console.log(err)))
+    }
+
     // Web app download button
     let installEvent = null;
     EL_INSTALL.onclick = () => installEvent?.prompt();
