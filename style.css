@@ -66,6 +66,12 @@ html {
   top: 5rem;
   opacity: 1;
 }
+.page--install .ui__start-start--browser {
+  display: inline-block;
+}
+.page--install .ui__start-start--app {
+  display: none;
+}
 
 .video {
   position: fixed;
@@ -140,6 +146,9 @@ html {
   width: 100%;
 }
 .ui__start-start--mobile, .ui__start-install {
+  display: none;
+}
+.ui__start-start--browser {
   display: none;
 }
 .ui__error {
@@ -309,11 +318,18 @@ html {
     inset: 1rem 1rem auto auto;
   }
   .output {
-    width: calc(100% - 2rem);
     max-width: unset;
     inset: auto 1rem 1rem 1rem;
   }
   .output__colors {
     margin: 0 auto;
+  }
+}
+@media (display-mode: standalone) {
+  .ui__start-start--browser {
+    display: none;
+  }
+  .ui__start-start--app {
+    display: inline-block;
   }
 }

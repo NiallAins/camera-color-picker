@@ -214,6 +214,16 @@ html {
             opacity: 1;
         }
     }
+
+    &--install {
+        .ui__start-start--browser {
+            display: inline-block;
+        }
+        
+        .ui__start-start--app {
+            display: none;
+        }
+    }
 }
 
 .video {
@@ -270,6 +280,10 @@ html {
 
         &-start--mobile,
         &-install {
+            display: none;
+        }
+
+        &-start--browser {
             display: none;
         }
     }
@@ -380,12 +394,21 @@ html {
     }
 
     .output {
-        width: calc(100% - #{ 2 * $w-pad });
         max-width: unset;
         inset: auto $w-pad $w-pad $w-pad;
 
         &__colors {
             margin: 0 auto;
         }
+    }
+}
+
+@media (display-mode: standalone) {
+    .ui__start-start--browser {
+        display: none;
+    }
+    
+    .ui__start-start--app {
+        display: inline-block;
     }
 }

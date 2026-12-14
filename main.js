@@ -116,7 +116,7 @@ function copyColor(value) {
 //
 
 function _showError() {
-    EL_PAGE.classList.add('page.error');
+    EL_PAGE.classList.add('page--error');
 }
 
 function _initCanvas() {
@@ -241,6 +241,7 @@ function _init() {
         e.preventDefault();
         installEvent = e;
         EL_INSTALL.classList.add('ui__start-install--active');
+        EL_PAGE.classList.add('page--install');
     });
 
     EL_PAGE.style.setProperty('--h-color', H_COLOR + 'px');
