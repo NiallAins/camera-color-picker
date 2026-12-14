@@ -45,20 +45,17 @@ export function getPaletteColors(ctx, vid) {
             }
         }
     }
-    colors.forEach(c => {
-        ctx.fillStyle = `rgb(${c.r} ${c.g} ${c.b})`;
-        ctx.fillRect(c.x, c.y, blockSize, blockSize);
-    });
-    while(colors.length > PALETTE_SIZE) {
+    
+    while (colors.length > PALETTE_SIZE) {
         let
             minDist = Infinity,
             min0, min1;
         for (let c = 0; c < colors.length; c++) {
             for (let d = c + 1; d < colors.length; d++) {
                 let dist =
-                    Math.pow(colors[c].r - colors[d].r, 2) +
-                    Math.pow(colors[c].g - colors[d].g, 2) +
-                    Math.pow(colors[c].b - colors[d].b, 2);
+                    (colors[c].r - colors[d].r)**2 +
+                    (colors[c].g - colors[d].g)**2 +
+                    (colors[c].b - colors[d].b)**2;
                 if (dist < minDist) {
                     minDist = dist;
                     min0 = c;
@@ -66,37 +63,14 @@ export function getPaletteColors(ctx, vid) {
                 }
             }
         }
-        colors[min0].r = Math.floor((colors[min0].r + colors[min1].r) / 2);
-        colors[min0].g = Math.floor((colors[min0].g + colors[min1].g) / 2);
-        colors[min0].b = Math.floor((colors[min0].b + colors[min1].b) / 2);
+        colors[min0].r = (colors[min0].r + colors[min1].r) * 0.5;
+        colors[min0].g = (colors[min0].g + colors[min1].g) * 0.5;
+        colors[min0].b = (colors[min0].b + colors[min1].b) * 0.5;
         colors.splice(min1, 1);
     }
     colors = colors
         .sort((a, b) => _getHue(a) - _getHue(b))
         .map(c => _getNearestColors(c, true));
-    
-    for (let x = 0; x < width - blockSize; x += blockSize) {
-        for (let y = 0; y < height - blockSize; y += blockSize) {
-            let color = _getAverage(
-                ctx.getImageData(x, y, blockSize, blockSize).data
-            );
-            let near;
-            colors.forEach(c => {
-                const dist =
-                    Math.pow(color.r - c.r, 2) +
-                    Math.pow(color.g - c.g, 2) +
-                    Math.pow(color.b - c.b, 2)
-                if (!near || dist < near.dist) {
-                    near = {
-                        color: c,
-                        dist: dist
-                    };
-                }
-            });
-            ctx.fillStyle = `rgb(${near.color.r}, ${near.color.g}, ${near.color.b})`;
-            ctx.fillRect(x, y, blockSize, blockSize);
-        }
-    }
     
     return colors.map(c => ({
         ...c,
@@ -155,9 +129,10 @@ function _getAverage(data) {
         g += data[i + 1];
         b += data[i + 2];
     }
-    r = Math.floor(r / (data.length / 4));
-    g = Math.floor(g / (data.length / 4));
-    b = Math.floor(b / (data.length / 4));
+    const LENGTH = data.length * 0.25;
+    r = Math.floor(r / LENGTH);
+    g = Math.floor(g / LENGTH);
+    b = Math.floor(b / LENGTH);
     return { r, g, b };
 }
 
