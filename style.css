@@ -318,7 +318,8 @@ html {
     inset: 1rem 1rem auto auto;
   }
   .output {
-    max-width: unset;
+    max-width: 100%;
+    margin: 0 auto;
     inset: auto 1rem 1rem 1rem;
   }
   .output__colors {

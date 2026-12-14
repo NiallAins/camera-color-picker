@@ -394,7 +394,8 @@ html {
     }
 
     .output {
-        max-width: unset;
+        max-width: 100%;
+        margin: 0 auto;
         inset: auto $w-pad $w-pad $w-pad;
 
         &__colors {
