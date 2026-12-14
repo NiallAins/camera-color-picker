@@ -275,6 +275,7 @@ html {
         &-start--mobile,
         &-install {
             @include button-text;
+            
             width: 100%;
         }
 
@@ -289,6 +290,8 @@ html {
     }
 
     &__error {
+        @include button-text;
+
         cursor: default;
         border-radius: none;
         color: $c-text-error;

@@ -152,6 +152,36 @@ html {
   display: none;
 }
 .ui__error {
+  display: inline-block;
+  cursor: pointer;
+  border: none;
+}
+.ui__error:focus {
+  outline: none;
+}
+.ui__error:focus-visible {
+  z-index: 45;
+  box-shadow: 0 0 0 2px dodgerblue, inset 0 0 0 2px dodgerblue;
+}
+.ui__error {
+  width: -moz-max-content;
+  width: max-content;
+  min-width: 6rem;
+  padding: 0.5rem 0;
+  border-radius: 0.25rem;
+  text-align: center;
+  font-size: var(--f-size);
+  font-family: Helvetica, Arial;
+  text-decoration: none;
+  background: #fff;
+  color: inherit;
+}
+.ui__error:hover {
+  background-color: #eee;
+}
+.ui__error {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
   cursor: default;
   border-radius: none;
   color: #400;
