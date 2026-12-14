@@ -235,11 +235,7 @@ function _generateSave(COLORS) {
 
 function _init() {
     // Register cache service worker
-    if ('serviceWorker' in window.navigator){
-        window.navigator.serviceWorker
-            .register('/cache.js')
-            .then(sw => console.log(sw).catch(err => console.log(err)))
-    }
+    window.navigator.serviceWorker?.register('/cache.js');
 
     // Web app download button
     let installEvent = null;
