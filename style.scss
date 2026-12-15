@@ -407,6 +407,12 @@ html {
     }
 }
 
+@media (display-mode: browser) {
+    .mode {
+        translate: 0 3.5rem;
+    }
+}
+
 @media (display-mode: standalone) {
     .ui__start-start--browser {
         display: none;
